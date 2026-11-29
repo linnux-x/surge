@@ -4,6 +4,8 @@ Readers may observe individual renames. This is not a filesystem-wide atomic
 transaction or a power-loss guarantee; publication belongs in an isolated
 checkout, with Git/CI as the release boundary.
 """
+from __future__ import annotations
+
 import os
 import json
 from pathlib import Path

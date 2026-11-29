@@ -80,13 +80,13 @@
     },
     {
       "file": "China.list",
-      "rules": 110669,
+      "rules": 110616,
       "types": {
-        "DOMAIN": 255,
-        "DOMAIN-SUFFIX": 110413,
+        "DOMAIN": 207,
+        "DOMAIN-SUFFIX": 110408,
         "DOMAIN-WILDCARD": 1
       },
-      "sha256": "698631dc9d2a7f058d144e00cc35194d84989dc04b9aab0ee09ba3360bb27c56"
+      "sha256": "b0ad0eb90dc04a887b16f0fc95cf0ed4ae7238afc092bfcd8a8bac009fee6cc3"
     },
     {
       "file": "ChinaMedia.list",
@@ -361,12 +361,12 @@
       "sha256": "978ca938676b434955d6775ac43d0cf055b2ba30b87f55b4eec4f229b2d8511b"
     }
   ],
-  "total_rules": 156682,
+  "total_rules": 156629,
   "rule_types": {
     "AND": 454,
-    "DOMAIN": 3827,
+    "DOMAIN": 3779,
     "DOMAIN-KEYWORD": 1,
-    "DOMAIN-SUFFIX": 141415,
+    "DOMAIN-SUFFIX": 141410,
     "DOMAIN-WILDCARD": 15,
     "IP-ASN": 6,
     "IP-CIDR": 7345,
@@ -380,7 +380,7 @@
     "Manual Rules": 722,
     "OpenAI ChatGPT Voice": 444,
     "Rabbit-Spec AIGC": 203,
-    "Rabbit-Spec China": 379,
+    "Rabbit-Spec China": 377,
     "RocM301 Apple-AI": 6,
     "SukkaW AI": 18,
     "SukkaW Apple CDN": 152,
@@ -400,7 +400,7 @@
     "SukkaW Stream US": 33,
     "Telegram Official CIDR": 11,
     "blackmatrix7 Apple": 1354,
-    "blackmatrix7 ChinaMaxNoIP Domain": 109404,
+    "blackmatrix7 ChinaMaxNoIP Domain": 109353,
     "blackmatrix7 ChinaMedia": 339,
     "blackmatrix7 Discord": 29,
     "blackmatrix7 Disney": 139,
@@ -430,7 +430,7 @@
     "Apple_CN.manifest": "8e878cd5ed63f35179e3c92fa238c32e65eb5ed8644572e72b39b1dbd1f1467e",
     "Binance.manifest": "caf43bcaf01a19cd38f9dcdb6c612cbd3534338ce22470e8a84fe1ed7c01791d",
     "CDN.manifest": "9ee67fb06a3f28115a431b81ccd77110a662a27378513768b05985f3038bb21f",
-    "China.manifest": "81b964059a9f6c29e9e168e476f9c4b5df1e2019e5654534bd418c93dbaff551",
+    "China.manifest": "77176b438ca0c717ec6d48c2e8952fe1f3149c28bbc55c0eea4394aeb3264e0d",
     "ChinaMedia.manifest": "2cb7d2352706c8f1c77c04921588e773cd79906fa30a5964eccecd519e56e0ff",
     "China_IP.manifest": "e1acf1df98619930add8400ecabc8ce4a2c1ff8907cec02865752ad30daf9623",
     "Claude.manifest": "ed214099124824dbd62de5efa50f27966fb899dba07f23ed128ab168df8d72ac",
@@ -459,10 +459,10 @@
     "YouTube.manifest": "5693c5ad6b9a17c96419bd4630fa244295c15b35671d24269279db1b01ae74bc"
   },
   "sources_sha256": "b5f15cd28fa93ee986f471fc42fc1a8d820865efc0dc515c23f95431fa6d092f",
-  "override_manifest_sha256": "b6a7e235b583a61ae77c4ff5194284f154d326be4ed8f9be4ed1eee5b4a5ca66",
+  "override_manifest_sha256": "b888712e05a193309371ffb2b29bf949577cfa7a20a5f32cb0536421d3d2a7d7",
   "diff_summary": {
-    "total_added": 4,
-    "total_removed": 0,
+    "total_added": 0,
+    "total_removed": 53,
     "total_source_changed": 0
   }
 }

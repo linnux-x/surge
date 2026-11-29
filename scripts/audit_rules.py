@@ -11,6 +11,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
 
@@ -20,7 +21,7 @@ if _scripts_dir not in sys.path:
     sys.path.insert(0, _scripts_dir)
 
 from http_util import fetch_text
-from speedtest_sources import convert_speedtest
+from source_transforms import convert_source
 from sources import RULE_SPECS
 from policy import BROAD_SHARED_SUFFIXES, SHARED_INFRA_EXEMPT_FILES
 
@@ -33,7 +34,9 @@ AUDIT_LOG = ROOT / "scripts" / "audit_report.json"
 
 def fetch_all_sources(sources: dict[str, list[str]]) -> dict[str, str | None]:
     """Fetch every unique source once for reachability and count checks."""
-    return {url: fetch_text(url) for url in sorted({u for urls in sources.values() for u in urls})}
+    urls = sorted({u for urls in sources.values() for u in urls})
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        return dict(zip(urls, pool.map(fetch_text, urls)))
 
 
 def non_comment_rules(path: Path) -> list[str]:
@@ -107,16 +110,13 @@ def check_upstream_vs_generated(
             content = contents.get(url)
             if content:
                 fmt = next((fmt for _, source_url, fmt in RULE_SPECS[target][1] if source_url == url), None)
-                if fmt and fmt.startswith("speedtest-"):
-                    upstream_total += len(convert_speedtest(content.splitlines(), fmt))
-                    continue
-                for line in content.splitlines():
-                    s = line.strip()
-                    if s and not s.startswith("#") and not s.startswith("."):
-                        upstream_total += 1
-                    elif s.startswith("."):
-                        # domainset format — still a rule
-                        upstream_total += 1
+                try:
+                    upstream_total += len(convert_source(content.splitlines(), fmt))
+                except ValueError:
+                    upstream_total += sum(
+                        1 for line in content.splitlines()
+                        if line.strip() and not line.strip().startswith("#")
+                    )
 
         if upstream_total == 0:
             continue
@@ -147,21 +147,24 @@ def check_upstream_vs_generated(
 
 def check_new_shared_infrastructure() -> list[dict]:
     """Scan generated rules for newly appeared shared infrastructure patterns.
-    
+
     Uses manifest data when available to provide source attribution.
     Falls back to scanning .list files directly.
-    
+
     Known shared infrastructure suffixes that should not appear in service rules:
     - Analytics/telemetry platforms
-    - Consent/privacy platforms  
+    - Consent/privacy platforms
     - Cloud platform parent domains (too broad)
-    
+
     This checks against a broader list (policy.BROAD_SHARED_SUFFIXES) than
     the strict commit-blocking tier to catch new patterns early.
     """
     # Service-OWNED infrastructure that legitimately belongs in their rulesets.
     # These are NOT shared third-party — they're part of the service's own product family.
     SERVICE_OWNED_SUFFIXES: dict[str, set[str]] = {
+        "AdBlock.list": {
+            "doubleclick.net", "googleadservices.com", "googlesyndication.com", "flashtalking.com",
+        },
         "Google.list": {
             "doubleclick.net", "googleadservices.com", "googleapis.com",
             "googlesyndication.com", "googletagmanager.com",
@@ -193,7 +196,7 @@ def check_new_shared_infrastructure() -> list[dict]:
                 continue
 
             domain = parts[1].lower()
-            
+
             if rule_type == "DOMAIN-SUFFIX" and domain in BROAD_SHARED_SUFFIXES:
                 # Skip if the suffix is service-owned for this target
                 if target in SERVICE_OWNED_SUFFIXES and domain in SERVICE_OWNED_SUFFIXES[target]:
@@ -287,7 +290,7 @@ def check_china_direct_vs_gfw() -> list[dict]:
 def check_surge_docs_updates() -> list[dict]:
     """Check Surge LLM index for any new rule types or documentation changes."""
     findings: list[dict] = []
-    
+
     content = fetch_text("https://nssurge.com/llms.txt")
     if content is None:
         findings.append({
@@ -306,7 +309,7 @@ def check_surge_docs_updates() -> list[dict]:
         "GEOIP", "SRC-IP-CIDR", "SRC-PORT", "DST-PORT",
         "IN-PORT", "DSCP",
     }
-    
+
     # Look for rule type mentions in the docs
     rule_types_in_docs = set(re.findall(r'\b([A-Z][A-Z0-9_]{2,})\b', content))
     # Filter to likely rule types (uppercase, contain common keywords)
@@ -358,13 +361,16 @@ def check_exclude_coverage() -> list[dict]:
 
         leaking_excludes = []
         for exc in excludes:
-            parts = exc.split(',')
+            parts = [p.strip() for p in exc.split(",")]
             if len(parts) < 2:
                 findings.append({'severity': 'ERROR', 'check': 'exclude_coverage',
                                  'target': target, 'detail': f'排除条目缺少规则类型: {exc}'})
                 continue
-            if parts[0] in {'DOMAIN', 'DOMAIN-SUFFIX', 'DOMAIN-KEYWORD', 'DOMAIN-WILDCARD'}:
-                matched = any([p.lower() for p in r.split(',')[:2]] == [p.lower() for p in parts[:2]] for r in rules)
+            if parts[0].upper() in {'DOMAIN', 'DOMAIN-SUFFIX', 'DOMAIN-KEYWORD', 'DOMAIN-WILDCARD'}:
+                matched = any(
+                    [p.strip().lower() for p in r.split(',')[:2]] == [p.lower() for p in parts[:2]]
+                    for r in rules
+                )
             else:
                 matched = exc in rules
             if matched:
@@ -514,7 +520,7 @@ def main() -> int:
     if errors:
         print("\n❌ AUDIT FAILED — fix errors before committing")
         return 1
-    
+
     if warns:
         print("\n⚠️  AUDIT PASSED WITH WARNINGS — review recommended")
         return 0

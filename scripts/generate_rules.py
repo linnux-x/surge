@@ -21,6 +21,8 @@ pulling in upstream drift. `--rulesets` selects targets instead of the
 CHANGED_RULESETS environment variable.
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import os
