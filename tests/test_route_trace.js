@@ -32,6 +32,9 @@ async function run(mode) {
       starts++;
       if (mode === 'limited') { status = 429; body = {}; }
       else { status = 202; body = { id: String(starts) }; }
+    } else if (mode === 'notfound') {
+      status = 404;
+      body = { error: { type: 'not_found' } };
     } else {
       body = { status: 'finished', results: [{ probe: { city: 'Nanjing', asn: 4134 }, result: { status: 'finished', hops: [
         { resolvedAddress: null }, { resolvedAddress: null },
@@ -56,6 +59,9 @@ async function run(mode) {
     assert.equal(isIPv4('999.1.2.3'), false);
     assert.equal(readArgs('MaskIP=false&Probe=自动&Proxy=A&B=C').policy, 'A&B=C');
     assert.equal(placeOf({code:'CN',city:'',region:'中国香港',country:'中国'}, '203.0.113.1'), '🇭🇰 香港');
+    const hkCandidates = probeCandidates({code:'CN',city:'香港',region:'香港',country:'中国'}, 4134);
+    assert.ok(hkCandidates.includes('HK+AS4134') && hkCandidates.includes('HK'));
+    assert.ok(!hkCandidates.some(item => item.includes('China')));
   `, { assert });
   const normal = await run('normal');
   assert.match(normal.result.content, /公共探针参考路径/);
@@ -71,5 +77,8 @@ async function run(mode) {
     assert.equal(outcome.calls.filter(c => c.body).length, 0);
   }
   assert.match((await run('limited')).result.content, /免费额度用完/);
+  const notFound = await run('notfound');
+  assert.match(notFound.result.content, /追踪查询失败（HTTP 404）/);
+  assert.equal(notFound.calls.filter(c => !c.body && c.url.includes('/v1/measurements/')).length, 2);
   process.stdout.write('RouteTrace: address classification, masking, routing, API errors and direct/IPv6 checks passed\n');
 })().catch(error => { console.error(error); process.exitCode = 1; });

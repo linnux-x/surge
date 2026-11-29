@@ -17,8 +17,8 @@ import time
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-# Clash removal (#98): the latest main whose source specifications match the current code.
-BASE = '134848598f2490ae587a9f40cd2ead1ce726bb23'
+# Latest main before validator/audit hardening (#163); all 35 rulesets share the same specs.
+BASE = 'baa969f19cc507e5048b0de2d11660862c1c6950'
 
 
 class FixedTime:
@@ -48,7 +48,14 @@ def worker(scripts: Path) -> None:
             prune_log = log.getvalue()
             errors = validator.validate_rule_file(validator.non_comment_rules(raw), path.name)
             with patch.object(generator, 'RULE_DIR', root), patch.object(generator, 'MANUAL_DIR', root / 'Manual'), patch.object(generator, 'datetime', FixedTime), patch.object(generator, 'fetch_source', return_value=raw), patch.object(generator, 'REPO_URL', 'https://github.com/linnux-x/surge'), patch.object(generator, 'AUTHOR_NAME', 'linnux-x'), contextlib.redirect_stdout(io.StringIO()) as log:
-                generator.process_rule(path.name, path.stem, [('Replay', 'https://example.test', None)])
+                try:
+                    rc = generator.process_rule(path.name, path.stem, [('Replay', 'https://example.test', None)])
+                except BaseException:
+                    sys.stderr.write(log.getvalue())
+                    raise
+                if rc:
+                    sys.stderr.write(log.getvalue())
+                    raise SystemExit(rc)
             result['files'][path.name] = {
                 'pruned': pruned, 'prune_log': prune_log, 'errors': errors,
                 'generated': target.read_text(), 'generation_log': log.getvalue(),

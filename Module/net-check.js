@@ -743,8 +743,18 @@ function readBool(value) {
   return null;
 }
 
+// 去掉代理 remoteAddress 里的端口和 IPv6 方括号，便于与落地 IP 比对和打码显示
+function entranceHost(addr) {
+  const text = String(addr || '').trim();
+  const v6 = text.match(/^\[([^\]]+)\](?::\d+)?$/);
+  if (v6) return v6[1];
+  const v4 = text.match(/^(\d{1,3}(?:\.\d{1,3}){3})(?::\d+)?$/);
+  return v4 ? v4[1] : text.replace(/:\d+$/, '');
+}
+
 // 刚才那次落地查询走了哪个策略、入口地址是什么：从 Surge 最近的请求里找。找不到返回空对象
 function routeInfo(host) {
+  const targetHost = String(host || '').toLowerCase();
   return new Promise(resolve => {
     let settled = false;
     const finish = value => {
@@ -755,7 +765,7 @@ function routeInfo(host) {
     setTimeout(() => finish({}), 2000);
     try {
       $httpAPI('GET', '/v1/requests/recent', null, res => {
-        const hit = ((res && res.requests) || []).slice(0, 50).find(req => String(req.URL || '').includes(host));
+        const hit = ((res && res.requests) || []).slice(0, 50).find(req => entranceHost(hostOf(req.URL)).toLowerCase() === targetHost);
         if (!hit) return finish({});
         const remote = String(hit.remoteAddress || '');
         finish({
@@ -824,9 +834,10 @@ async function runNetPanel(cfg) {
   const lines = [field('本地', local ? `${show(local.ip)} ${flag(local.code)} ${local.text}`.trim() : '查询失败')];
 
   // 入口：代理服务器的地址跟落地 IP 不一样时（中转、专线）才显示
-  const entrance = route.entrance && route.entrance !== landing.ip ? route.entrance : '';
+  const entranceRaw = route.entrance ? entranceHost(route.entrance) : '';
+  const entrance = entranceRaw && entranceRaw !== landing.ip ? entranceRaw : '';
   if (entrance) {
-    const v4 = (entrance.match(/^\d{1,3}(?:\.\d{1,3}){3}/) || [])[0];
+    const v4 = (entrance.match(/^\d{1,3}(?:\.\d{1,3}){3}$/) || [])[0];
     const where = v4 ? await localInfo(v4) : null;
     lines.push(field('入口', `${show(v4 || entrance)}${where ? ` ${flag(where.code)} ${where.text}` : ''}`.trim()));
   }

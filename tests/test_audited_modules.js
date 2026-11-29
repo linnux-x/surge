@@ -34,6 +34,7 @@ async function telegram() {
   const cases = [
     ['https://t.me/samplebot?start=abc', 'tg://resolve?domain=samplebot&start=abc'],
     ['https://t.me/samplebot?domain=other&start=abc', 'tg://resolve?domain=samplebot&start=abc'],
+    ['https://t.me/samplebot?Domain=other&start=abc', 'tg://resolve?domain=samplebot&start=abc'],
     ['https://t.me/channel/10?post=20&comment=3', 'tg://resolve?domain=channel&post=10&comment=3'],
     ['https://t.me/c/123/5/9', 'tg://privatepost?channel=123&thread=5&post=9'],
     ['https://t.me/s/channel/8', 'tg://resolve?domain=channel&post=8'],
@@ -108,6 +109,9 @@ async function prices() {
   }
   const timed = await execute('jd_price.js', { $request: jd, $response: { body: '<body>original</body>' }, storage: { manmanbuy_val: cookie } }, () => {});
   assert.match(timed.output.body, /超时/);
+  const brokenCk = await execute('jd_price.js', { $request: jd, $response: { body: '<body>original</body>' }, storage: { manmanbuy_val: 'c_mmbDevId=%E0%A4%A' } });
+  assert.match(brokenCk.output.body, /编码格式无效/);
+  assert.ok(!brokenCk.output.body.includes('URIError'));
 }
 async function firewall() {
   const config = { $argument: 'tokens=pgnfw_synthetic@0' };
@@ -130,6 +134,9 @@ async function firewall() {
   const retry = await execute('po0-firewall-whitelist.js', config, (opts, cb) => cb('failed https://example.com/pgnfw_synthetic/add'));
   assert.equal(retry.calls.length, 3);
   assert.ok(!JSON.stringify([retry.output, retry.notices]).includes('pgnfw_synthetic'));
+  const emptyQuoted = await execute('po0-firewall-whitelist.js', { $argument: 'tokens=""', storage: { po0fw_tokens: 'pgnfw_synthetic' } }, (opts, cb) => cb(null, { status: 200 }, JSON.stringify(reply)));
+  assert.equal(emptyQuoted.calls.length, 1);
+  assert.match(emptyQuoted.output.title, /1\/1/);
 }
 (async () => {
   await telegram(); await reddit(); await prices(); await firewall();
