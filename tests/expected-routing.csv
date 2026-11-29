@@ -102,8 +102,8 @@ testflight.example.com,FINAL,Global,无关域名不能命中 TestFlight 关键�
 smp-device.example.com,FINAL,Global,无关域名不能命中 Apple 支付关键词
 apple.com.edgekey.net.example.com,FINAL,Global,Apple CDN 别名受后缀边界约束
 firebase-settings.crashlytics.com,Google.list,Google,Firebase Crashlytics 回到 Google
-ocsp.digicert.com,Global,Global,DigiCert 共享证书服务按通用路由
-crl3.digicert.com,Global,Global,DigiCert 共享证书服务按通用路由
+ocsp.digicert.com,Global.list,Global,DigiCert 共享 OCSP 端点显式走 Global
+crl3.digicert.com,Global.list,Global,DigiCert 共享 CRL 端点显式走 Global
 crl4.digicert.com,Global,Global,DigiCert 共享证书服务按通用路由
 ocsp.digicert.cn,China.list,DIRECT,中国大陆证书验证沿用直连
 www.digicert.com,FINAL,Global,DigiCert 官网沿用常规路由
@@ -501,6 +501,8 @@ weatherkit.apple.com,Apple_CN.list,DIRECT,天气服务不归入 Apple_AI
 lf3-cdn-tos.bytegecko.com,China.list,DIRECT,抖音/懂车帝国内资源 CDN（2026-11-08 监测解析到移动/联通）
 liveupdate01s.asus.com,Download.list,Download,华硕驱动与 Armoury Crate 更新包
 api.open-meteo.com,Global.list,Global,天气机器人接口，原先落到 FINAL
+aa015h6buqvih86i1.api.met.no,Global.list,Global,MET Norway 天气 API 端点
+www.surge-activation.com,Global.list,Global,Surge 激活端点
 muf.app-ads-services.com,AdBlock.list,REJECT,AdMob 广告投放（自维护拦截名单）
 cdn-f.adsmoloco.com,AdBlock.list,REJECT,Moloco 手游广告素材
 googleads.g.doubleclick-cn.net,AdBlock.list,REJECT,Google 中国广告投放
