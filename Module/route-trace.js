@@ -171,13 +171,23 @@ function ispASN(isp) {
   return hit ? hit[1] : 0;
 }
 
+// 港澳台单独带旗帜/国家码；平安对它们有时给 CN 加「中国香港」这样的地区名
+const SAR = { 香港: 'HK', 澳门: 'MO', 台湾: 'TW' };
+
+function sarCode(info) {
+  const names = [info.city, info.region, info.country].map(name => String(name || '').replace(/^中国(?=.)/, ''));
+  const sar = names.find(name => SAR[name]);
+  return sar ? { name: sar, code: SAR[sar] } : null;
+}
+
 // 按「同城同网 → 省会同网 → 邻近城市同网 → 同网 → 同城 → 同国」的顺序列出候选探针位置
 function probeCandidates(info, asn) {
   const list = [];
   const add = value => value && !list.includes(value) && list.push(value);
   if (!info) return ['China'];
   const cities = [CITY_EN[info.city], PROVINCE_CAPITAL[info.city], PROVINCE_CAPITAL[info.region], ...(NEARBY[info.region] || [])].filter(Boolean);
-  const country = info.code && info.code !== 'CN' ? info.code : 'China';
+  const sar = sarCode(info);
+  const country = sar ? sar.code : info.code && info.code !== 'CN' ? info.code : 'China';
   if (asn) cities.forEach(city => add(`${city}+AS${asn}`));
   if (asn) add(`${country}+AS${asn}`);
   cities.slice(0, 1).forEach(city => add(city));
@@ -210,6 +220,10 @@ async function waitMtr(id) {
   while (timeLeft() > 12000) {
     await wait(1200);
     const res = await http('GET', `${GP_API}/${id}`, { headers: GP_HEADERS, timeout: 5 });
+    // 404/422 等确定性客户端错误立即返回，避免反复轮询直至超时；429/5xx 继续等待恢复
+    if (res.ok && res.status >= 400 && res.status < 500 && res.status !== 429) {
+      return { error: `追踪查询失败（HTTP ${res.status}）` };
+    }
     const data = res.ok && res.status === 200 ? parseJSON(res.body) : null;
     if (data && data.status !== 'in-progress') {
       const first = (data.results || [])[0];
@@ -254,14 +268,11 @@ function flag(code) {
   return String.fromCodePoint(...[...code].map(char => 127397 + char.charCodeAt(0)));
 }
 
-// 港澳台单独带旗帜；平安对它们有时给 CN 加「中国香港」这样的地区名
-const SAR = { 香港: 'HK', 澳门: 'MO', 台湾: 'TW' };
-
 function placeOf(info, ip) {
   if (info) {
+    const sar = sarCode(info);
+    if (sar) return `${flag(sar.code)} ${sar.name}`;
     const names = [info.city, info.region, info.country].map(name => String(name || '').replace(/^中国(?=.)/, ''));
-    const sar = names.find(name => SAR[name]);
-    if (sar) return `${flag(SAR[sar])} ${sar}`;
     if (info.code === 'CN') return names[0] || names[1] || '中国';
     return [flag(info.code), names[2], names[0] && names[0] !== names[2] ? names[0] : ''].filter(Boolean).join(' ');
   }

@@ -69,8 +69,9 @@ function convert(path, query) {
   const isNumber = value => /^\d+$/.test(value || '');
   const make = (host, params) => {
     const own = Object.keys(params).map(key => `${key}=${encodeURIComponent(params[key])}`);
-    // 路径已确定的目标字段优先，避免查询串再次指定 domain/post 等改变目标。
-    const extra = query.split('&').filter(part => part && !Object.prototype.hasOwnProperty.call(params, decode(part.split('=')[0])));
+    const ownKeys = Object.keys(params).map(key => key.toLowerCase());
+    // 路径已确定的目标字段优先，避免查询串（含大小写变体）再次指定 domain/post 等改变目标。
+    const extra = query.split('&').filter(part => part && !ownKeys.includes(decode(part.split('=')[0]).toLowerCase()));
     return `${host}?${own.concat(extra).join('&')}`;
   };
 

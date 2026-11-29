@@ -103,7 +103,7 @@ function Price_HTML(priceList) {
         else if (diff.startsWith('↓')) diffClass = 'down';
         return `<tr><td>${escapeHTML(name)}</td><td>${escapeHTML(date)}</td><td>${escapeHTML(price)}</td><td class="price-diff ${diffClass}">${escapeHTML(diff)}</td></tr>`;
     }).join('');
-    return `<div class="price-container"><table class="price-table"><thead><tr><th>类型</th><th>日期</th><th>价格</th><th>差价</th></tr></thead><tbody>${rows}</tbody></table></div><style>.price-container,.price-table{font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Helvetica,Arial,sans-serif;}.price-container{max-width:800px;margin:10px auto;padding:10px;font-size:13px;font-weight:bold;background:#FFF9F9;color:#333;border-radius:12px;/*容器圆角*/overflow:hidden;/*防止溢出*/box-shadow:0 2px 8px rgba(0,0,0,0.05);/*微阴影更高级感*/}.price-table{width:100%;border-collapse:separate;border-spacing:0;border-radius:8px;/*表格本身圆角*/overflow:hidden;}.price-table th{background:#e61a23;color:#fff;padding:12px;text-align:left;font-weight:bold;}.price-table td{padding:12px;border-bottom:1px solid#EEE;font-weight:bold;}.price-table .price-diff.up{color:#C91623;font-weight:bold;}.price-table .price-diff.down{color:#00aa00;font-weight:bold;}</style>`;
+    return `<div class="price-container"><table class="price-table"><thead><tr><th>类型</th><th>日期</th><th>价格</th><th>差价</th></tr></thead><tbody>${rows}</tbody></table></div><style>.price-container,.price-table{font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Helvetica,Arial,sans-serif;}.price-container{max-width:800px;margin:10px auto;padding:10px;font-size:13px;font-weight:bold;background:#FFF9F9;color:#333;border-radius:12px;/*容器圆角*/overflow:hidden;/*防止溢出*/box-shadow:0 2px 8px rgba(0,0,0,0.05);/*微阴影更高级感*/}.price-table{width:100%;border-collapse:separate;border-spacing:0;border-radius:8px;/*表格本身圆角*/overflow:hidden;}.price-table th{background:#e61a23;color:#fff;padding:12px;text-align:left;font-weight:bold;}.price-table td{padding:12px;border-bottom:1px solid #EEE;font-weight:bold;}.price-table .price-diff.up{color:#C91623;font-weight:bold;}.price-table .price-diff.down{color:#00aa00;font-weight:bold;}</style>`;
 }
 
 // 提交请求
@@ -214,7 +214,13 @@ function getck() {
         $.msg($.name, '请先打开【慢慢买】APP', '请确保已成功获取ck');
         throw new Error(`请先打开【慢慢买】APP,点击我的，获取ck`);
     }
-    const Params = parseQueryString(ck);// 把Params 转为object
+    let Params;
+    try {
+        Params = parseQueryString(ck);// 把Params 转为object
+    } catch {
+        $.msg($.name, '数据异常', 'ck 编码格式无效，请重新获取');
+        throw new Error(`ck 编码格式无效，请重新获取`);
+    }
     if (!Params || !Params.c_mmbDevId) {
         $.msg($.name, '数据异常', '请联系脚本作者检查ck格式');
         throw new Error(`请联系脚本作者检查ck格式`);
