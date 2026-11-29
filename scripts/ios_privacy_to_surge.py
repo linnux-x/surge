@@ -12,6 +12,8 @@ iOS 隐私报告 → Surge/Loon 分流规则生成器
 输出: Surge 或 Loon 格式的分流规则
 """
 
+from __future__ import annotations
+
 import argparse
 import ipaddress
 import json

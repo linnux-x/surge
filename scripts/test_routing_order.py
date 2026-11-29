@@ -97,7 +97,10 @@ def match_domain(domain: str, rules: set[str], *, url: str | None = None,
         address = None
 
     for rule in rules:
-        parts = [p.strip() for p in rule.split(",", 2)]
+        if rule.upper().startswith("URL-REGEX,"):
+            parts = ["URL-REGEX", rule.split(",", 1)[1].strip()]
+        else:
+            parts = [p.strip() for p in rule.split(",", 2)]
         if len(parts) < 2:
             continue
 
