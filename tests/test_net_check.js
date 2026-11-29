@@ -120,11 +120,12 @@ async function testNetMode() {
       ],
     }),
   }, opts => {
-    if (opts.url.includes('pingan.com.cn')) return { error: 'timeout' };
-    if (opts.url.includes('bilibili.com')) return { status: 503 };
-    if (opts.url.includes('myip.ipip.net')) return { body: { data: { ip: '192.0.2.8', location: ['中国', '上海', '上海', '', '联通'] } } };
-    if (opts.url === 'https://my.ippure.com/v1/info') return { status: 502 };
-    if (opts.url === 'https://ipwho.is/') return { body: { ip: '2001:db8:1::9', country_code: 'TW', country: 'Taiwan', city: 'Taipei', connection: { asn: 64500, org: 'TW ISP' } } };
+    const { hostname } = new URL(opts.url);
+    if (hostname === 'rmb.pingan.com.cn') return { error: 'timeout' };
+    if (hostname === 'api.bilibili.com') return { status: 503 };
+    if (hostname === 'myip.ipip.net') return { body: { data: { ip: '192.0.2.8', location: ['中国', '上海', '上海', '', '联通'] } } };
+    if (hostname === 'my.ippure.com') return { status: 502 };
+    if (hostname === 'ipwho.is') return { body: { ip: '2001:db8:1::9', country_code: 'TW', country: 'Taiwan', city: 'Taipei', connection: { asn: 64500, org: 'TW ISP' } } };
     return { status: 404 };
   });
   assert.equal(v6.output.title, '网络信息');
@@ -144,21 +145,22 @@ async function testUnlockMode() {
   const r = await execute({
     $argument: 'Mode=unlock&Proxy=MainGrp&StreamingProxy=StreamGrp&AIProxy=同Proxy',
   }, opts => {
-    seenPolicies[opts.url.split('?')[0]] = opts.policy;
-    if (opts.url.startsWith('https://www.youtube.com/premium')) return { body: '{"countryCode":"TW"} purchaseButtonOverride' };
-    if (opts.url.includes('/title/81280792')) return { status: 200, body: '<meta property="og:video"> "requestCountry":{"id":"TW"}' };
-    if (opts.url.includes('/title/70143836')) return { status: 404, body: '' };
-    if (opts.url.endsWith('/devices')) return { body: { assertion: 'tok1' } };
-    if (opts.url.endsWith('/token')) return { body: { refresh_token: 'ref1' } };
-    if (opts.url.endsWith('/graphql')) return { body: '{"countryCode":"TW","inSupportedLocation":true}' };
-    if (opts.url.includes('www.disneyplus.com')) return { status: 200, body: '' };
-    if (opts.url.includes('cookie_requirements')) return { body: '{}' };
-    if (opts.url.includes('ios.chat.openai.com')) return { body: '{}' };
-    if (opts.url.includes('chatgpt.com/cdn-cgi/trace')) return { body: 'loc=US\n' };
-    if (opts.url.startsWith('https://claude.ai/cdn-cgi/trace')) return { body: 'loc=JP\n' };
-    if (opts.url === 'https://claude.ai/') return { status: 403, body: 'Just a moment...' };
-    if (opts.url.startsWith('https://gemini.google.com/app')) return { body: '45631641,null,true' };
-    if (opts.url.includes('batchexecute')) return { body: ')]}\'\n[[["wrb.fr","K4WWud","[[\\\"Tokyo, Japan\\\",\\\"S1\\\"]]"]]]' };
+    const { hostname, pathname } = new URL(opts.url);
+    seenPolicies[`https://${hostname}${pathname}`] = opts.policy;
+    if (hostname === 'www.youtube.com' && pathname === '/premium') return { body: '{"countryCode":"TW"} purchaseButtonOverride' };
+    if (hostname === 'www.netflix.com' && pathname === '/title/81280792') return { status: 200, body: '<meta property="og:video"> "requestCountry":{"id":"TW"}' };
+    if (hostname === 'www.netflix.com' && pathname === '/title/70143836') return { status: 404, body: '' };
+    if (hostname === 'disney.api.edge.bamgrid.com' && pathname === '/devices') return { body: { assertion: 'tok1' } };
+    if (hostname === 'disney.api.edge.bamgrid.com' && pathname === '/token') return { body: { refresh_token: 'ref1' } };
+    if (hostname === 'disney.api.edge.bamgrid.com' && pathname === '/graph/v1/device/graphql') return { body: '{"countryCode":"TW","inSupportedLocation":true}' };
+    if (hostname === 'www.disneyplus.com') return { status: 200, body: '' };
+    if (hostname === 'api.openai.com' && pathname === '/compliance/cookie_requirements') return { body: '{}' };
+    if (hostname === 'ios.chat.openai.com') return { body: '{}' };
+    if (hostname === 'chatgpt.com' && pathname === '/cdn-cgi/trace') return { body: 'loc=US\n' };
+    if (hostname === 'claude.ai' && pathname === '/cdn-cgi/trace') return { body: 'loc=JP\n' };
+    if (hostname === 'claude.ai' && pathname === '/') return { status: 403, body: 'Just a moment...' };
+    if (hostname === 'gemini.google.com' && pathname === '/app') return { body: '45631641,null,true' };
+    if (hostname === 'gemini.google.com' && pathname === '/_/BardChatUi/data/batchexecute') return { body: ')]}\'\n[[["wrb.fr","K4WWud","[[\\\"Tokyo, Japan\\\",\\\"S1\\\"]]"]]]' };
     return { status: 404 };
   });
   assert.equal(r.output.title, '解锁检测 6/6');
@@ -168,18 +170,19 @@ async function testUnlockMode() {
   assert.equal(seenPolicies['https://chatgpt.com/cdn-cgi/trace'], 'MainGrp');
 
   const mixed = await execute({ $argument: 'Mode=unlock' }, opts => {
-    if (opts.url.startsWith('https://www.youtube.com/premium')) return { body: 'Premium is not available in your country' };
-    if (opts.url.includes('www.netflix.com/title/')) return { status: 404, body: '"countryCode":"SG"' };
-    if (opts.url.endsWith('/devices')) return { body: { assertion: 'tok1' } };
-    if (opts.url.endsWith('/token')) return { status: 403, body: 'forbidden-location' };
-    if (opts.url.includes('www.disneyplus.com')) return { status: 200, body: '' };
-    if (opts.url.includes('cookie_requirements')) return { body: '{}' };
-    if (opts.url.includes('ios.chat.openai.com')) return { body: '{"cf_details":"Blocked (1)"}' };
-    if (opts.url.includes('chatgpt.com/cdn-cgi/trace')) return { body: 'loc=SG\n' };
-    if (opts.url.startsWith('https://claude.ai/cdn-cgi/trace')) return { body: 'loc=HK\n' };
-    if (opts.url === 'https://claude.ai/') return { status: 200, body: '' };
-    if (opts.url.startsWith('https://gemini.google.com/app')) return { body: 'Gemini isn’t currently supported in your country' };
-    if (opts.url.includes('batchexecute')) return { body: '[[["wrb.fr","K4WWud","[[\\\"Hong Kong\\\",\\\"S1\\\"]]"]]]' };
+    const { hostname, pathname } = new URL(opts.url);
+    if (hostname === 'www.youtube.com' && pathname === '/premium') return { body: 'Premium is not available in your country' };
+    if (hostname === 'www.netflix.com' && pathname.startsWith('/title/')) return { status: 404, body: '"countryCode":"SG"' };
+    if (hostname === 'disney.api.edge.bamgrid.com' && pathname === '/devices') return { body: { assertion: 'tok1' } };
+    if (hostname === 'disney.api.edge.bamgrid.com' && pathname === '/token') return { status: 403, body: 'forbidden-location' };
+    if (hostname === 'www.disneyplus.com') return { status: 200, body: '' };
+    if (hostname === 'api.openai.com' && pathname === '/compliance/cookie_requirements') return { body: '{}' };
+    if (hostname === 'ios.chat.openai.com') return { body: '{"cf_details":"Blocked (1)"}' };
+    if (hostname === 'chatgpt.com' && pathname === '/cdn-cgi/trace') return { body: 'loc=SG\n' };
+    if (hostname === 'claude.ai' && pathname === '/cdn-cgi/trace') return { body: 'loc=HK\n' };
+    if (hostname === 'claude.ai' && pathname === '/') return { status: 200, body: '' };
+    if (hostname === 'gemini.google.com' && pathname === '/app') return { body: 'Gemini isn’t currently supported in your country' };
+    if (hostname === 'gemini.google.com' && pathname === '/_/BardChatUi/data/batchexecute') return { body: '[[["wrb.fr","K4WWud","[[\\\"Hong Kong\\\",\\\"S1\\\"]]"]]]' };
     return { status: 404 };
   });
   assert.equal(mixed.output.title, '解锁检测 0/6');
@@ -197,8 +200,9 @@ async function testEventMode() {
   assert.equal(silent.notices.length, 0);
 
   const responder = ip => opts => {
-    if (opts.url.includes('pingan.com.cn')) return { body: { data: { ip: '192.0.2.3', countryIsoCode: 'CN', region: '江苏省', city: '南京市', isp: '电信' } } };
-    if (opts.url === 'https://my.ippure.com/v1/info') return { body: { ip, countryCode: 'JP', country: 'Japan', city: 'Tokyo', fraudScore: 10 } };
+    const { hostname } = new URL(opts.url);
+    if (hostname === 'rmb.pingan.com.cn') return { body: { data: { ip: '192.0.2.3', countryIsoCode: 'CN', region: '江苏省', city: '南京市', isp: '电信' } } };
+    if (hostname === 'my.ippure.com') return { body: { ip, countryCode: 'JP', country: 'Japan', city: 'Tokyo', fraudScore: 10 } };
     return { status: 404 };
   };
   const first = await execute({ $argument: 'Mode=event&Notify=true&MaskIP=true' }, responder('198.51.100.7'));
