@@ -28,6 +28,11 @@ import subprocess
 import sys
 from pathlib import Path
 
+if sys.version_info < (3, 10):
+    raise SystemExit(
+        f"Python 3.10+ is required (running {sys.version_info.major}.{sys.version_info.minor})"
+    )
+
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = ROOT / "scripts"
 RULE_DIR = ROOT / "Rule"
