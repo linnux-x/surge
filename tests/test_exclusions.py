@@ -56,3 +56,19 @@ class ExclusionTests(unittest.TestCase):
                 p.name: {'action': 'exclude', 'reason': 'fixture', 'destination': 'Global'}}, 'entries': []}))
             with patch.object(overrides, 'MANUAL', root), patch.object(overrides, 'MANIFEST', manifest), patch.object(overrides, 'routing_test_domains', return_value=set()), contextlib.redirect_stdout(io.StringIO()):
                 self.assertEqual(overrides.main(), 1)
+
+    def test_exclusions_and_audit_normalize_type_case_and_commas(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            manual = root / 'Manual'
+            manual.mkdir()
+            (manual / 'AI.exclude.txt').write_text('domain-suffix, byteoversea.com, extended-matching\n')
+            self.assertEqual(
+                read_exclusions(manual / 'AI.exclude.txt'),
+                ['domain-suffix, byteoversea.com, extended-matching'],
+            )
+            (root / 'AI.list').write_text('DOMAIN-SUFFIX,byteoversea.com\n')
+            with patch.object(audit_rules, 'RULE_DIR', root), patch.object(audit_rules, 'MANUAL_DIR', manual):
+                findings = audit_rules.check_exclude_coverage()
+            self.assertEqual(len(findings), 1)
+            self.assertEqual(findings[0]['severity'], 'ERROR')

@@ -79,6 +79,17 @@ PAYPAL_CN_DOMAINS = {
     "xoom.net.cn", "xn--bnq297cix3a.cn",
 }
 
+def _is_opaque_subdomain_label(label: str) -> bool:
+    """True for numeric, hex-ID, or short mixed-alphanumeric host labels."""
+    if not label:
+        return False
+    if label.isdigit():
+        return True
+    if all(c in "0123456789abcdef" for c in label) and (any(c.isdigit() for c in label) or len(label) >= 8):
+        return True
+    return len(label) <= 6 and any(c.isdigit() for c in label) and not label.isalpha()
+
+
 def validate_rule_file(lines: list[str], target_name: str) -> list[str]:
     """Validate a rule file's content against Surge syntax and project policies.
 
@@ -103,7 +114,10 @@ def validate_rule_file(lines: list[str], target_name: str) -> list[str]:
     networks: list[tuple[int, ipaddress.IPv4Network | ipaddress.IPv6Network, tuple[str, ...]]] = []
 
     for index, rule in enumerate(lines, start=1):
-        parts = [p.strip() for p in rule.split(",")]
+        if rule.upper().startswith("URL-REGEX,"):
+            parts = ["URL-REGEX", rule.split(",", 1)[1].strip()]
+        else:
+            parts = [p.strip() for p in rule.split(",")]
         rule_type = parts[0].upper()
         low = rule.lower()
 
@@ -198,13 +212,14 @@ def validate_rule_file(lines: list[str], target_name: str) -> list[str]:
 
         if violates_routing_boundary(target_name, ",".join(parts)):
             errors.append(f"{target_name}:{index} rule outside the service boundary: {rule}")
+        options_lower = {p.lower() for p in parts[2:]}
         if target_name == "China.list" and rule_type in {"IP-CIDR", "IP-CIDR6", "IP-ASN"}:
             errors.append(f"{target_name}:{index} IP rule in China.list: {rule}")
         if target_name == "China_IP.list" and rule_type in {"IP-CIDR", "IP-CIDR6", "IP-ASN"} and \
-                ",no-resolve" in low:
+                "no-resolve" in options_lower:
             errors.append(f"{target_name}:{index} no-resolve in China_IP.list: {rule}")
         if target_name != "China_IP.list" and rule_type in {"IP-CIDR", "IP-CIDR6", "IP-ASN"} and \
-                ",no-resolve" not in low:
+                "no-resolve" not in options_lower:
             errors.append(f"{target_name}:{index} missing no-resolve: {rule}")
 
         if target_name == "Microsoft.list" and GITHUB_RE.search(low):
@@ -232,14 +247,7 @@ def validate_rule_file(lines: list[str], target_name: str) -> list[str]:
                     if domain_val.endswith(f".{suffix}"):
                         sub = domain_val[:-(len(suffix) + 1)]
                         first_label = sub.split(".")[0].lower()
-                        is_opaque = (
-                            first_label.isdigit() or
-                            all(c in "0123456789abcdef" for c in first_label) or
-                            (len(first_label) <= 6 and
-                             any(c.isdigit() for c in first_label) and
-                             not first_label.isalpha())
-                        )
-                        if is_opaque:
+                        if _is_opaque_subdomain_label(first_label):
                             errors.append(f"{target_name}:{index} opaque shared subdomain: {rule}")
                         break
 
@@ -257,20 +265,13 @@ def validate_rule_file(lines: list[str], target_name: str) -> list[str]:
 
         # ── Opaque CDN edge nodes ──
         if (target_name != "CDN.list" and target_name not in SHARED_THIRD_PARTY_EXEMPT and
-                rule_type == "DOMAIN" and len(parts) >= 2):
+                rule_type in {"DOMAIN", "DOMAIN-SUFFIX"} and len(parts) >= 2):
             domain_val = parts[1].lower()
             for parent in SHARED_CDN_PARENTS:
-                if domain_val.endswith(f".{parent}") or domain_val == parent:
+                if domain_val.endswith(f".{parent}") or (rule_type == "DOMAIN" and domain_val == parent):
                     sub = domain_val[:-len(parent) - 1] if domain_val.endswith(f".{parent}") else ""
-                    first_label = sub.split(".")[0].lower() if sub else ""
-                    is_opaque = (
-                        first_label.isdigit() or
-                        all(c in "0123456789abcdef" for c in first_label) or
-                        (len(first_label) <= 6 and
-                         any(c.isdigit() for c in first_label) and
-                         not first_label.isalpha())
-                    )
-                    if is_opaque:
+                    # 多级 CNAME 链（如 cl2.apple.com.edgekey.net.globalredir.akadns.net）带明确服务域上下文，仅检查单级边节点标签
+                    if sub and "." not in sub and _is_opaque_subdomain_label(sub):
                         errors.append(f"{target_name}:{index} opaque CDN node: {rule}")
                     break
 

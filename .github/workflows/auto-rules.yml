@@ -76,11 +76,6 @@ jobs:
         # in a fixed order whenever a rule file changes.
         run: python3 scripts/pipeline.py build --all
 
-      - name: Validate, Test and Audit
-        if: ${{ inputs.dry_run == 'true' }}
-        shell: bash
-        run: python3 scripts/pipeline.py verify --online
-
       - name: Sync DNS Mapping Module
         if: ${{ inputs.dry_run == 'true' }}
         shell: bash
@@ -116,6 +111,11 @@ jobs:
           # Upstream has no final newline and BSD/GNU sed disagree about adding one;
           # normalize so local and CI syncs produce identical bytes.
           python3 scripts/validate_dns_module.py --normalize Module/DNS-Mapping.sgmodule
+
+      - name: Validate, Test and Audit
+        if: ${{ inputs.dry_run == 'true' }}
+        shell: bash
+        run: python3 scripts/pipeline.py verify --online
 
       - name: Manual Audit Gate for Full Generation Publishing
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run != 'true' && inputs.manual_audit_confirmed != 'true' }}
@@ -159,10 +159,6 @@ jobs:
           REVIEWED_RUN_ID: ${{ inputs.reviewed_run_id }}
         run: |
           set -euo pipefail
-
-          if [ -f scripts/source_state.next.json ]; then
-            mv scripts/source_state.next.json scripts/source_state.json
-          fi
 
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"

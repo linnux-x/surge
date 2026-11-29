@@ -302,7 +302,7 @@ def diff_manifests() -> int:
             lines.append("```")
             lines.append("")
 
-    REPORT_MD.write_text("\n".join(lines), encoding="utf-8")
+    REPORT_MD.write_text("\n".join(lines) + "\n", encoding="utf-8")
     REPORT_JSON.write_text(
         json.dumps({
             "generated_at": now,
@@ -310,7 +310,7 @@ def diff_manifests() -> int:
             "total_removed": total_removed,
             "total_source_changed": total_changed,
             "diffs": diffs,
-        }, indent=2, ensure_ascii=False),
+        }, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
 
