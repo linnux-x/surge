@@ -1,6 +1,6 @@
 # Looking Glass · 参考路由追踪
 
-安装地址（合并进 main 后可用）：
+安装地址：
 
 ```text
 https://raw.githubusercontent.com/linnux-x/surge/main/Module/RouteTrace.sgmodule

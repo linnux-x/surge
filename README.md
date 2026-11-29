@@ -7,7 +7,7 @@
 
 ## 当前运行方式
 
-- 30 个 Surge 规则集，上游来源由 [sources.py](scripts/sources.py) 统一定义；当前来源数量与归属见生成收据。
+- 35 个 Surge 规则集（30 个含上游来源、5 个手工维护），来源规格由 [sources.py](scripts/sources.py) 统一定义；当前来源数量与归属见生成收据。
 - 维护者本机 **Hermes** 每天北京时间 **05:00** 调用 [`scripts/pipeline.py`](scripts/pipeline.py) 更新规则，并保留 Agent 审阅。实际频率与运行健康以调度配置和执行证据为准，归属见 [SOURCE_OF_TRUTH.md](SOURCE_OF_TRUTH.md)。
 - 更新经分支和 PR 发布，精确提交的 CI 通过后合并 `main`。GitHub Actions 提供手动全量生成和已审阅产物发布。
 - Python 脚本无需第三方 Python 包；本地完整流程需要 **Python 3.10+、curl、Git**，向 GitHub 发布还需已认证的 **GitHub CLI**。
