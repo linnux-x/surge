@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   reconcile:
-    if: github.event.workflow_run.head_branch == 'main'
+    if: github.repository == 'linnux-x/surge' && github.event.workflow_run.head_branch == 'main'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
@@ -37,6 +37,10 @@ jobs:
             --limit 10 \
             --json number,title \
             --jq "map(select(.title == \"${TITLE}\"))[0].number // empty")
+
+          if [ "$CONCLUSION" = "cancelled" ] || [ "$CONCLUSION" = "skipped" ]; then
+            exit 0
+          fi
 
           if [ "$CONCLUSION" != "success" ]; then
             # Backticks are intentional Markdown literals, not shell substitutions.
