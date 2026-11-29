@@ -62,7 +62,7 @@ CIDR 用区间并集比较，残余片段可能多于原规则数量；地址数
 Kelee China 快照标注 2025-09-16，国际快照标注 2026-08-22；采样时间不是快照内容更新时间。
 
 本机原始缓存及完整贡献残余、合成路由探针报告保留于
-`/Users/linnux/Desktop/.automation-state/upstream-audit-20260907/`，不把完整第三方原始列表复制入库。
+`<local-state>/upstream-audit-20260907/`，不把完整第三方原始列表复制入库。
 `adopted-report/` 为本轮贡献，`report/entrypoint-routing-diff.json` 为全部切换的探针对照，
 `replay/entrypoint-rule-diff.json` 为三种入口模式的生成对照。
 

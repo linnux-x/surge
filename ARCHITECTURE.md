@@ -8,7 +8,7 @@
 
 这是一个以文件为接口的规则构建与分发流水线，没有常驻后端或数据库。
 核心脚本使用 Python 3.10+ 标准库，生成器通过 curl 下载，发布依赖 Git 和 GitHub CLI。
-30 个规则集共享 43 个上游 URL（2026-11-02 China_IP 改为 Loyalsoldier 单源；2026-11-01 新增 Sukka 港台日美四份地区流媒体与全量 stream；2026-10-30 移除全覆盖的 SukkaW Telegram IP；下文验证记录保留当时的数字）；`Rule/*.list` 和公开配置路径是下游契约。
+35 个规则集，其中 30 个共享 43 个上游 URL、5 个由 `Rule/Manual` 独立维护（2026-11-02 China_IP 改为 Loyalsoldier 单源；2026-11-01 新增 Sukka 港台日美四份地区流媒体与全量 stream；2026-10-30 移除全覆盖的 SukkaW Telegram IP；下文验证记录保留当时的数字）；`Rule/*.list` 和公开配置路径是下游契约。
 
 `pipeline.py` 按下图顺序编排探测、生成与派生产物，CI 与每日任务均通过它运行。
 
@@ -61,7 +61,7 @@ CI 检查语法、策略、收据、单元测试和路由结果；生产任务�
 - `Rule/.sources/<name>.json` 只在规则文件内容变化时随之更新，缺失时回填；内容不变时不移动固定的快照。`--offline` 不访问网络，缺快照即失败；校验器要求记录与 `sources.py` 的来源一致（2026-11-02 起）。
 - 重新生成后若只有 `# UPDATED:` 头部不同，保留已发布文件原字节；`UPDATED` 表示正文最后一次变化的时间（2026-11-02 起）。
 - 生成顺序仍来自 `RULE_SPECS`，不依赖集合迭代顺序；空增量选择不生成规则。
-- 22 个规则集参与 Global 精确文本裁剪；`Apple_CN.list` 额外触发重建，但不参与裁剪。两者不可直接合并成同一语义。
+- 29 个规则集参与 Global 精确文本裁剪；`Apple_CN.list` 额外触发重建，但不参与裁剪。两者不可直接合并成同一语义。
 - CIDR 仅在严格父子网段且选项完全相同的情况下裁剪；等价网段、不同选项、重复选项和非法输入保持原行为。
 - `no-resolve` 影响 DNS 求值，first-match 顺序影响最终策略，均不能作为格式噪声删除。依据：[官方 IP 规则](https://manual.nssurge.com/rules/ip.html)、[规则求值顺序](https://manual.nssurge.com/rules/overview.html)。
 - 保留 `prune_redundant_cidr(Path)` 兼容入口、日志和返回值；生成过程改用内存行列表，仍保留临时文件验证后替换、文件权限和失败清理。
