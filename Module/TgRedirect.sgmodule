@@ -2,7 +2,7 @@
 #!desc = 将 https://t.me/... 重定向到你选择的客户端（tg/sg/turrit/ime/ng/lingo）
 #!author = b
 #!category=TG跳转
-#!arguments = Client:"Telegram"
+#!arguments = Client:Telegram
 #!arguments-desc = Client: Telegram/Swiftgram/Turrit/iMe/Nicegram/Lingogram 或 tg/sg/turrit/ime/ng/lingo
 # 复制于 2026-11-11，已检查并优化；模块功能与来源说明见 AuditedModules.md；版权归原作者，不适用本仓库的 MIT 许可证。
 # 模块来源：https://raw.githubusercontent.com/Yu9191/Rewrite/main/TgRedirect.sgmodule（sha256 2a8f176f40a1cc97…）

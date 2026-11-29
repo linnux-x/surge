@@ -192,7 +192,7 @@ function getArgumentTokens() {
     for (var i = 0; i < pairs.length; i++) {
       var idx = pairs[i].indexOf("=");
       if (idx > 0 && pairs[i].slice(0, idx) === "tokens") {
-        try { return decodeURIComponent(pairs[i].slice(idx + 1)); }
+        try { return decodeURIComponent(pairs[i].slice(idx + 1)).trim().replace(/^["'](.*)["']$/, "$1"); }
         catch (e) { return "[invalid]"; }
       }
     }
