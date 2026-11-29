@@ -136,3 +136,62 @@ DOMAIN-SUFFIX,dcn01.ps5.update.playstation.net
 
 # The TikTok Pixel host follows the existing tiktok.com domain rule.
 DOMAIN-SUFFIX,analytics.tiktok.com
+
+# Non-CN institutions, parked/dead domains, and typo hosts mistakenly listed upstream.
+DOMAIN-SUFFIX,redacted.ch
+DOMAIN-SUFFIX,mpg.de
+DOMAIN-SUFFIX,uni-bielefeld.de
+DOMAIN-SUFFIX,1passwordusercontent.com
+DOMAIN,origin-a.akamaihd.ne
+DOMAIN,media.joycorp.co.kr
+DOMAIN,mgugaklive.nowcdn.co.kr
+DOMAIN,hls.cdn.ua
+DOMAIN,livecdnh2.tvanywhere.ae
+DOMAIN,tv.nknews.org
+DOMAIN,aljazeera-eng-hd-live.hls.adaptive.level3.net
+
+# Overseas radio/IPTV hosts from upstream China lists belong outside direct China rules.
+DOMAIN,hls-1.wamu.org
+DOMAIN,hls.kqed.org
+DOMAIN,stream.houstonpublicmedia.org
+DOMAIN,stream.wbez.org
+DOMAIN,stream2.cprnetwork.org
+DOMAIN,nis.stream.publicradio.org
+DOMAIN,hls.wlrn.mobi
+DOMAIN,wowza-stream.wbur.org
+DOMAIN,wowza.montevideo.com.uy
+DOMAIN,stream0.tv41.ru
+DOMAIN,stream1.shopch.jp
+DOMAIN,movie.mcas.jp
+DOMAIN,cast.news98.com.tw
+DOMAIN,fm901.cityfm.tw
+DOMAIN,fm929.cityfm.tw
+DOMAIN,fm971.cityfm.tw
+DOMAIN,fm983.cityfm.tw
+DOMAIN,stream.superfm99-1.com.tw
+
+# Duplicate/shadowed overseas sites and IPTV streams already covered by Global/GlobalMedia.
+DOMAIN-SUFFIX,liyuans.com
+DOMAIN,live.ntdimg.com
+DOMAIN,live2.ntdimg.com
+DOMAIN,live02.rfi.fr
+DOMAIN,wowza.ner.gov.tw
+DOMAIN,slive.ytn.co.kr
+DOMAIN,media.fantv.hk
+DOMAIN,cast.uforadio.com.tw
+DOMAIN,6.mms.vlog.xuite.net
+DOMAIN,1hdru-hls-otcnet.cdnvideo.ru
+DOMAIN,hls-video01.cdnvideo.ru
+DOMAIN,icecast-ruvr.cdnvideo.ru
+DOMAIN,live-echotv.cdnvideo.ru
+DOMAIN,live.ugratv.cdnvideo.ru
+DOMAIN,gpb-hls.streamguys1.com
+DOMAIN,kcrw.streamguys1.com
+DOMAIN,kjzz.streamguys1.com
+DOMAIN,kpbs-wowza.streamguys1.com
+DOMAIN,kut-hls.streamguys1.com
+DOMAIN,kwmu-flash.streamguys1.com
+DOMAIN,rfcmedia.streamguys1.com
+DOMAIN,wosu.streamguys1.com
+DOMAIN,wuwm.streamguys1.com
+DOMAIN,www.cbsnews.com
