@@ -1,19 +1,196 @@
 {
-  "generated_at": "2026-11-30T08:59:35.954729",
-  "total_added": 0,
-  "total_removed": 29,
-  "total_source_changed": 0,
+  "generated_at": "2026-11-30T15:35:12.099932",
+  "total_added": 63,
+  "total_removed": 42,
+  "total_source_changed": 2,
   "diffs": [
     {
       "file": "AI.list",
       "prev_total": 751,
-      "curr_total": 751,
-      "added_count": 0,
+      "curr_total": 784,
+      "added_count": 33,
       "removed_count": 0,
-      "source_changed_count": 0,
-      "added_sample": [],
+      "source_changed_count": 2,
+      "added_sample": [
+        {
+          "id": "052010aaf89d",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,plannotator.ai"
+        },
+        {
+          "id": "0b1f2ebe8564",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,comfyci.org"
+        },
+        {
+          "id": "0d32e0b5d06f",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,dreamgen.com"
+        },
+        {
+          "id": "12c889124300",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,deepwiki.com"
+        },
+        {
+          "id": "2ed68a35cca2",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,anythingllm.com"
+        },
+        {
+          "id": "3856a6116df0",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN,openai.qualtrics.com"
+        },
+        {
+          "id": "3ff484234224",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,coderabbit.gallery.vsassets.io"
+        },
+        {
+          "id": "40dca01ce6de",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,novelai.net"
+        },
+        {
+          "id": "4ada3d2df618",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,syntx.ai"
+        },
+        {
+          "id": "4c3e55b75c63",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,openspec.dev"
+        },
+        {
+          "id": "56762a488d29",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,moonshot.ai"
+        },
+        {
+          "id": "5c219a815f3f",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,kimi.ai"
+        },
+        {
+          "id": "659ed0a9cd85",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,minimax.io"
+        },
+        {
+          "id": "6c6c51bf6675",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,arena.ai"
+        },
+        {
+          "id": "834282953bca",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,context7.com"
+        },
+        {
+          "id": "8a0861326d2b",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,deepwiki.org"
+        },
+        {
+          "id": "8da9c4751c98",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,spicywriter.com"
+        },
+        {
+          "id": "95aef813a956",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,oystermercury.top"
+        },
+        {
+          "id": "9c1e83ead256",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,typesafe.ai"
+        },
+        {
+          "id": "a7c70c72cec9",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,mozilla.ai"
+        },
+        {
+          "id": "ab15b437afe8",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,notegpt.io"
+        },
+        {
+          "id": "ad35ea1d73e6",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,clawhub.ai"
+        },
+        {
+          "id": "b605844078b6",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,copilot.com"
+        },
+        {
+          "id": "bba344715e37",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,dola.com"
+        },
+        {
+          "id": "c26f76dd23bc",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,ai.azure.com"
+        },
+        {
+          "id": "c7dd4aa0f8c5",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,tapnow.ai"
+        },
+        {
+          "id": "d18d979d2495",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,copilot-stg.com"
+        },
+        {
+          "id": "df13fc3c43f1",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN,copilot-telemetry-service.githubusercontent.com"
+        },
+        {
+          "id": "e4c8a401853f",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,tripo3d.ai"
+        },
+        {
+          "id": "e6b18e67eefa",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,magnific.com"
+        },
+        {
+          "id": "edc06f620cd6",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,agentclientprotocol.com"
+        },
+        {
+          "id": "ef42f831fef0",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,sider.ai"
+        },
+        {
+          "id": "f3b2c7c16e0b",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,talkai.info"
+        }
+      ],
       "removed_sample": [],
-      "source_changed_sample": []
+      "source_changed_sample": [
+        {
+          "id": "2ee8b7b89090",
+          "old_source": "Rabbit-Spec AIGC",
+          "new_source": "SukkaW AI"
+        },
+        {
+          "id": "fe0aaee956fd",
+          "old_source": "ConnersHua AI",
+          "new_source": "Rabbit-Spec AIGC"
+        }
+      ]
     },
     {
       "file": "AdBlock.list",
@@ -94,154 +271,13 @@
     },
     {
       "file": "China.list",
-      "prev_total": 110616,
+      "prev_total": 110588,
       "curr_total": 110588,
       "added_count": 0,
-      "removed_count": 28,
+      "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "0677aa4b8aff",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN-SUFFIX,platform.dell.com"
-        },
-        {
-          "id": "1ac203341adf",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN-SUFFIX,qualcomm.cn.cdn.cloudflare.net"
-        },
-        {
-          "id": "1c20e08d6704",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,ksn-tcert.geoksn.kaspersky.com"
-        },
-        {
-          "id": "242bd4aaf9ed",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,config.uca.cloud.unity3d.com"
-        },
-        {
-          "id": "350a2c1b7c31",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,ksn-dc1.geoksn.kaspersky.com"
-        },
-        {
-          "id": "365a7cf77291",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN-SUFFIX,cn-cdn1.skymansion.net"
-        },
-        {
-          "id": "42cf875e93cc",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,ksn-verdict.geoksn.kaspersky.com"
-        },
-        {
-          "id": "451906d605cc",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,activate.activation-v2.kaspersky.com"
-        },
-        {
-          "id": "49e0da614089",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN-SUFFIX,sectigochina.com.cdn.cloudflare.net"
-        },
-        {
-          "id": "4e9f4ca97315",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,ksn-mdr.geoksn.kaspersky.com"
-        },
-        {
-          "id": "5b51ab276591",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN-SUFFIX,cdn.jetbrains.com"
-        },
-        {
-          "id": "6e07f4faa91e",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,download.jetbrains.com"
-        },
-        {
-          "id": "77a28ea57344",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,cdp.cloud.unity3d.com"
-        },
-        {
-          "id": "79663343bfaf",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,ksn-kas.geoksn.kaspersky.com"
-        },
-        {
-          "id": "834dac672bb0",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,cdn.angruo.com"
-        },
-        {
-          "id": "83b777269fb3",
-          "source": "SukkaW Domestic",
-          "rule": "DOMAIN,dl.ubnt.com"
-        },
-        {
-          "id": "863145f68104",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,ksn-file.geoksn.kaspersky.com"
-        },
-        {
-          "id": "a01eda8ce135",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,refresh-bkg.activation-v2.kaspersky.com"
-        },
-        {
-          "id": "af0a83def510",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,ksn-dc1-cert.geoksn.kaspersky.com"
-        },
-        {
-          "id": "ca1d42410945",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,activation-v2.kaspersky.com"
-        },
-        {
-          "id": "d119d8587f5e",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,ksn-dc1-file.geoksn.kaspersky.com"
-        },
-        {
-          "id": "d2d50cafd40f",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,ksn-cinfo.geoksn.kaspersky.com"
-        },
-        {
-          "id": "e05c11790353",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,ksn-crypto-wifiplus.geoksn.kaspersky.com"
-        },
-        {
-          "id": "e4687299bbd4",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,ksn-info.geoksn.kaspersky.com"
-        },
-        {
-          "id": "e5eba623dec1",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN-SUFFIX,api.crisp.chat"
-        },
-        {
-          "id": "ec5c25d1aff7",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN-SUFFIX,cn.sc.com"
-        },
-        {
-          "id": "f60381fe4f33",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,client.amplifi.com"
-        },
-        {
-          "id": "ff451ac2accf",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,ksn-url.geoksn.kaspersky.com"
-        }
-      ],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
@@ -291,11 +327,32 @@
     {
       "file": "Download.list",
       "prev_total": 1609,
-      "curr_total": 1609,
-      "added_count": 0,
+      "curr_total": 1613,
+      "added_count": 4,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [],
+      "added_sample": [
+        {
+          "id": "88eb7a187114",
+          "source": "SukkaW Download",
+          "rule": "DOMAIN,beta.armbian.com"
+        },
+        {
+          "id": "9324dc429685",
+          "source": "SukkaW Download",
+          "rule": "DOMAIN-SUFFIX,sbcmirror.org"
+        },
+        {
+          "id": "9867549ff55a",
+          "source": "SukkaW Download",
+          "rule": "DOMAIN,apt.armbian.com"
+        },
+        {
+          "id": "ed369e12da97",
+          "source": "SukkaW Download",
+          "rule": "DOMAIN,github.armbian.com"
+        }
+      ],
       "removed_sample": [],
       "source_changed_sample": []
     },
@@ -312,17 +369,137 @@
     },
     {
       "file": "Global.list",
-      "prev_total": 24622,
-      "curr_total": 24621,
+      "prev_total": 24621,
+      "curr_total": 24596,
       "added_count": 0,
-      "removed_count": 1,
+      "removed_count": 25,
       "source_changed_count": 0,
       "added_sample": [],
       "removed_sample": [
         {
-          "id": "96ff4dd1b8d6",
+          "id": "052010aaf89d",
           "source": "blackmatrix7 Global",
-          "rule": "DOMAIN,ztedevices.com"
+          "rule": "DOMAIN-SUFFIX,plannotator.ai"
+        },
+        {
+          "id": "0b1f2ebe8564",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,comfyci.org"
+        },
+        {
+          "id": "0d32e0b5d06f",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,dreamgen.com"
+        },
+        {
+          "id": "12c889124300",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,deepwiki.com"
+        },
+        {
+          "id": "2ed68a35cca2",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,anythingllm.com"
+        },
+        {
+          "id": "40dca01ce6de",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,novelai.net"
+        },
+        {
+          "id": "4ada3d2df618",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,syntx.ai"
+        },
+        {
+          "id": "4c3e55b75c63",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,openspec.dev"
+        },
+        {
+          "id": "6c6c51bf6675",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,arena.ai"
+        },
+        {
+          "id": "8a0861326d2b",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,deepwiki.org"
+        },
+        {
+          "id": "8da9c4751c98",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,spicywriter.com"
+        },
+        {
+          "id": "95aef813a956",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,oystermercury.top"
+        },
+        {
+          "id": "9c1e83ead256",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,typesafe.ai"
+        },
+        {
+          "id": "a7c70c72cec9",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,mozilla.ai"
+        },
+        {
+          "id": "ab15b437afe8",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,notegpt.io"
+        },
+        {
+          "id": "ad35ea1d73e6",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,clawhub.ai"
+        },
+        {
+          "id": "b605844078b6",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,copilot.com"
+        },
+        {
+          "id": "bba344715e37",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,dola.com"
+        },
+        {
+          "id": "c7dd4aa0f8c5",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,tapnow.ai"
+        },
+        {
+          "id": "d18d979d2495",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,copilot-stg.com"
+        },
+        {
+          "id": "e4c8a401853f",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,tripo3d.ai"
+        },
+        {
+          "id": "e6b18e67eefa",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,magnific.com"
+        },
+        {
+          "id": "edc06f620cd6",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,agentclientprotocol.com"
+        },
+        {
+          "id": "ef42f831fef0",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,sider.ai"
+        },
+        {
+          "id": "f3b2c7c16e0b",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,talkai.info"
         }
       ],
       "source_changed_sample": []
@@ -440,12 +617,229 @@
     {
       "file": "Speedtest.list",
       "prev_total": 1711,
-      "curr_total": 1711,
-      "added_count": 0,
-      "removed_count": 0,
+      "curr_total": 1720,
+      "added_count": 26,
+      "removed_count": 17,
       "source_changed_count": 0,
-      "added_sample": [],
-      "removed_sample": [],
+      "added_sample": [
+        {
+          "id": "0cc435ecaed2",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,teste.freedomnetwork.net.br"
+        },
+        {
+          "id": "1b2d33f3bf55",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest4.ekowebtech.net"
+        },
+        {
+          "id": "2785a4313085",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,teste.suprainternet.com.br"
+        },
+        {
+          "id": "281c33e17703",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest.ecmnet.com.br"
+        },
+        {
+          "id": "2c1a5f959732",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest-pd.wifiweb.it"
+        },
+        {
+          "id": "2eb8f5fe1b78",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,ookla.speedtest.freethought-internet.co.uk"
+        },
+        {
+          "id": "2f5b21ad1814",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest-adl.sa.au.hostuniversal.com.au"
+        },
+        {
+          "id": "3307fbfaba51",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,st3.surajnetwork.com"
+        },
+        {
+          "id": "435df8f008e0",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest.respawnhost.com"
+        },
+        {
+          "id": "4d517e99e743",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,mns.i-systems.com"
+        },
+        {
+          "id": "52138baf5666",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest-mum.froze.in"
+        },
+        {
+          "id": "56e9dda42623",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedteste.netfast.com.br"
+        },
+        {
+          "id": "5b59c5167680",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,sqaookla.ddns.net"
+        },
+        {
+          "id": "5dc175d6c501",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,teste.tstelecomltda.com.br"
+        },
+        {
+          "id": "6bd15d569f45",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,velocidade.csrnetwork.com.br"
+        },
+        {
+          "id": "6db06cea3422",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest.internetarribes.es"
+        },
+        {
+          "id": "76c205f9d894",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest.linknetbv.com"
+        },
+        {
+          "id": "86b839ab050c",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,velocidade.4wnet.com.br"
+        },
+        {
+          "id": "99d636115e4d",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest.kdatacenter.com"
+        },
+        {
+          "id": "9a9d86f925e8",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest.mumbai.charotarbroadband.in"
+        },
+        {
+          "id": "a8bb5b056ce9",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,ookla.speedking.in"
+        },
+        {
+          "id": "b53342228c43",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest.10gtelecomindia.com"
+        },
+        {
+          "id": "c7b8753ec5cd",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest.wiprabroadband.in"
+        },
+        {
+          "id": "dcca764529f0",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,ams.speedtest.rustbanned.net"
+        },
+        {
+          "id": "ed7d4d98e7e6",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest.reticule.in"
+        },
+        {
+          "id": "f0ad1384348c",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest.g5nortetelecom.com.br"
+        }
+      ],
+      "removed_sample": [
+        {
+          "id": "0b29229a46f7",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,velocidade.idnetttelecom.com.br"
+        },
+        {
+          "id": "42a36a3fbaf2",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speed.megasyy.com"
+        },
+        {
+          "id": "4571f1abe520",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtestmacapa.webflash.net.br"
+        },
+        {
+          "id": "6fba4db4689f",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,ihgtelecom.brsserver.com.br"
+        },
+        {
+          "id": "6fbf06a1c59f",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest.hynetwifi.it"
+        },
+        {
+          "id": "73ae62b70286",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,seednet-tc1.seed.net.tw"
+        },
+        {
+          "id": "8b40d9ed9e30",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtestvlc.zafirotelecom.com"
+        },
+        {
+          "id": "8fb9855a4808",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,reikonteste.reikoninternet.com.br"
+        },
+        {
+          "id": "91dd7903cffa",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest.conectaamazonia.com.br"
+        },
+        {
+          "id": "9ef50333ec52",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtestmoh1.airtelbroadband.in"
+        },
+        {
+          "id": "a933b6c67760",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest.wsp.net.br"
+        },
+        {
+          "id": "b39848e99989",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest01.mel1.spintel.net.au"
+        },
+        {
+          "id": "b459f06c8705",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,sp1.gleamnet.in"
+        },
+        {
+          "id": "d980d4d61909",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,imrteixeira.brsserver.com.br"
+        },
+        {
+          "id": "deb96404f7b3",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest.amazontelecom.com.br"
+        },
+        {
+          "id": "e4aaf5d1188d",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,speedtest.redevisualnet.com.br"
+        },
+        {
+          "id": "f49392ed724e",
+          "source": "SukkaW Speedtest Servers International",
+          "rule": "DOMAIN,test.accesso.net.br"
+        }
+      ],
       "source_changed_sample": []
     },
     {

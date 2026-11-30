@@ -1,9 +1,9 @@
 # NAME: Download
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-11-28 05:00:37 +0800
+# UPDATED: 2026-11-30 15:35:08 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 1609
+# TOTAL: 1613
 
 # ======= Manual Rules ========
 # Preserve the S3 path-style endpoint without matching virtual-hosted buckets.
@@ -123,6 +123,10 @@ DOMAIN,security.debian.org
 DOMAIN,cloudfront.debian.net
 DOMAIN,debian-archive.trafficmanager.net
 DOMAIN,repo.debiancn.org
+DOMAIN,apt.armbian.com
+DOMAIN,beta.armbian.com
+DOMAIN,github.armbian.com
+DOMAIN-SUFFIX,sbcmirror.org
 DOMAIN-SUFFIX,archive.ubuntu.com
 DOMAIN-SUFFIX,ports.ubuntu.com
 DOMAIN,security.ubuntu.com
