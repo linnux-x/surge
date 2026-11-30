@@ -1,76 +1,59 @@
 # Surge Rule Diff Report
-Generated: 2026-11-29T23:26:45.366521
+Generated: 2026-11-30T08:59:35.954729
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
-| Files changed | 1 |
+| Files changed | 2 |
 | Rules added | 0 |
-| Rules removed | 53 |
+| Rules removed | 29 |
 | Source attribution changed | 0 |
 
 ## Per-File Changes
 
 | File | Prev | Curr | Added | Removed | Source Δ |
 |------|------|------|-------|---------|----------|
-| China.list | 110669 | 110616 | +0 | -53 | ~0 |
+| China.list | 110616 | 110588 | +0 | -28 | ~0 |
+| Global.list | 24622 | 24621 | +0 | -1 | ~0 |
 
 ## China.list
 
-**Removed: 53** (showing first 53)
+**Removed: 28** (showing first 28)
 ```
-  - [blackmatrix7 ChinaMaxNoIP Domain] 030f0a1236dc  DOMAIN,live2.ntdimg.com
-  - [blackmatrix7 ChinaMaxNoIP Domain] 06b35551e829  DOMAIN,wuwm.streamguys1.com
-  - [blackmatrix7 ChinaMaxNoIP Domain] 072b316c1beb  DOMAIN,mgugaklive.nowcdn.co.kr
-  - [blackmatrix7 ChinaMaxNoIP Domain] 0968ef07d079  DOMAIN-SUFFIX,uni-bielefeld.de
-  - [blackmatrix7 ChinaMaxNoIP Domain] 096bdf66b892  DOMAIN,fm901.cityfm.tw
-  - [blackmatrix7 ChinaMaxNoIP Domain] 0f4360c90583  DOMAIN,hls.cdn.ua
-  - [blackmatrix7 ChinaMaxNoIP Domain] 0f723228a730  DOMAIN,kcrw.streamguys1.com
-  - [blackmatrix7 ChinaMaxNoIP Domain] 1667e7cbf356  DOMAIN,fm971.cityfm.tw
-  - [blackmatrix7 ChinaMaxNoIP Domain] 1e4d4b3f994b  DOMAIN,fm983.cityfm.tw
-  - [blackmatrix7 ChinaMaxNoIP Domain] 1edc66c0dfee  DOMAIN-SUFFIX,mpg.de
-  - [blackmatrix7 ChinaMaxNoIP Domain] 2c7e5d0d354b  DOMAIN,fm929.cityfm.tw
-  - [Rabbit-Spec China] 2e938b8bfbe6  DOMAIN-SUFFIX,liyuans.com
-  - [blackmatrix7 ChinaMaxNoIP Domain] 2f02d51a3e05  DOMAIN,rfcmedia.streamguys1.com
-  - [blackmatrix7 ChinaMaxNoIP Domain] 30ad6df92175  DOMAIN,live.ugratv.cdnvideo.ru
-  - [blackmatrix7 ChinaMaxNoIP Domain] 363c15689016  DOMAIN,kpbs-wowza.streamguys1.com
-  - [blackmatrix7 ChinaMaxNoIP Domain] 37436c7b2abc  DOMAIN,origin-a.akamaihd.ne
-  - [blackmatrix7 ChinaMaxNoIP Domain] 39e63286bc5e  DOMAIN,stream.wbez.org
-  - [blackmatrix7 ChinaMaxNoIP Domain] 4a82dc2b5646  DOMAIN,stream1.shopch.jp
-  - [blackmatrix7 ChinaMaxNoIP Domain] 4c0fffb06baf  DOMAIN,cast.news98.com.tw
-  - [blackmatrix7 ChinaMaxNoIP Domain] 4ff7cd45a7b0  DOMAIN,1hdru-hls-otcnet.cdnvideo.ru
-  - [blackmatrix7 ChinaMaxNoIP Domain] 526079caa628  DOMAIN,kut-hls.streamguys1.com
-  - [blackmatrix7 ChinaMaxNoIP Domain] 5b4b1de023d3  DOMAIN,slive.ytn.co.kr
-  - [blackmatrix7 ChinaMaxNoIP Domain] 5e07d1ed67f8  DOMAIN,stream2.cprnetwork.org
-  - [blackmatrix7 ChinaMaxNoIP Domain] 5e7c7404ad8d  DOMAIN,cast.uforadio.com.tw
-  - [blackmatrix7 ChinaMaxNoIP Domain] 6b16ebc1b608  DOMAIN,tv.nknews.org
-  - [blackmatrix7 ChinaMaxNoIP Domain] 6e928d212003  DOMAIN,live.ntdimg.com
-  - [blackmatrix7 ChinaMaxNoIP Domain] 739a1ae0e524  DOMAIN,wowza.montevideo.com.uy
-  - [blackmatrix7 ChinaMaxNoIP Domain] 759bebc41866  DOMAIN,icecast-ruvr.cdnvideo.ru
-  - [Rabbit-Spec China] 7bd5ac010a46  DOMAIN-SUFFIX,1passwordusercontent.com
-  - [blackmatrix7 ChinaMaxNoIP Domain] 7f3ee47f8cef  DOMAIN,wowza.ner.gov.tw
-  - [blackmatrix7 ChinaMaxNoIP Domain] 8792a7378843  DOMAIN,wowza-stream.wbur.org
-  - [blackmatrix7 ChinaMaxNoIP Domain] 8be3a82487f7  DOMAIN,media.joycorp.co.kr
-  - [blackmatrix7 ChinaMaxNoIP Domain] 9a6319793271  DOMAIN,live-echotv.cdnvideo.ru
-  - [blackmatrix7 ChinaMaxNoIP Domain] 9d735d801841  DOMAIN,stream.superfm99-1.com.tw
-  - [blackmatrix7 ChinaMaxNoIP Domain] 9f4daa6ac42f  DOMAIN,wosu.streamguys1.com
-  - [blackmatrix7 ChinaMaxNoIP Domain] 9f92068e08aa  DOMAIN,live02.rfi.fr
-  - [blackmatrix7 ChinaMaxNoIP Domain] a6dd19329449  DOMAIN,6.mms.vlog.xuite.net
-  - [blackmatrix7 ChinaMaxNoIP Domain] a87d788e200b  DOMAIN,hls.kqed.org
-  - [blackmatrix7 ChinaMaxNoIP Domain] b82686d77721  DOMAIN,nis.stream.publicradio.org
-  - [blackmatrix7 ChinaMaxNoIP Domain] c02acaf3db65  DOMAIN,hls-video01.cdnvideo.ru
-  - [blackmatrix7 ChinaMaxNoIP Domain] c8a9507b837f  DOMAIN,gpb-hls.streamguys1.com
-  - [blackmatrix7 ChinaMaxNoIP Domain] cd8e878b4a5a  DOMAIN,www.cbsnews.com
-  - [blackmatrix7 ChinaMaxNoIP Domain] cfea19fac1ba  DOMAIN,aljazeera-eng-hd-live.hls.adaptive.level3.net
-  - [blackmatrix7 ChinaMaxNoIP Domain] d465c951966f  DOMAIN,stream0.tv41.ru
-  - [blackmatrix7 ChinaMaxNoIP Domain] daeca860f0e7  DOMAIN,kjzz.streamguys1.com
-  - [blackmatrix7 ChinaMaxNoIP Domain] e1ba676bef75  DOMAIN,movie.mcas.jp
-  - [blackmatrix7 ChinaMaxNoIP Domain] edf14a824674  DOMAIN-SUFFIX,redacted.ch
-  - [blackmatrix7 ChinaMaxNoIP Domain] eef4f2500736  DOMAIN,kwmu-flash.streamguys1.com
-  - [blackmatrix7 ChinaMaxNoIP Domain] f47171351bdf  DOMAIN,livecdnh2.tvanywhere.ae
-  - [blackmatrix7 ChinaMaxNoIP Domain] f59ea0f86da3  DOMAIN,hls.wlrn.mobi
-  - [blackmatrix7 ChinaMaxNoIP Domain] f8331de1bf48  DOMAIN,hls-1.wamu.org
-  - [blackmatrix7 ChinaMaxNoIP Domain] f9fd23048f61  DOMAIN,media.fantv.hk
-  - [blackmatrix7 ChinaMaxNoIP Domain] fe484dd71321  DOMAIN,stream.houstonpublicmedia.org
+  - [blackmatrix7 ChinaMaxNoIP Domain] 0677aa4b8aff  DOMAIN-SUFFIX,platform.dell.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] 1ac203341adf  DOMAIN-SUFFIX,qualcomm.cn.cdn.cloudflare.net
+  - [blackmatrix7 ChinaMaxNoIP Domain] 1c20e08d6704  DOMAIN,ksn-tcert.geoksn.kaspersky.com
+  - [Rabbit-Spec China] 242bd4aaf9ed  DOMAIN,config.uca.cloud.unity3d.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] 350a2c1b7c31  DOMAIN,ksn-dc1.geoksn.kaspersky.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] 365a7cf77291  DOMAIN-SUFFIX,cn-cdn1.skymansion.net
+  - [blackmatrix7 ChinaMaxNoIP Domain] 42cf875e93cc  DOMAIN,ksn-verdict.geoksn.kaspersky.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] 451906d605cc  DOMAIN,activate.activation-v2.kaspersky.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] 49e0da614089  DOMAIN-SUFFIX,sectigochina.com.cdn.cloudflare.net
+  - [blackmatrix7 ChinaMaxNoIP Domain] 4e9f4ca97315  DOMAIN,ksn-mdr.geoksn.kaspersky.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] 5b51ab276591  DOMAIN-SUFFIX,cdn.jetbrains.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] 6e07f4faa91e  DOMAIN,download.jetbrains.com
+  - [Rabbit-Spec China] 77a28ea57344  DOMAIN,cdp.cloud.unity3d.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] 79663343bfaf  DOMAIN,ksn-kas.geoksn.kaspersky.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] 834dac672bb0  DOMAIN,cdn.angruo.com
+  - [SukkaW Domestic] 83b777269fb3  DOMAIN,dl.ubnt.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] 863145f68104  DOMAIN,ksn-file.geoksn.kaspersky.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] a01eda8ce135  DOMAIN,refresh-bkg.activation-v2.kaspersky.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] af0a83def510  DOMAIN,ksn-dc1-cert.geoksn.kaspersky.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] ca1d42410945  DOMAIN,activation-v2.kaspersky.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] d119d8587f5e  DOMAIN,ksn-dc1-file.geoksn.kaspersky.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] d2d50cafd40f  DOMAIN,ksn-cinfo.geoksn.kaspersky.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] e05c11790353  DOMAIN,ksn-crypto-wifiplus.geoksn.kaspersky.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] e4687299bbd4  DOMAIN,ksn-info.geoksn.kaspersky.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] e5eba623dec1  DOMAIN-SUFFIX,api.crisp.chat
+  - [blackmatrix7 ChinaMaxNoIP Domain] ec5c25d1aff7  DOMAIN-SUFFIX,cn.sc.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] f60381fe4f33  DOMAIN,client.amplifi.com
+  - [blackmatrix7 ChinaMaxNoIP Domain] ff451ac2accf  DOMAIN,ksn-url.geoksn.kaspersky.com
+```
+
+## Global.list
+
+**Removed: 1** (showing first 1)
+```
+  - [blackmatrix7 Global] 96ff4dd1b8d6  DOMAIN,ztedevices.com
 ```
