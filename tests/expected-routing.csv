@@ -1422,3 +1422,13 @@ ksn-url.geoksn.kaspersky.com,Global.list,Global,Kaspersky 境外遥测节点消�
 ksn-verdict.geoksn.kaspersky.com,Global.list,Global,Kaspersky 境外遥测节点消除 China 重复项
 ztedevices.com,China.list,DIRECT,中兴设备服务域名实测全量解析至国内节点恢复直连
 www.ztedevices.com,China.list,DIRECT,中兴设备服务子域解析至国内节点恢复直连
+apple-relay.mask.apple-dns.net,Apple_AI.list,Apple_AI,Apple Private Relay 保持在 Apple_AI
+o33249.ingest.us.sentry.io,Global.list,Global,Sentry 不透明组织遥测端点保持在 Global
+o1158394.ingest.us.sentry.io,Global.list,Global,Sentry 不透明组织遥测端点保持在 Global
+http-intake.logs.us5.datadoghq.com,Global.list,Global,Datadog 通用日志上报入口保持在 Global
+envato.com,Global.list,Global,数字素材市场平台保持在 Global
+envato-static.com,FINAL,Global,Envato 静态资源保持既有兜底分流
+envatousercontent.com,FINAL,Global,Envato 用户内容资源保持既有兜底分流
+themeforest.net,Global.list,Global,模板市场平台保持在 Global
+liveperson.net,Global.list,Global,企业客服 SaaS 保持在 Global
+lpsnmedia.net,Global.list,Global,企业客服 CDN 保持在 Global

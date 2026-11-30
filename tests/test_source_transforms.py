@@ -86,6 +86,32 @@ class SourceTransformTests(unittest.TestCase):
         retained = ['DOMAIN-SUFFIX,byteoversea.net', 'DOMAIN,api.openai.com']
         self.assertEqual(filter_candidates(candidates + retained, exclude), retained)
 
+    def test_ai_excludes_shared_telemetry_relay_marketplace_and_support_hosts(self):
+        exclude = Path(__file__).resolve().parents[1] / 'Rule/Manual/AI.exclude.txt'
+        shared_hosts = (
+            'apple-relay.mask.apple-dns.net',
+            'o33249.ingest.us.sentry.io',
+            'o1158394.ingest.us.sentry.io',
+            'http-intake.logs.us5.datadoghq.com',
+            'envato.com',
+            'envato-static.com',
+            'envatousercontent.com',
+            'themeforest.net',
+            'liveperson.net',
+            'lpsnmedia.net',
+        )
+        candidates = [f'{kind},{host}{option}'
+                      for host in shared_hosts
+                      for kind in ('DOMAIN', 'DOMAIN-SUFFIX')
+                      for option in ('', ',extended-matching')]
+        retained = [
+            'DOMAIN,openai.qualtrics.com',
+            'DOMAIN-SUFFIX,ai.azure.com',
+            'DOMAIN,copilot-telemetry-service.githubusercontent.com',
+            'DOMAIN,api.openai.com',
+        ]
+        self.assertEqual(filter_candidates(candidates + retained, exclude), retained)
+
     def test_ai_excludes_shared_meta_rules_and_keeps_muse(self):
         exclude = Path(__file__).resolve().parents[1] / 'Rule/Manual/AI.exclude.txt'
         upstream = [
