@@ -170,3 +170,25 @@ DOMAIN-SUFFIX,static.grammarly.com
 # 跨产品资源已有 Global 父域与严格路由回归，不随 AI 上游新增条目改组。
 DOMAIN,sf16-short-sg.bytedapm.com
 DOMAIN-SUFFIX,sf16-short-sg.bytedapm.com
+
+# Apple 中继、通用 Sentry/Datadog 上报、设计素材市场与企业客服平台不纳入 AI 策略。
+DOMAIN,apple-relay.mask.apple-dns.net
+DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
+DOMAIN,o33249.ingest.us.sentry.io
+DOMAIN-SUFFIX,o33249.ingest.us.sentry.io
+DOMAIN,o1158394.ingest.us.sentry.io
+DOMAIN-SUFFIX,o1158394.ingest.us.sentry.io
+DOMAIN,http-intake.logs.us5.datadoghq.com
+DOMAIN-SUFFIX,http-intake.logs.us5.datadoghq.com
+DOMAIN,envato.com
+DOMAIN-SUFFIX,envato.com
+DOMAIN,envato-static.com
+DOMAIN-SUFFIX,envato-static.com
+DOMAIN,envatousercontent.com
+DOMAIN-SUFFIX,envatousercontent.com
+DOMAIN,themeforest.net
+DOMAIN-SUFFIX,themeforest.net
+DOMAIN,liveperson.net
+DOMAIN-SUFFIX,liveperson.net
+DOMAIN,lpsnmedia.net
+DOMAIN-SUFFIX,lpsnmedia.net
