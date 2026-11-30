@@ -302,6 +302,8 @@ def diff_manifests() -> int:
             lines.append("```")
             lines.append("")
 
+    while lines and not lines[-1]:
+        lines.pop()
     REPORT_MD.write_text("\n".join(lines) + "\n", encoding="utf-8")
     REPORT_JSON.write_text(
         json.dumps({

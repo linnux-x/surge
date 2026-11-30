@@ -119,3 +119,28 @@ class GenerationSafetyTests(unittest.TestCase):
                 with self.assertRaises(OSError): generator.main()
                 self.assertEqual(generator.RULE_DIR, root)
             for name, data in originals.items(): self.assertEqual((root/name).read_bytes(), data)
+
+    def test_diff_report_markdown_ends_with_single_newline(self):
+        import manifest
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            rule_dir = root / 'Rule'
+            manifest_dir = rule_dir / '.manifests'
+            scripts_dir = root / 'scripts'
+            manifest_dir.mkdir(parents=True)
+            scripts_dir.mkdir()
+            (rule_dir / 'AI.list').write_text('DOMAIN,new.example\n', encoding='utf-8')
+            (manifest_dir / 'AI.manifest').write_text('0123456789ab\tManual Rules\n', encoding='utf-8')
+            report_md = scripts_dir / 'diff_report.md'
+            report_json = scripts_dir / 'diff_report.json'
+            with patch.object(manifest, 'ROOT', root), \
+                    patch.object(manifest, 'RULE_DIR', rule_dir), \
+                    patch.object(manifest, 'MANIFEST_DIR', manifest_dir), \
+                    patch.object(manifest, 'REPORT_MD', report_md), \
+                    patch.object(manifest, 'REPORT_JSON', report_json), \
+                    patch.object(manifest, 'git_show_previous', return_value={}), \
+                    patch.object(manifest, 'git_show_text', return_value=''):
+                self.assertEqual(manifest.diff_manifests(), 0)
+            content = report_md.read_text(encoding='utf-8')
+            self.assertTrue(content.endswith('\n'))
+            self.assertFalse(content.endswith('\n\n'))
