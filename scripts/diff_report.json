@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T23:26:45.366521",
+  "generated_at": "2026-11-30T08:59:35.954729",
   "total_added": 0,
-  "total_removed": 53,
+  "total_removed": 29,
   "total_source_changed": 0,
   "diffs": [
     {
@@ -94,277 +94,152 @@
     },
     {
       "file": "China.list",
-      "prev_total": 110669,
-      "curr_total": 110616,
+      "prev_total": 110616,
+      "curr_total": 110588,
       "added_count": 0,
-      "removed_count": 53,
+      "removed_count": 28,
       "source_changed_count": 0,
       "added_sample": [],
       "removed_sample": [
         {
-          "id": "030f0a1236dc",
+          "id": "0677aa4b8aff",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,live2.ntdimg.com"
+          "rule": "DOMAIN-SUFFIX,platform.dell.com"
         },
         {
-          "id": "06b35551e829",
+          "id": "1ac203341adf",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,wuwm.streamguys1.com"
+          "rule": "DOMAIN-SUFFIX,qualcomm.cn.cdn.cloudflare.net"
         },
         {
-          "id": "072b316c1beb",
+          "id": "1c20e08d6704",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,mgugaklive.nowcdn.co.kr"
+          "rule": "DOMAIN,ksn-tcert.geoksn.kaspersky.com"
         },
         {
-          "id": "0968ef07d079",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN-SUFFIX,uni-bielefeld.de"
-        },
-        {
-          "id": "096bdf66b892",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,fm901.cityfm.tw"
-        },
-        {
-          "id": "0f4360c90583",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,hls.cdn.ua"
-        },
-        {
-          "id": "0f723228a730",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,kcrw.streamguys1.com"
-        },
-        {
-          "id": "1667e7cbf356",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,fm971.cityfm.tw"
-        },
-        {
-          "id": "1e4d4b3f994b",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,fm983.cityfm.tw"
-        },
-        {
-          "id": "1edc66c0dfee",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN-SUFFIX,mpg.de"
-        },
-        {
-          "id": "2c7e5d0d354b",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,fm929.cityfm.tw"
-        },
-        {
-          "id": "2e938b8bfbe6",
+          "id": "242bd4aaf9ed",
           "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,liyuans.com"
+          "rule": "DOMAIN,config.uca.cloud.unity3d.com"
         },
         {
-          "id": "2f02d51a3e05",
+          "id": "350a2c1b7c31",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,rfcmedia.streamguys1.com"
+          "rule": "DOMAIN,ksn-dc1.geoksn.kaspersky.com"
         },
         {
-          "id": "30ad6df92175",
+          "id": "365a7cf77291",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,live.ugratv.cdnvideo.ru"
+          "rule": "DOMAIN-SUFFIX,cn-cdn1.skymansion.net"
         },
         {
-          "id": "363c15689016",
+          "id": "42cf875e93cc",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,kpbs-wowza.streamguys1.com"
+          "rule": "DOMAIN,ksn-verdict.geoksn.kaspersky.com"
         },
         {
-          "id": "37436c7b2abc",
+          "id": "451906d605cc",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,origin-a.akamaihd.ne"
+          "rule": "DOMAIN,activate.activation-v2.kaspersky.com"
         },
         {
-          "id": "39e63286bc5e",
+          "id": "49e0da614089",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,stream.wbez.org"
+          "rule": "DOMAIN-SUFFIX,sectigochina.com.cdn.cloudflare.net"
         },
         {
-          "id": "4a82dc2b5646",
+          "id": "4e9f4ca97315",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,stream1.shopch.jp"
+          "rule": "DOMAIN,ksn-mdr.geoksn.kaspersky.com"
         },
         {
-          "id": "4c0fffb06baf",
+          "id": "5b51ab276591",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,cast.news98.com.tw"
+          "rule": "DOMAIN-SUFFIX,cdn.jetbrains.com"
         },
         {
-          "id": "4ff7cd45a7b0",
+          "id": "6e07f4faa91e",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,1hdru-hls-otcnet.cdnvideo.ru"
+          "rule": "DOMAIN,download.jetbrains.com"
         },
         {
-          "id": "526079caa628",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,kut-hls.streamguys1.com"
-        },
-        {
-          "id": "5b4b1de023d3",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,slive.ytn.co.kr"
-        },
-        {
-          "id": "5e07d1ed67f8",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,stream2.cprnetwork.org"
-        },
-        {
-          "id": "5e7c7404ad8d",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,cast.uforadio.com.tw"
-        },
-        {
-          "id": "6b16ebc1b608",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,tv.nknews.org"
-        },
-        {
-          "id": "6e928d212003",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,live.ntdimg.com"
-        },
-        {
-          "id": "739a1ae0e524",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,wowza.montevideo.com.uy"
-        },
-        {
-          "id": "759bebc41866",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,icecast-ruvr.cdnvideo.ru"
-        },
-        {
-          "id": "7bd5ac010a46",
+          "id": "77a28ea57344",
           "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,1passwordusercontent.com"
+          "rule": "DOMAIN,cdp.cloud.unity3d.com"
         },
         {
-          "id": "7f3ee47f8cef",
+          "id": "79663343bfaf",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,wowza.ner.gov.tw"
+          "rule": "DOMAIN,ksn-kas.geoksn.kaspersky.com"
         },
         {
-          "id": "8792a7378843",
+          "id": "834dac672bb0",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,wowza-stream.wbur.org"
+          "rule": "DOMAIN,cdn.angruo.com"
         },
         {
-          "id": "8be3a82487f7",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,media.joycorp.co.kr"
+          "id": "83b777269fb3",
+          "source": "SukkaW Domestic",
+          "rule": "DOMAIN,dl.ubnt.com"
         },
         {
-          "id": "9a6319793271",
+          "id": "863145f68104",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,live-echotv.cdnvideo.ru"
+          "rule": "DOMAIN,ksn-file.geoksn.kaspersky.com"
         },
         {
-          "id": "9d735d801841",
+          "id": "a01eda8ce135",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,stream.superfm99-1.com.tw"
+          "rule": "DOMAIN,refresh-bkg.activation-v2.kaspersky.com"
         },
         {
-          "id": "9f4daa6ac42f",
+          "id": "af0a83def510",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,wosu.streamguys1.com"
+          "rule": "DOMAIN,ksn-dc1-cert.geoksn.kaspersky.com"
         },
         {
-          "id": "9f92068e08aa",
+          "id": "ca1d42410945",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,live02.rfi.fr"
+          "rule": "DOMAIN,activation-v2.kaspersky.com"
         },
         {
-          "id": "a6dd19329449",
+          "id": "d119d8587f5e",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,6.mms.vlog.xuite.net"
+          "rule": "DOMAIN,ksn-dc1-file.geoksn.kaspersky.com"
         },
         {
-          "id": "a87d788e200b",
+          "id": "d2d50cafd40f",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,hls.kqed.org"
+          "rule": "DOMAIN,ksn-cinfo.geoksn.kaspersky.com"
         },
         {
-          "id": "b82686d77721",
+          "id": "e05c11790353",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,nis.stream.publicradio.org"
+          "rule": "DOMAIN,ksn-crypto-wifiplus.geoksn.kaspersky.com"
         },
         {
-          "id": "c02acaf3db65",
+          "id": "e4687299bbd4",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,hls-video01.cdnvideo.ru"
+          "rule": "DOMAIN,ksn-info.geoksn.kaspersky.com"
         },
         {
-          "id": "c8a9507b837f",
+          "id": "e5eba623dec1",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,gpb-hls.streamguys1.com"
+          "rule": "DOMAIN-SUFFIX,api.crisp.chat"
         },
         {
-          "id": "cd8e878b4a5a",
+          "id": "ec5c25d1aff7",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,www.cbsnews.com"
+          "rule": "DOMAIN-SUFFIX,cn.sc.com"
         },
         {
-          "id": "cfea19fac1ba",
+          "id": "f60381fe4f33",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,aljazeera-eng-hd-live.hls.adaptive.level3.net"
+          "rule": "DOMAIN,client.amplifi.com"
         },
         {
-          "id": "d465c951966f",
+          "id": "ff451ac2accf",
           "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,stream0.tv41.ru"
-        },
-        {
-          "id": "daeca860f0e7",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,kjzz.streamguys1.com"
-        },
-        {
-          "id": "e1ba676bef75",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,movie.mcas.jp"
-        },
-        {
-          "id": "edf14a824674",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN-SUFFIX,redacted.ch"
-        },
-        {
-          "id": "eef4f2500736",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,kwmu-flash.streamguys1.com"
-        },
-        {
-          "id": "f47171351bdf",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,livecdnh2.tvanywhere.ae"
-        },
-        {
-          "id": "f59ea0f86da3",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,hls.wlrn.mobi"
-        },
-        {
-          "id": "f8331de1bf48",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,hls-1.wamu.org"
-        },
-        {
-          "id": "f9fd23048f61",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,media.fantv.hk"
-        },
-        {
-          "id": "fe484dd71321",
-          "source": "blackmatrix7 ChinaMaxNoIP Domain",
-          "rule": "DOMAIN,stream.houstonpublicmedia.org"
+          "rule": "DOMAIN,ksn-url.geoksn.kaspersky.com"
         }
       ],
       "source_changed_sample": []
@@ -438,12 +313,18 @@
     {
       "file": "Global.list",
       "prev_total": 24622,
-      "curr_total": 24622,
+      "curr_total": 24621,
       "added_count": 0,
-      "removed_count": 0,
+      "removed_count": 1,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [],
+      "removed_sample": [
+        {
+          "id": "96ff4dd1b8d6",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN,ztedevices.com"
+        }
+      ],
       "source_changed_sample": []
     },
     {

@@ -80,13 +80,13 @@
     },
     {
       "file": "China.list",
-      "rules": 110616,
+      "rules": 110588,
       "types": {
-        "DOMAIN": 207,
-        "DOMAIN-SUFFIX": 110408,
+        "DOMAIN": 186,
+        "DOMAIN-SUFFIX": 110401,
         "DOMAIN-WILDCARD": 1
       },
-      "sha256": "b0ad0eb90dc04a887b16f0fc95cf0ed4ae7238afc092bfcd8a8bac009fee6cc3"
+      "sha256": "b420b5913e25df6c0e8d6ea46da4515ddb921f14185875e9308ce924843e7bd8"
     },
     {
       "file": "ChinaMedia.list",
@@ -149,15 +149,15 @@
     },
     {
       "file": "Global.list",
-      "rules": 24622,
+      "rules": 24621,
       "types": {
         "AND": 1,
-        "DOMAIN": 117,
+        "DOMAIN": 116,
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 24393,
         "IP-CIDR": 110
       },
-      "sha256": "adbd66d1a296773f4332ddc3bcea80674fc69e5d92861c57788e603035d14034"
+      "sha256": "1025b9ef3f9d2feb99d94ad232cac97c6c27a3abe301d7c13fa9ad063cfcc622"
     },
     {
       "file": "GlobalMedia.list",
@@ -361,12 +361,12 @@
       "sha256": "978ca938676b434955d6775ac43d0cf055b2ba30b87f55b4eec4f229b2d8511b"
     }
   ],
-  "total_rules": 156629,
+  "total_rules": 156600,
   "rule_types": {
     "AND": 454,
-    "DOMAIN": 3779,
+    "DOMAIN": 3757,
     "DOMAIN-KEYWORD": 1,
-    "DOMAIN-SUFFIX": 141410,
+    "DOMAIN-SUFFIX": 141403,
     "DOMAIN-WILDCARD": 15,
     "IP-ASN": 6,
     "IP-CIDR": 7345,
@@ -380,13 +380,13 @@
     "Manual Rules": 722,
     "OpenAI ChatGPT Voice": 444,
     "Rabbit-Spec AIGC": 203,
-    "Rabbit-Spec China": 377,
+    "Rabbit-Spec China": 375,
     "RocM301 Apple-AI": 6,
     "SukkaW AI": 18,
     "SukkaW Apple CDN": 152,
     "SukkaW Apple CN": 5,
     "SukkaW CDN": 5,
-    "SukkaW Domestic": 837,
+    "SukkaW Domestic": 836,
     "SukkaW Download": 1542,
     "SukkaW Game Download": 52,
     "SukkaW Microsoft CDN": 52,
@@ -400,13 +400,13 @@
     "SukkaW Stream US": 33,
     "Telegram Official CIDR": 11,
     "blackmatrix7 Apple": 1354,
-    "blackmatrix7 ChinaMaxNoIP Domain": 109353,
+    "blackmatrix7 ChinaMaxNoIP Domain": 109328,
     "blackmatrix7 ChinaMedia": 339,
     "blackmatrix7 Discord": 29,
     "blackmatrix7 Disney": 139,
     "blackmatrix7 Facebook": 556,
     "blackmatrix7 Game": 520,
-    "blackmatrix7 Global": 24474,
+    "blackmatrix7 Global": 24473,
     "blackmatrix7 GlobalMedia": 2061,
     "blackmatrix7 Google": 665,
     "blackmatrix7 Microsoft": 455,
@@ -430,14 +430,14 @@
     "Apple_CN.manifest": "8e878cd5ed63f35179e3c92fa238c32e65eb5ed8644572e72b39b1dbd1f1467e",
     "Binance.manifest": "caf43bcaf01a19cd38f9dcdb6c612cbd3534338ce22470e8a84fe1ed7c01791d",
     "CDN.manifest": "9ee67fb06a3f28115a431b81ccd77110a662a27378513768b05985f3038bb21f",
-    "China.manifest": "77176b438ca0c717ec6d48c2e8952fe1f3149c28bbc55c0eea4394aeb3264e0d",
+    "China.manifest": "4da2c12729652e2e194368351d4121b664baa5826587c51957bb03c9a717dbf1",
     "ChinaMedia.manifest": "2cb7d2352706c8f1c77c04921588e773cd79906fa30a5964eccecd519e56e0ff",
     "China_IP.manifest": "e1acf1df98619930add8400ecabc8ce4a2c1ff8907cec02865752ad30daf9623",
     "Claude.manifest": "ed214099124824dbd62de5efa50f27966fb899dba07f23ed128ab168df8d72ac",
     "Disney.manifest": "0dfb935136b1840024f39013340a2b339fba4277db2c272cbc08ae2911b74cf3",
     "Download.manifest": "04398ad8099f16427ee55d79bbcebc81adca9cc6cb260c8d932e064dacbab9a8",
     "Game.manifest": "68235739686fd79e119d889661ce25a4229f1e61d0a2a1f361053f13902b4380",
-    "Global.manifest": "6a6e3706e1222d504e034e5ed7b1b555ab0f8f8fd52e053c574f5d01e49bd22e",
+    "Global.manifest": "a0d643c722bc8b2aea931d144207337d1bef35b4af38d25cc1df88f047f91c14",
     "GlobalMedia.manifest": "0dd73c087553ea6421c29834d5786299327a71d0e6942d6472b6a61bb3b8ba24",
     "Google.manifest": "e24322cd62299e7b29a8d47c71b857d4233bb4688058e2b9adc1b83120a9a80e",
     "HKMedia.manifest": "1070f3c963dc171abb35c67b47d5941399e97c1326ca59e8aee8bd5a978039b5",
@@ -459,10 +459,10 @@
     "YouTube.manifest": "5693c5ad6b9a17c96419bd4630fa244295c15b35671d24269279db1b01ae74bc"
   },
   "sources_sha256": "b5f15cd28fa93ee986f471fc42fc1a8d820865efc0dc515c23f95431fa6d092f",
-  "override_manifest_sha256": "b888712e05a193309371ffb2b29bf949577cfa7a20a5f32cb0536421d3d2a7d7",
+  "override_manifest_sha256": "9f434a6331d40b721ffa87c2933b468be7c9924cca3da33f85e93210a4146c0a",
   "diff_summary": {
     "total_added": 0,
-    "total_removed": 53,
+    "total_removed": 29,
     "total_source_changed": 0
   }
 }
