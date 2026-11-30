@@ -15,6 +15,11 @@ python3 -B -m unittest discover -s tests -p 'test_*.py'
 # 模拟 Surge first-match 路由逻辑，并与预期结果对比
 python3 scripts/test_routing_order.py
 
+# Surge JS 模块离线单元测试（无需网络或真实 Surge）
+node tests/test_route_trace.js
+node tests/test_audited_modules.js
+node tests/test_net_check.js
+
 # 或从仓库根目录运行
 cd /path/to/surge
 python3 scripts/test_routing_order.py
@@ -26,7 +31,11 @@ python3 scripts/test_routing_order.py
 
 | 文件 | 用途 |
 |---|---|
-| `expected-routing.csv` | 测试用例：域名 → 期望命中的规则集 |
+| `expected-routing.csv` | 测试用例：域名 → 期望命中的规则集与策略 |
+| `test_*.py` / `compare_pipeline_baseline.py` | 规则解析、排除合同、并发探测、收据与基线回放测试 |
+| `test_route_trace.js` | `Module/route-trace.js` 地址分类、脱敏、选点与 API 错误边界单测 |
+| `test_audited_modules.js` | `TgRedirect.js`、`RedditTranslation.js`、`jd_price.js` 与 `po0-firewall-whitelist.js` 单测 |
+| `test_net_check.js` | `Module/net-check.js` 参数解析、`net` / `unlock` / `event` 模式及防误匹配单测 |
 
 ---
 
@@ -73,7 +82,7 @@ example.com,AI.list,AI,说明为什么应该命中 AI.list
 python3 -B tests/compare_pipeline_baseline.py
 ```
 
-该脚本需要 Git 中存在基线 `716da36709816751da26abd22a400ea650956ba9`；浅克隆需先取得该提交。
+该脚本需要 Git 中存在基线 `baa969f19cc507e5048b0de2d11660862c1c6950`（回放当前 35 个规则集）；浅克隆需先取得该提交。
 它从基线提取旧脚本，在独立进程中回放当前规则、Manual 及 Global 后处理，并比较完整内容和诊断。
 计时只是单次本地离线观测，不能推断网络生成或发布速度。
 
