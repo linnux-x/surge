@@ -155,6 +155,16 @@ python3 scripts/pipeline.py verify --online
 ERROR 阻断流程，WARN 不直接改变脚本退出码但需要审阅，INFO 记录供复核。
 路由测试同时断言规则文件与目标策略；不模拟 DNS、ASN、进程或 SNI/HTTP Host，也不证明测速服务器在线。
 
+## Surge 模块
+
+| 模块 | 说明 |
+|---|---|
+| [NetCheck.sgmodule](Module/NetCheck.sgmodule) | 网络信息、流媒体/AI 解锁检测与切网通知合集，无 MITM，详见 [Module/NetCheck.md](Module/NetCheck.md) |
+| [RouteTrace.sgmodule](Module/RouteTrace.sgmodule) | Looking Glass 参考路由追踪面板（Globalping MTR），详见 [Module/RouteTrace.md](Module/RouteTrace.md) |
+| [AuditedModules.md](Module/AuditedModules.md) | 经审计改写的 4 个实用模块（京东比价、Telegram 跳转、po0 防火墙加白、Reddit 自动翻译） |
+| [Linnux.sgmodule](Module/Linnux.sgmodule) | `g.cn` / `google.cn` 307 重定向至 `www.google.com` 与扫描全能王脚本（需启用 MITM） |
+| [DNS-Mapping.sgmodule](Module/DNS-Mapping.sgmodule) | 同步自上游的 `[Host]` DNS 映射模块，由 CI 与 [validate_dns_module.py](scripts/validate_dns_module.py) 校验格式 |
+
 ## 自定义与维护
 
 | 入口 | 职责 |
