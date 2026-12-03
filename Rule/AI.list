@@ -1,9 +1,9 @@
 # NAME: AI
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-11-30 15:35:07 +0800
+# UPDATED: 2026-12-03 16:57:28 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 784
+# TOTAL: 875
 
 # ======= Manual Rules ========
 
@@ -139,6 +139,109 @@ DOMAIN-SUFFIX,labs.google
 
 # Dreamina generative image and video service under the CapCut domain.
 DOMAIN,dreamina.capcut.com
+
+# Google Gemini and Antigravity coverage from Rule/Custom/Gemini.list
+DOMAIN,geminicli.com
+DOMAIN,gemini-api-docs-mcp.dev
+DOMAIN,cloudcode-pa.sandbox.googleapis.com
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-ide-auto-updater-974169037036.us-central1.run.app
+DOMAIN,businessaicode.googleapis.com
+DOMAIN,businessaicode.us.rep.googleapis.com
+DOMAIN,businessaicode.eu.rep.googleapis.com
+DOMAIN,businessaicode.mtls.googleapis.com
+DOMAIN,aiplatform.mtls.googleapis.com
+DOMAIN,discoveryengine.googleapis.com
+DOMAIN,us-discoveryengine.googleapis.com
+DOMAIN,eu-discoveryengine.googleapis.com
+DOMAIN,discoveryengine.mtls.googleapis.com
+DOMAIN,us-discoveryengine.mtls.googleapis.com
+DOMAIN,eu-discoveryengine.mtls.googleapis.com
+
+# Cloud model APIs and inference
+DOMAIN-SUFFIX,openai.azure.com
+DOMAIN-WILDCARD,bedrock.*.amazonaws.com
+DOMAIN-WILDCARD,bedrock-runtime.*.amazonaws.com
+DOMAIN-WILDCARD,bedrock-runtime-fips.*.amazonaws.com
+DOMAIN-WILDCARD,bedrock-agent.*.amazonaws.com
+DOMAIN-WILDCARD,bedrock-agent-runtime.*.amazonaws.com
+DOMAIN-WILDCARD,bedrock-mantle.*.api.aws
+DOMAIN,build.nvidia.com
+DOMAIN,integrate.api.nvidia.com
+DOMAIN-SUFFIX,us-east-1.maas.aliyuncs.com
+DOMAIN-SUFFIX,ap-southeast-1.maas.aliyuncs.com
+DOMAIN-SUFFIX,ap-northeast-1.maas.aliyuncs.com
+DOMAIN,dashscope-intl.aliyuncs.com
+DOMAIN,dashscope-us.aliyuncs.com
+DOMAIN,ark.ap-southeast.bytepluses.com
+DOMAIN,ark.ap-southeast-1.byteplusapi.com
+DOMAIN,voice.ap-southeast-1.bytepluses.com
+
+# AI inference gateways, search and embeddings
+DOMAIN-SUFFIX,fal.ai
+DOMAIN-SUFFIX,fal.run
+DOMAIN-SUFFIX,runpod.io
+DOMAIN-SUFFIX,baseten.co
+DOMAIN-SUFFIX,sambanova.ai
+DOMAIN-SUFFIX,helicone.ai
+DOMAIN-SUFFIX,portkey.ai
+DOMAIN-SUFFIX,tavily.com
+DOMAIN-SUFFIX,exa.ai
+DOMAIN-SUFFIX,voyageai.com
+
+# AI coding agents, workflows and clients
+DOMAIN-SUFFIX,aider.chat
+DOMAIN-SUFFIX,openhands.dev
+DOMAIN-SUFFIX,blackbox.ai
+DOMAIN-SUFFIX,greptile.com
+DOMAIN-SUFFIX,base44.com
+DOMAIN-SUFFIX,emergent.sh
+DOMAIN-SUFFIX,dyad.sh
+DOMAIN-SUFFIX,flowiseai.com
+DOMAIN-SUFFIX,langflow.org
+DOMAIN-SUFFIX,lobehub.com
+DOMAIN-SUFFIX,openwebui.com
+DOMAIN-SUFFIX,librechat.ai
+DOMAIN-SUFFIX,jan.ai
+DOMAIN-SUFFIX,chatboxai.app
+
+# AI media, voice and research tools
+DOMAIN-SUFFIX,pixverse.ai
+DOMAIN-SUFFIX,krea.ai
+DOMAIN-SUFFIX,hailuoai.video
+DOMAIN-SUFFIX,hailuo.ai
+DOMAIN-SUFFIX,wavespeed.ai
+DOMAIN-SUFFIX,imagine.art
+DOMAIN-SUFFIX,cartesia.ai
+DOMAIN-SUFFIX,deepgram.com
+DOMAIN-SUFFIX,assemblyai.com
+DOMAIN-SUFFIX,fish.audio
+DOMAIN-SUFFIX,speechify.com
+DOMAIN-SUFFIX,resemble.ai
+DOMAIN-SUFFIX,d-id.com
+DOMAIN-SUFFIX,ltx.io
+DOMAIN-SUFFIX,beautiful.ai
+DOMAIN-SUFFIX,granola.ai
+DOMAIN-SUFFIX,fireflies.ai
+DOMAIN-SUFFIX,scite.ai
+DOMAIN-SUFFIX,consensus.app
+DOMAIN-SUFFIX,scispace.com
+DOMAIN-SUFFIX,researchrabbit.ai
+DOMAIN-SUFFIX,quillbot.com
+
+# Additional production APIs and AI tools
+DOMAIN,api.runpod.ai
+DOMAIN,api.siliconflow.com
+DOMAIN-SUFFIX,abacus.ai
+DOMAIN-SUFFIX,e2b.dev
+DOMAIN-SUFFIX,akool.com
+DOMAIN-SUFFIX,fathom.ai
+DOMAIN-SUFFIX,fathom.video
+DOMAIN-SUFFIX,invideo.io
+DOMAIN-SUFFIX,kindroid.ai
+DOMAIN-SUFFIX,mem.ai
+DOMAIN-SUFFIX,tldv.io
+DOMAIN-SUFFIX,viggle.ai
 
 # ======= SukkaW AI ========
 DOMAIN-SUFFIX,x.ai

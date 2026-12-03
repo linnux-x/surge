@@ -587,6 +587,11 @@ api.app.prod.grazie.aws.intellij.net,AI.list,AI,JetBrains 国际版 AI API
 api.ai.jetbrains.com.cn,China.list,DIRECT,中国区 AI 沿用直连
 chat.qwen.ai,China.list,DIRECT,中国区 AI 沿用直连
 dashscope.aliyuncs.com,China.list,DIRECT,中国区 AI 沿用直连
+api.deepseek.com,China.list,DIRECT,DeepSeek 国内服务沿用直连
+demo.cn-beijing.maas.aliyuncs.com,China.list,DIRECT,阿里云百炼北京入口沿用直连
+www.doubao.com,China.list,DIRECT,豆包国内站沿用直连
+www.coze.cn,China.list,DIRECT,扣子国内站沿用直连
+ark.cn-beijing.volces.com,China.list,DIRECT,火山方舟北京入口沿用直连
 geller-pa.googleapis.com,Google.list,Google,Google 搜索或通用服务
 proactivebackend-pa.googleapis.com,Google.list,Google,Google 搜索或通用服务
 www.google.com,Google.list,Google,Google 搜索或通用服务
@@ -1432,3 +1437,94 @@ envatousercontent.com,FINAL,Global,Envato 用户内容资源保持既有兜底�
 themeforest.net,Global.list,Global,模板市场平台保持在 Global
 liveperson.net,Global.list,Global,企业客服 SaaS 保持在 Global
 lpsnmedia.net,Global.list,Global,企业客服 CDN 保持在 Global
+geminicli.com,AI.list,AI,Gemini 和 Antigravity 已发布专属端点
+gemini-api-docs-mcp.dev,AI.list,AI,Gemini 和 Antigravity 已发布专属端点
+cloudcode-pa.sandbox.googleapis.com,AI.list,AI,Gemini 和 Antigravity 已发布专属端点
+antigravity-hub-auto-updater-974169037036.us-central1.run.app,AI.list,AI,Gemini 和 Antigravity 已发布专属端点
+antigravity-ide-auto-updater-974169037036.us-central1.run.app,AI.list,AI,Gemini 和 Antigravity 已发布专属端点
+businessaicode.googleapis.com,AI.list,AI,Gemini 和 Antigravity 已发布专属端点
+businessaicode.us.rep.googleapis.com,AI.list,AI,Gemini 和 Antigravity 已发布专属端点
+businessaicode.eu.rep.googleapis.com,AI.list,AI,Gemini 和 Antigravity 已发布专属端点
+businessaicode.mtls.googleapis.com,AI.list,AI,Gemini 和 Antigravity 已发布专属端点
+aiplatform.mtls.googleapis.com,AI.list,AI,Gemini 和 Antigravity 已发布专属端点
+discoveryengine.googleapis.com,AI.list,AI,Gemini 和 Antigravity 已发布专属端点
+us-discoveryengine.googleapis.com,AI.list,AI,Gemini 和 Antigravity 已发布专属端点
+eu-discoveryengine.googleapis.com,AI.list,AI,Gemini 和 Antigravity 已发布专属端点
+discoveryengine.mtls.googleapis.com,AI.list,AI,Gemini 和 Antigravity 已发布专属端点
+us-discoveryengine.mtls.googleapis.com,AI.list,AI,Gemini 和 Antigravity 已发布专属端点
+eu-discoveryengine.mtls.googleapis.com,AI.list,AI,Gemini 和 Antigravity 已发布专属端点
+example.openai.azure.com,AI.list,AI,Azure OpenAI 专属推理命名空间
+bedrock.us-east-1.amazonaws.com,AI.list,AI,Amazon Bedrock 区域控制 API
+bedrock-runtime.us-east-1.amazonaws.com,AI.list,AI,Amazon Bedrock 区域模型推理 API
+bedrock-runtime-fips.us-east-1.amazonaws.com,AI.list,AI,Amazon Bedrock FIPS 区域推理 API
+bedrock-agent.us-east-1.amazonaws.com,AI.list,AI,Amazon Bedrock Agents 区域管理 API
+bedrock-agent-runtime.us-east-1.amazonaws.com,AI.list,AI,Amazon Bedrock Agents 区域运行 API
+bedrock-mantle.us-east-1.api.aws,AI.list,AI,Amazon Bedrock Mantle 区域推理 API
+build.nvidia.com,AI.list,AI,NVIDIA NIM 模型目录和交互试用
+integrate.api.nvidia.com,AI.list,AI,NVIDIA NIM hosted inference API
+workspace.us-east-1.maas.aliyuncs.com,AI.list,AI,阿里云 Model Studio 弗吉尼亚工作空间
+workspace.ap-southeast-1.maas.aliyuncs.com,AI.list,AI,阿里云 Model Studio 新加坡工作空间
+workspace.ap-northeast-1.maas.aliyuncs.com,AI.list,AI,阿里云 Model Studio 东京工作空间
+dashscope-intl.aliyuncs.com,AI.list,AI,阿里云 Model Studio 新加坡旧版入口
+dashscope-us.aliyuncs.com,AI.list,AI,阿里云 Model Studio 弗吉尼亚旧版入口
+ark.ap-southeast.bytepluses.com,AI.list,AI,BytePlus ModelArk 亚太国际推理 API
+ark.ap-southeast-1.byteplusapi.com,AI.list,AI,BytePlus ModelArk 亚太国际管理 API
+voice.ap-southeast-1.bytepluses.com,AI.list,AI,BytePlus Seed Audio 国际推理 API
+fal.ai,AI.list,AI,AI 推理、模型检索或向量服务专属域名
+fal.run,AI.list,AI,AI 推理、模型检索或向量服务专属域名
+runpod.io,AI.list,AI,AI 推理、模型检索或向量服务专属域名
+baseten.co,AI.list,AI,AI 推理、模型检索或向量服务专属域名
+sambanova.ai,AI.list,AI,AI 推理、模型检索或向量服务专属域名
+helicone.ai,AI.list,AI,AI 推理、模型检索或向量服务专属域名
+portkey.ai,AI.list,AI,AI 推理、模型检索或向量服务专属域名
+tavily.com,AI.list,AI,AI 推理、模型检索或向量服务专属域名
+exa.ai,AI.list,AI,AI 推理、模型检索或向量服务专属域名
+voyageai.com,AI.list,AI,AI 推理、模型检索或向量服务专属域名
+aider.chat,AI.list,AI,AI 编程、代理工作流或客户端专属域名
+openhands.dev,AI.list,AI,AI 编程、代理工作流或客户端专属域名
+blackbox.ai,AI.list,AI,AI 编程、代理工作流或客户端专属域名
+greptile.com,AI.list,AI,AI 编程、代理工作流或客户端专属域名
+base44.com,AI.list,AI,AI 编程、代理工作流或客户端专属域名
+emergent.sh,AI.list,AI,AI 编程、代理工作流或客户端专属域名
+dyad.sh,AI.list,AI,AI 编程、代理工作流或客户端专属域名
+flowiseai.com,AI.list,AI,AI 编程、代理工作流或客户端专属域名
+langflow.org,AI.list,AI,AI 编程、代理工作流或客户端专属域名
+lobehub.com,AI.list,AI,AI 编程、代理工作流或客户端专属域名
+openwebui.com,AI.list,AI,AI 编程、代理工作流或客户端专属域名
+librechat.ai,AI.list,AI,AI 编程、代理工作流或客户端专属域名
+jan.ai,AI.list,AI,AI 编程、代理工作流或客户端专属域名
+chatboxai.app,AI.list,AI,AI 编程、代理工作流或客户端专属域名
+pixverse.ai,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+krea.ai,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+hailuoai.video,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+hailuo.ai,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+wavespeed.ai,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+imagine.art,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+cartesia.ai,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+deepgram.com,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+assemblyai.com,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+fish.audio,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+speechify.com,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+resemble.ai,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+d-id.com,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+ltx.io,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+beautiful.ai,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+granola.ai,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+fireflies.ai,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+scite.ai,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+consensus.app,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+scispace.com,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+researchrabbit.ai,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+quillbot.com,AI.list,AI,AI 生成、转录或辅助研究产品专属域名
+api.runpod.ai,AI.list,AI,Runpod推理API
+api.siliconflow.com,AI.list,AI,硅基流动国际API
+abacus.ai,AI.list,AI,AbacusAI
+e2b.dev,AI.list,AI,E2BAI沙箱
+akool.com,AI.list,AI,AKOOL生成式视频
+fathom.ai,AI.list,AI,Fathom会议助手
+fathom.video,AI.list,AI,Fathom会议助手旧入口
+invideo.io,AI.list,AI,Invideo生成式视频
+kindroid.ai,AI.list,AI,KindroidAI
+mem.ai,AI.list,AI,MemAI笔记
+tldv.io,AI.list,AI,tl;dv会议助手
+viggle.ai,AI.list,AI,ViggleAI视频

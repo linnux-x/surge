@@ -43,6 +43,18 @@ AI_SHARED_HOSTS = frozenset({
     "in.appcenter.ms", "lf3-static.bytednsdoc.com", "meta.com", "sso.amazonaws.com",
     "storage.googleapis.com", "windows.net",
 })
+# Mainland products and mainland endpoints of mixed-region services use the
+# existing direct/fallback rules. International counterparts have separate hosts.
+AI_MAINLAND_SUFFIXES = (
+    "api.ai.jetbrains.com.cn", "api.hunyuan.cloud.tencent.com", "ark.cn-beijing.volces.com",
+    "bailian.console.aliyun.com", "bigmodel.cn", "chatglm.cn", "cn-beijing.maas.aliyuncs.com",
+    "codebuddy.tencent.com", "coze.cn", "dashscope.aliyuncs.com", "deepseek.com", "doubao.com",
+    "hailuoai.com", "hunyuan.tencent.com", "hunyuan.tencentcloudapi.com", "jimeng.jianying.com",
+    "kimi.com", "kolors.kuaishou.com", "longcat.chat", "metaso.cn", "mimo.mi.com", "minimaxi.com",
+    "modelscope.cn", "moonshot.cn", "qianfan.baidubce.com", "qianfan.cloud.baidu.com",
+    "qoder.cn", "qwen.ai", "qwenlm.ai", "siliconflow.cn", "stepfun.com", "trae.cn",
+    "xiaomimimo.com", "xinghuo.xfyun.cn", "yiyan.baidu.com", "yuanbao.tencent.com", "zhipuai.cn",
+)
 # Shared IAM Identity Center and Cognito endpoints across AWS regions.
 AWS_SHARED_IDENTITY_RE = re.compile(
     r"(?:device[.])?(?:sso|oidc|cognito-idp|cognito-identity)(?:-fips)?[.]"
@@ -61,6 +73,10 @@ def violates_routing_boundary(target: str, rule: str) -> bool:
             # Voice supports protocol-scoped CIDRs. Anthropic has a reviewed,
             # dedicated ASN. Shared hosts must never select AI by address.
             return (kind, value) != ("IP-ASN", "399358")
+        if kind in {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-WILDCARD"} and any(
+            value == suffix or value.endswith("." + suffix) for suffix in AI_MAINLAND_SUFFIXES
+        ):
+            return True
         return kind in {"DOMAIN", "DOMAIN-SUFFIX"} and (
             value in AI_SHARED_HOSTS or AWS_SHARED_IDENTITY_RE.fullmatch(value) is not None
         )
