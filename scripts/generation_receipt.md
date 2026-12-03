@@ -1,22 +1,22 @@
 # Surge 规则生成收据
 
 - 规则文件：35
-- 规则总数：156621
+- 规则总数：156710
 - manifest 文件：35
 
 ## 差异摘要
 
-- 新增：63
-- 删除：42
-- 来源迁移：2
+- 新增：91
+- 删除：2
+- 来源迁移：0
 
 ## 规则类型
 
 - AND: 454
-- DOMAIN: 3771
+- DOMAIN: 3796
 - DOMAIN-KEYWORD: 1
-- DOMAIN-SUFFIX: 141410
-- DOMAIN-WILDCARD: 15
+- DOMAIN-SUFFIX: 141468
+- DOMAIN-WILDCARD: 21
 - IP-ASN: 6
 - IP-CIDR: 7345
 - IP-CIDR6: 3589
@@ -27,7 +27,7 @@
 
 - ConnersHua AI: 3
 - Loyalsoldier China CIDR: 9735
-- Manual Rules: 722
+- Manual Rules: 813
 - OpenAI ChatGPT Voice: 444
 - Rabbit-Spec AIGC: 236
 - Rabbit-Spec China: 375
@@ -56,7 +56,7 @@
 - blackmatrix7 Disney: 139
 - blackmatrix7 Facebook: 556
 - blackmatrix7 Game: 520
-- blackmatrix7 Global: 24448
+- blackmatrix7 Global: 24446
 - blackmatrix7 GlobalMedia: 2061
 - blackmatrix7 Google: 665
 - blackmatrix7 Microsoft: 455

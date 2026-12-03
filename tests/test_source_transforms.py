@@ -14,7 +14,7 @@ import generate_rules as generator
 import audit_upstream_sources as audit
 from rule_validator import validate_rule_file
 from source_transforms import apply_project_guardrails, clean_source, convert_source, filter_candidates
-from test_routing_order import match_domain
+from test_routing_order import load_ruleset, match_domain
 
 FIXTURE = json.loads((Path(__file__).parent / 'fixtures/generation-baseline.json').read_text())
 
@@ -185,6 +185,33 @@ class SourceTransformTests(unittest.TestCase):
         self.assertEqual(apply_project_guardrails('AI.list', shared + reviewed), reviewed)
         self.assertTrue(all(validate_rule_file([rule], 'AI.list') for rule in shared))
         self.assertEqual(validate_rule_file(reviewed, 'AI.list'), [])
+
+    def test_ai_excludes_mainland_products_and_preserves_international_endpoints(self):
+        mainland = [
+            'DOMAIN-SUFFIX,deepseek.com', 'DOMAIN,api.deepseek.com',
+            'DOMAIN,chat.qwen.ai,extended-matching', 'DOMAIN,dashscope.aliyuncs.com',
+            'DOMAIN-WILDCARD,*.cn-beijing.maas.aliyuncs.com', 'DOMAIN-SUFFIX,coze.cn',
+            'DOMAIN-SUFFIX,hailuoai.com', 'DOMAIN,api.ai.jetbrains.com.cn',
+        ]
+        retained = [
+            'DOMAIN,dashscope-intl.aliyuncs.com', 'DOMAIN-SUFFIX,ap-southeast-1.maas.aliyuncs.com',
+            'DOMAIN-SUFFIX,coze.com', 'DOMAIN-SUFFIX,hailuoai.video',
+            'DOMAIN,deepseek.com.example.org',
+        ]
+        self.assertEqual(apply_project_guardrails('AI.list', mainland + retained), retained)
+        self.assertTrue(all(validate_rule_file([rule], 'AI.list') for rule in mainland))
+        self.assertEqual(validate_rule_file(retained, 'AI.list'), [])
+
+    def test_aggregate_ai_covers_gemini_and_claude_subscriptions(self):
+        directory = Path(__file__).resolve().parents[1] / 'Rule'
+        aggregate = load_ruleset(directory / 'AI.list')
+        for filename in ('Custom/Gemini.list', 'Claude.list'):
+            for rule in sorted(load_ruleset(directory / filename)):
+                kind, host = rule.split(',')
+                with self.subTest(filename=filename, rule=rule):
+                    self.assertTrue(match_domain(host, aggregate))
+                    if kind == 'domain-suffix':
+                        self.assertTrue(match_domain('coverage-check.' + host, aggregate))
 
     def test_netflix_does_not_inherit_shared_ip_ranges(self):
         unverified = ['IP-CIDR,108.128.160.0/23,no-resolve', 'IP-ASN,16509,no-resolve']
