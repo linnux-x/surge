@@ -12,3 +12,9 @@ DOMAIN-SUFFIX,apple-support.akadns.net
 DOMAIN-SUFFIX,apple.com.akadns.net
 DOMAIN-SUFFIX,apple.com.edgekey.net
 DOMAIN-SUFFIX,icloud.com.akadns.net
+
+# Safe Browsing endpoints stay in Apple except token.safebrowsing.apple, which needs proxy fallback.
+AND,((DOMAIN-SUFFIX,safebrowsing.apple),(NOT,((DOMAIN,token.safebrowsing.apple))))
+
+# Apple Media Services (AMP) analytics endpoint (APPLE-WWNET).
+DOMAIN-SUFFIX,ampaeservices.com

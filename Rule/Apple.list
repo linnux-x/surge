@@ -1,9 +1,9 @@
 # NAME: Apple
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-11-21 19:22:03 +0800
+# UPDATED: 2026-12-04 19:44:51 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 1362
+# TOTAL: 1363
 
 # ======= Manual Rules ========
 DOMAIN,configuration-lb.ls-apple.com.akadns.net
@@ -19,6 +19,12 @@ DOMAIN-SUFFIX,apple-support.akadns.net
 DOMAIN-SUFFIX,apple.com.akadns.net
 DOMAIN-SUFFIX,apple.com.edgekey.net
 DOMAIN-SUFFIX,icloud.com.akadns.net
+
+# Safe Browsing endpoints stay in Apple except token.safebrowsing.apple, which needs proxy fallback.
+AND,((DOMAIN-SUFFIX,safebrowsing.apple),(NOT,((DOMAIN,token.safebrowsing.apple))))
+
+# Apple Media Services (AMP) analytics endpoint (APPLE-WWNET).
+DOMAIN-SUFFIX,ampaeservices.com
 
 # ======= blackmatrix7 Apple ========
 DOMAIN,apple-events.akamaized.net
@@ -899,7 +905,6 @@ DOMAIN-SUFFIX,researchkit.hk
 DOMAIN-SUFFIX,researchkit.net
 DOMAIN-SUFFIX,researchkit.org
 DOMAIN-SUFFIX,researchkit.tv
-DOMAIN-SUFFIX,safebrowsing.apple
 DOMAIN-SUFFIX,salebeatslasteststyle4you.com
 DOMAIN-SUFFIX,saleblackfridaydrebeats.com
 DOMAIN-SUFFIX,services-apple.net

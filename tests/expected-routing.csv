@@ -1529,3 +1529,27 @@ kindroid.ai,AI.list,AI,KindroidAI
 mem.ai,AI.list,AI,MemAI笔记
 tldv.io,AI.list,AI,tl;dv会议助手
 viggle.ai,AI.list,AI,ViggleAI视频
+token.safebrowsing.apple,Global.list,Global,Safe Browsing token 端点因本机 AliDNS 无 A/AAAA 记录改为显式走 Global
+proxy.safebrowsing.apple,Apple.list,Apple,其他 safebrowsing.apple 子域保留在 Apple 规则集
+afs.ampaeservices.com,Apple.list,Apple,Apple Media Products 分析服务域归入 Apple
+qq.wang,China.list,DIRECT,排除 .wang 整段后具体国内站点仍保持直连
+staging.to-do.officeppe.com,Microsoft.list,Microsoft,Microsoft Office PPE 预发布环境归入 Microsoft
+cacerts.digicert.com,Global.list,Global,DigiCert 共享证书端点显式走 Global
+buy.leikwanhost.com,Global.list,Global,LeiKwan Host 商城显式走 Global
+square.leikwanhost.com,Global.list,Global,LeiKwan Square 显式走 Global
+flowercloud.net,Global.list,Global,FlowerCloud 官网显式走 Global
+api-flowercloud.com,Global.list,Global,FlowerCloud API 显式走 Global
+www.pickmyvps.com,Global.list,Global,PickMyVPS 显式走 Global
+pmv.sh,Global.list,Global,PickMyVPS 短链显式走 Global
+lowendrack.com,Global.list,Global,LowEndRack 显式走 Global
+www.gamer.org,Global.list,Global,海外游戏社区站点显式走 Global
+braze-images.com,Global.list,Global,Braze 官方资源域显式走 Global
+www.mojeek.com,Global.list,Global,Mojeek 搜索引擎显式走 Global
+cdn.fontshare.com,Global.list,Global,Fontshare 字体 CDN 显式走 Global
+api.fontshare.com,Global.list,Global,Fontshare 字体 API 显式走 Global
+ct.captcha-delivery.com,Global.list,Global,DataDome 验证脚本显式走 Global
+geo.captcha-delivery.com,Global.list,Global,DataDome 验证接口显式走 Global
+ip-api.com,Global.list,Global,IP-API 查询端点显式走 Global
+pro.ip-api.com,Global.list,Global,IP-API Pro 查询端点显式走 Global
+my.ippure.com,Global.list,Global,IPPure 检测端点显式走 Global
+ipfinal.com,Global.list,Global,IPFinal 检测站点显式走 Global

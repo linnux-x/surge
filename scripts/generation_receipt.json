@@ -23,14 +23,15 @@
     },
     {
       "file": "Apple.list",
-      "rules": 1362,
+      "rules": 1363,
       "types": {
+        "AND": 1,
         "DOMAIN": 10,
         "DOMAIN-SUFFIX": 1343,
         "IP-CIDR": 6,
         "IP-CIDR6": 3
       },
-      "sha256": "b18cf819f8b02faa9f330b48a886eabdecaa5363dc24fa2f1d74de9ad7cd19d1"
+      "sha256": "8ee7bca4228c0d308cf1d65d69888187bc8980f57bb0bbdf5d2e7299274d65f0"
     },
     {
       "file": "AppleMedia.list",
@@ -149,15 +150,15 @@
     },
     {
       "file": "Global.list",
-      "rules": 24594,
+      "rules": 24610,
       "types": {
         "AND": 1,
-        "DOMAIN": 116,
+        "DOMAIN": 119,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 24366,
+        "DOMAIN-SUFFIX": 24379,
         "IP-CIDR": 110
       },
-      "sha256": "af4176ae686c84083dde9ca5995ec96d6d835002f6cbf079f6d6a6e9e6de884e"
+      "sha256": "bc3077ea47abe831b669f3b87ff543a3821b84e21222819deeb99e17721db89b"
     },
     {
       "file": "GlobalMedia.list",
@@ -215,13 +216,13 @@
     },
     {
       "file": "Microsoft.list",
-      "rules": 473,
+      "rules": 474,
       "types": {
         "AND": 3,
         "DOMAIN": 10,
-        "DOMAIN-SUFFIX": 460
+        "DOMAIN-SUFFIX": 461
       },
-      "sha256": "4ae84abe652c8fcfacc860677a128bf571c2ebbf5282458fbda38a25ea6c2efb"
+      "sha256": "a7793270a933d8ea7fef7bde35bdd3e6c6deb49b40afa00e665c6dd0583aea05"
     },
     {
       "file": "Microsoft_CDN.list",
@@ -361,12 +362,12 @@
       "sha256": "978ca938676b434955d6775ac43d0cf055b2ba30b87f55b4eec4f229b2d8511b"
     }
   ],
-  "total_rules": 156711,
+  "total_rules": 156729,
   "rule_types": {
-    "AND": 454,
-    "DOMAIN": 3797,
+    "AND": 455,
+    "DOMAIN": 3800,
     "DOMAIN-KEYWORD": 1,
-    "DOMAIN-SUFFIX": 141468,
+    "DOMAIN-SUFFIX": 141482,
     "DOMAIN-WILDCARD": 21,
     "IP-ASN": 6,
     "IP-CIDR": 7345,
@@ -377,7 +378,7 @@
   "source_attribution": {
     "ConnersHua AI": 3,
     "Loyalsoldier China CIDR": 9735,
-    "Manual Rules": 814,
+    "Manual Rules": 833,
     "OpenAI ChatGPT Voice": 444,
     "Rabbit-Spec AIGC": 236,
     "Rabbit-Spec China": 375,
@@ -399,7 +400,7 @@
     "SukkaW Stream TW": 19,
     "SukkaW Stream US": 33,
     "Telegram Official CIDR": 11,
-    "blackmatrix7 Apple": 1354,
+    "blackmatrix7 Apple": 1353,
     "blackmatrix7 ChinaMaxNoIP Domain": 109328,
     "blackmatrix7 ChinaMedia": 339,
     "blackmatrix7 Discord": 29,
@@ -424,7 +425,7 @@
   "manifests_sha256": {
     "AI.manifest": "c88bcf599b8c40819280e94db71833160f398ba56ed327d82dee997a7f997fd5",
     "AdBlock.manifest": "c7bedbd5e84159b346bc079d882aec3b25d0c9f9d4fd5923a4046d6e47ab065d",
-    "Apple.manifest": "38d15d00c8bae6d454fe480be2ec32712aee4aa8b2395c249ea211af105a2f54",
+    "Apple.manifest": "fb2c87f1d6f75b0203065558b53dfd26ea1d39a920b5f0ff4565567d7fe1b896",
     "AppleMedia.manifest": "d06efaca30249307cc6d5b1fe0df1039d7e6564c270412a944a26509f06ed085",
     "Apple_AI.manifest": "0d5b5a5cd034b2a5de8e12a8dd1291d9b0af74506fd92283d9558be4f85f51ad",
     "Apple_CN.manifest": "8e878cd5ed63f35179e3c92fa238c32e65eb5ed8644572e72b39b1dbd1f1467e",
@@ -437,13 +438,13 @@
     "Disney.manifest": "0dfb935136b1840024f39013340a2b339fba4277db2c272cbc08ae2911b74cf3",
     "Download.manifest": "464f7437d2985a83cd11ee85a8fffb4163aa58ce5dddc033cb35719651db3e74",
     "Game.manifest": "68235739686fd79e119d889661ce25a4229f1e61d0a2a1f361053f13902b4380",
-    "Global.manifest": "bbeee688db42a74caa1b5983e6c35b820f11fcb063463a6571330eedd5e321c7",
+    "Global.manifest": "9baf9b2c6c0d199f06a1f4d798aa66e2e6d5d39b5f2606570e100fab05775f24",
     "GlobalMedia.manifest": "0dd73c087553ea6421c29834d5786299327a71d0e6942d6472b6a61bb3b8ba24",
     "Google.manifest": "e24322cd62299e7b29a8d47c71b857d4233bb4688058e2b9adc1b83120a9a80e",
     "HKMedia.manifest": "1070f3c963dc171abb35c67b47d5941399e97c1326ca59e8aee8bd5a978039b5",
     "InternationalMedia.manifest": "fe260939400bc5b3dc27eb866708d63a19966f17bb8cf0520c982cfde469d8dd",
     "JPMedia.manifest": "bf717c0d179761f35fd68e1a7ad5ac02ada83e07b94904e362ad7be88e6a1f3a",
-    "Microsoft.manifest": "fb02910bcaed4afa8902464c7e7c5dd932b8c2e662073b8841589e79855b6596",
+    "Microsoft.manifest": "bced7b51647b9de5a4652dc5bc18e60dda9f310272ad2ff74c005813e5b61918",
     "Microsoft_CDN.manifest": "40da98b4f73698741e7f6d2a806bc099d2f946581236aa3738288ef196064bb9",
     "Netflix.manifest": "3cc751f71e68964254d739b42238b4eedec5cf652b78895b99c04d1d54724527",
     "PayPal.manifest": "95f1f07b215811a3f5591caf6eade7864a70f4b0ba5dbd5c0df21c6280084fa5",
@@ -459,10 +460,10 @@
     "YouTube.manifest": "5693c5ad6b9a17c96419bd4630fa244295c15b35671d24269279db1b01ae74bc"
   },
   "sources_sha256": "b5f15cd28fa93ee986f471fc42fc1a8d820865efc0dc515c23f95431fa6d092f",
-  "override_manifest_sha256": "daf4d477bd004b10ec290777f87f5185616beb4b3835a45a179a1ebd909e0157",
+  "override_manifest_sha256": "7fce323918d02491434be63c9fa87242368d4020a07712604c1952da18bcb5b2",
   "diff_summary": {
-    "total_added": 1,
-    "total_removed": 0,
+    "total_added": 19,
+    "total_removed": 1,
     "total_source_changed": 0
   }
 }

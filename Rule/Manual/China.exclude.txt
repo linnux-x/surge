@@ -115,6 +115,9 @@ DOMAIN-SUFFIX,immersivetranslate.com
 # clarity.ms), not a Chinese domain — an upstream (Rabbit-Spec China) error
 # routed the entire TLD DIRECT.
 DOMAIN-SUFFIX,ms
+# .wang is an unrestricted gTLD (used by Global/Apple/SocialMedia entries); upstream
+# Rabbit-Spec China added the entire TLD on 2026-12-01, breaking xn--gtvz22d.wang.
+DOMAIN-SUFFIX,wang
 # Internal pseudo-TLD hosts that never resolve publicly (upstream junk).
 DOMAIN-SUFFIX,growth.ai.srv
 DOMAIN-SUFFIX,qsb.browser.miui.srv
