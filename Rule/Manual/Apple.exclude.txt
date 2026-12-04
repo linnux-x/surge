@@ -280,6 +280,11 @@ DOMAIN-SUFFIX,ocsp.digicert.com
 DOMAIN,app-site-association.networking.apple
 DOMAIN-SUFFIX,app-site-association.networking.apple
 
+# Safe Browsing token endpoint requires proxy fallback (AliDNS/SmartDNS returns empty A/AAAA).
+# Replaced by Manual/Apple.txt AND-NOT exception + Manual/Global.txt proxy rule for token.safebrowsing.apple.
+DOMAIN,safebrowsing.apple
+DOMAIN-SUFFIX,safebrowsing.apple
+
 # General-purpose open-source projects.
 DOMAIN,servicetalk.io
 DOMAIN-SUFFIX,servicetalk.io

@@ -1,23 +1,17 @@
 {
-  "generated_at": "2026-12-04T16:43:00.348959",
-  "total_added": 1,
-  "total_removed": 0,
+  "generated_at": "2026-12-04T19:44:52.660821",
+  "total_added": 19,
+  "total_removed": 1,
   "total_source_changed": 0,
   "diffs": [
     {
       "file": "AI.list",
-      "prev_total": 875,
+      "prev_total": 876,
       "curr_total": 876,
-      "added_count": 1,
+      "added_count": 0,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [
-        {
-          "id": "fc749f63dba5",
-          "source": "Manual Rules",
-          "rule": "DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app"
-        }
-      ],
+      "added_sample": [],
       "removed_sample": [],
       "source_changed_sample": []
     },
@@ -35,12 +29,29 @@
     {
       "file": "Apple.list",
       "prev_total": 1362,
-      "curr_total": 1362,
-      "added_count": 0,
-      "removed_count": 0,
+      "curr_total": 1363,
+      "added_count": 2,
+      "removed_count": 1,
       "source_changed_count": 0,
-      "added_sample": [],
-      "removed_sample": [],
+      "added_sample": [
+        {
+          "id": "2474306aa10d",
+          "source": "Manual Rules",
+          "rule": "AND,((DOMAIN-SUFFIX,safebrowsing.apple),(NOT,((DOMAIN,token.safebrowsing.apple))))"
+        },
+        {
+          "id": "c629e85ea024",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,ampaeservices.com"
+        }
+      ],
+      "removed_sample": [
+        {
+          "id": "b4d6ca05cee5",
+          "source": "blackmatrix7 Apple",
+          "rule": "DOMAIN-SUFFIX,safebrowsing.apple"
+        }
+      ],
       "source_changed_sample": []
     },
     {
@@ -178,11 +189,92 @@
     {
       "file": "Global.list",
       "prev_total": 24594,
-      "curr_total": 24594,
-      "added_count": 0,
+      "curr_total": 24610,
+      "added_count": 16,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [],
+      "added_sample": [
+        {
+          "id": "1700dd36529f",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,lowendrack.com"
+        },
+        {
+          "id": "20648deb272c",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,ipfinal.com"
+        },
+        {
+          "id": "22f204ddb269",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,pmv.sh"
+        },
+        {
+          "id": "28674ab58261",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,api-flowercloud.com"
+        },
+        {
+          "id": "28cc04e69957",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,gamer.org"
+        },
+        {
+          "id": "34eb7189ccd1",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,braze-images.com"
+        },
+        {
+          "id": "3b7e98e10a6c",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,token.safebrowsing.apple"
+        },
+        {
+          "id": "3cb250a71e48",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,captcha-delivery.com"
+        },
+        {
+          "id": "525c5f71aa09",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,flowercloud.net"
+        },
+        {
+          "id": "6a2b0f631e33",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,ippure.com"
+        },
+        {
+          "id": "7816ae53dbe0",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,mojeek.com"
+        },
+        {
+          "id": "7cb3f107af2a",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,pickmyvps.com"
+        },
+        {
+          "id": "8df2252d9806",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,cacerts.digicert.com"
+        },
+        {
+          "id": "a3dd30a7511e",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,ip-api.com"
+        },
+        {
+          "id": "a61e95969b3b",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,leikwanhost.com"
+        },
+        {
+          "id": "b433d6df1ce3",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,fontshare.com"
+        }
+      ],
       "removed_sample": [],
       "source_changed_sample": []
     },
@@ -244,11 +336,17 @@
     {
       "file": "Microsoft.list",
       "prev_total": 473,
-      "curr_total": 473,
-      "added_count": 0,
+      "curr_total": 474,
+      "added_count": 1,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [],
+      "added_sample": [
+        {
+          "id": "3d4740520f2d",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,officeppe.com"
+        }
+      ],
       "removed_sample": [],
       "source_changed_sample": []
     },

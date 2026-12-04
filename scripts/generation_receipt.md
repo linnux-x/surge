@@ -1,21 +1,21 @@
 # Surge 规则生成收据
 
 - 规则文件：35
-- 规则总数：156711
+- 规则总数：156729
 - manifest 文件：35
 
 ## 差异摘要
 
-- 新增：1
-- 删除：0
+- 新增：19
+- 删除：1
 - 来源迁移：0
 
 ## 规则类型
 
-- AND: 454
-- DOMAIN: 3797
+- AND: 455
+- DOMAIN: 3800
 - DOMAIN-KEYWORD: 1
-- DOMAIN-SUFFIX: 141468
+- DOMAIN-SUFFIX: 141482
 - DOMAIN-WILDCARD: 21
 - IP-ASN: 6
 - IP-CIDR: 7345
@@ -27,7 +27,7 @@
 
 - ConnersHua AI: 3
 - Loyalsoldier China CIDR: 9735
-- Manual Rules: 814
+- Manual Rules: 833
 - OpenAI ChatGPT Voice: 444
 - Rabbit-Spec AIGC: 236
 - Rabbit-Spec China: 375
@@ -49,7 +49,7 @@
 - SukkaW Stream TW: 19
 - SukkaW Stream US: 33
 - Telegram Official CIDR: 11
-- blackmatrix7 Apple: 1354
+- blackmatrix7 Apple: 1353
 - blackmatrix7 ChinaMaxNoIP Domain: 109328
 - blackmatrix7 ChinaMedia: 339
 - blackmatrix7 Discord: 29

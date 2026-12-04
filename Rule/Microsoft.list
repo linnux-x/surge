@@ -1,9 +1,9 @@
 # NAME: Microsoft
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-11-21 19:32:47 +0800
+# UPDATED: 2026-12-04 19:44:52 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 473
+# TOTAL: 474
 
 # ======= Manual Rules ========
 # First-party Microsoft applications and isolated Office content.
@@ -11,6 +11,8 @@ DOMAIN-SUFFIX,onenote.com
 DOMAIN-SUFFIX,powerapps.com
 DOMAIN-SUFFIX,clipchamp.com
 DOMAIN-SUFFIX,microsoftusercontent.com
+# Official Microsoft 365 / Office pre-production environment (companion to officeppe.net).
+DOMAIN-SUFFIX,officeppe.com
 
 # Microsoft service endpoints inside shared Azure namespaces.
 DOMAIN,accounts.accesscontrol.windows.net

@@ -1,9 +1,9 @@
 # NAME: Global
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-03 16:55:16 +0800
+# UPDATED: 2026-12-04 19:44:52 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 24594
+# TOTAL: 24610
 
 # ======= Manual Rules ========
 # VPS providers and hosting recommendations requiring proxy access
@@ -18,6 +18,12 @@ DOMAIN-SUFFIX,vmiss.com
 DOMAIN-SUFFIX,ddps.jp
 DOMAIN-SUFFIX,legendvps.com
 DOMAIN-SUFFIX,gomami.io
+DOMAIN-SUFFIX,leikwanhost.com
+DOMAIN-SUFFIX,flowercloud.net
+DOMAIN,api-flowercloud.com
+DOMAIN-SUFFIX,pickmyvps.com
+DOMAIN-SUFFIX,pmv.sh
+DOMAIN-SUFFIX,lowendrack.com
 
 # Shared RevenueCat subscription API; not AI-specific.
 # https://www.revenuecat.com/docs/api-v1
@@ -62,9 +68,11 @@ DOMAIN,aa015h6buqvih86i1.api.met.no
 DOMAIN-SUFFIX,datadoghq.com
 DOMAIN-SUFFIX,sentry.io
 
-# Shared certificate validation and Surge activation endpoints.
+# Shared certificate validation, Safe Browsing token fallback, and Surge activation endpoints.
 DOMAIN,ocsp.digicert.com
 DOMAIN,crl3.digicert.com
+DOMAIN,cacerts.digicert.com
+DOMAIN,token.safebrowsing.apple
 DOMAIN,www.surge-activation.com
 
 # Shared cloud address space moved out of service-specific rules.
@@ -206,6 +214,16 @@ DOMAIN-SUFFIX,disneytickets.co.uk
 DOMAIN-SUFFIX,disneytvajobs.com
 DOMAIN-SUFFIX,natgeomaps.com
 DOMAIN-SUFFIX,aboutamazon.com
+
+# Overseas services, search, fonts, CAPTCHA, and IP diagnostics previously falling through to FINAL.
+DOMAIN-SUFFIX,gamer.org
+DOMAIN-SUFFIX,braze-images.com
+DOMAIN-SUFFIX,mojeek.com
+DOMAIN-SUFFIX,fontshare.com
+DOMAIN-SUFFIX,captcha-delivery.com
+DOMAIN-SUFFIX,ip-api.com
+DOMAIN-SUFFIX,ippure.com
+DOMAIN-SUFFIX,ipfinal.com
 
 # ======= blackmatrix7 Global ========
 DOMAIN,1password.drift.click
