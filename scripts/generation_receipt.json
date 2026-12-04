@@ -3,15 +3,15 @@
   "rule_files": [
     {
       "file": "AI.list",
-      "rules": 875,
+      "rules": 876,
       "types": {
         "AND": 444,
-        "DOMAIN": 94,
+        "DOMAIN": 95,
         "DOMAIN-SUFFIX": 328,
         "DOMAIN-WILDCARD": 8,
         "IP-ASN": 1
       },
-      "sha256": "d5e51fae8ec5304b429015d76830b6f0f30297ce7d978cddf2126ba3081a3ff0"
+      "sha256": "e45651bf292e1efcb1ea60ce1252a38659aec261d1e573574ad8ee7ba15ead24"
     },
     {
       "file": "AdBlock.list",
@@ -361,10 +361,10 @@
       "sha256": "978ca938676b434955d6775ac43d0cf055b2ba30b87f55b4eec4f229b2d8511b"
     }
   ],
-  "total_rules": 156710,
+  "total_rules": 156711,
   "rule_types": {
     "AND": 454,
-    "DOMAIN": 3796,
+    "DOMAIN": 3797,
     "DOMAIN-KEYWORD": 1,
     "DOMAIN-SUFFIX": 141468,
     "DOMAIN-WILDCARD": 21,
@@ -377,7 +377,7 @@
   "source_attribution": {
     "ConnersHua AI": 3,
     "Loyalsoldier China CIDR": 9735,
-    "Manual Rules": 813,
+    "Manual Rules": 814,
     "OpenAI ChatGPT Voice": 444,
     "Rabbit-Spec AIGC": 236,
     "Rabbit-Spec China": 375,
@@ -422,7 +422,7 @@
   },
   "manifest_files": 35,
   "manifests_sha256": {
-    "AI.manifest": "dff6cacab1fcdd299c1683c5d1e71afa94d38a6761b4dc92a67d0572c15a62fb",
+    "AI.manifest": "c88bcf599b8c40819280e94db71833160f398ba56ed327d82dee997a7f997fd5",
     "AdBlock.manifest": "c7bedbd5e84159b346bc079d882aec3b25d0c9f9d4fd5923a4046d6e47ab065d",
     "Apple.manifest": "38d15d00c8bae6d454fe480be2ec32712aee4aa8b2395c249ea211af105a2f54",
     "AppleMedia.manifest": "d06efaca30249307cc6d5b1fe0df1039d7e6564c270412a944a26509f06ed085",
@@ -459,10 +459,10 @@
     "YouTube.manifest": "5693c5ad6b9a17c96419bd4630fa244295c15b35671d24269279db1b01ae74bc"
   },
   "sources_sha256": "b5f15cd28fa93ee986f471fc42fc1a8d820865efc0dc515c23f95431fa6d092f",
-  "override_manifest_sha256": "a0e188733f6aba5608de7e67542a92238655d03acdae5fdc8f316e44b422e174",
+  "override_manifest_sha256": "daf4d477bd004b10ec290777f87f5185616beb4b3835a45a179a1ebd909e0157",
   "diff_summary": {
-    "total_added": 91,
-    "total_removed": 2,
+    "total_added": 1,
+    "total_removed": 0,
     "total_source_changed": 0
   }
 }

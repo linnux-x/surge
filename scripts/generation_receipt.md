@@ -1,19 +1,19 @@
 # Surge 规则生成收据
 
 - 规则文件：35
-- 规则总数：156710
+- 规则总数：156711
 - manifest 文件：35
 
 ## 差异摘要
 
-- 新增：91
-- 删除：2
+- 新增：1
+- 删除：0
 - 来源迁移：0
 
 ## 规则类型
 
 - AND: 454
-- DOMAIN: 3796
+- DOMAIN: 3797
 - DOMAIN-KEYWORD: 1
 - DOMAIN-SUFFIX: 141468
 - DOMAIN-WILDCARD: 21
@@ -27,7 +27,7 @@
 
 - ConnersHua AI: 3
 - Loyalsoldier China CIDR: 9735
-- Manual Rules: 813
+- Manual Rules: 814
 - OpenAI ChatGPT Voice: 444
 - Rabbit-Spec AIGC: 236
 - Rabbit-Spec China: 375
