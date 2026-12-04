@@ -1532,7 +1532,6 @@ viggle.ai,AI.list,AI,ViggleAI视频
 token.safebrowsing.apple,Global.list,Global,Safe Browsing token 端点因本机 AliDNS 无 A/AAAA 记录改为显式走 Global
 proxy.safebrowsing.apple,Apple.list,Apple,其他 safebrowsing.apple 子域保留在 Apple 规则集
 afs.ampaeservices.com,Apple.list,Apple,Apple Media Products 分析服务域归入 Apple
-qq.wang,China.list,DIRECT,排除 .wang 整段后具体国内站点仍保持直连
 staging.to-do.officeppe.com,Microsoft.list,Microsoft,Microsoft Office PPE 预发布环境归入 Microsoft
 cacerts.digicert.com,Global.list,Global,DigiCert 共享证书端点显式走 Global
 buy.leikwanhost.com,Global.list,Global,LeiKwan Host 商城显式走 Global
