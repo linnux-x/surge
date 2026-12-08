@@ -1,9 +1,9 @@
 # NAME: AI
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-08 12:47:21 +0800
+# UPDATED: 2026-12-08 12:54:27 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 432
+# TOTAL: 434
 
 # ======= Manual Rules ========
 
@@ -82,8 +82,6 @@ DOMAIN,production-copilot-host-westus3.webpubsub.azure.com
 # Cursor's documented minimum sign-in hosts and dedicated runtime.
 # auth.grok.com is already covered by grok.com.
 # https://cursor.com/help/troubleshooting/sign-in-domains
-DOMAIN,accounts.spacexsi.com
-DOMAIN,auth.grokusercontent.com
 DOMAIN-SUFFIX,cursorvm.com
 
 # Devin Desktop / Windsurf and Codeium backends.
@@ -131,7 +129,6 @@ DOMAIN-SUFFIX,metaaivm.com
 
 # Official Meta AI product pages, Muse Code installer and Model API.
 # https://ai.meta.com/muse/ and https://dev.meta.ai/docs/overview
-DOMAIN,ai.meta.com
 DOMAIN-SUFFIX,meta.ai
 
 # Bound Google Labs to its own domain and subdomains.
@@ -268,7 +265,6 @@ DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
 # ======= Rabbit-Spec AIGC ========
 DOMAIN-SUFFIX,cursor.com
 DOMAIN,ai.developer.meta.com
-DOMAIN,aidemos.meta.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.clients6.google.com
@@ -303,9 +299,11 @@ DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.azure.com
 DOMAIN-SUFFIX,ai.cloudflare.com
 DOMAIN-SUFFIX,ai.google.dev
+DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aicode.googleapis.com
 DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,ampcode.com
 DOMAIN-SUFFIX,ampworkers.com
@@ -390,6 +388,7 @@ DOMAIN-SUFFIX,grazie.aws.intellij.net
 DOMAIN-SUFFIX,grok.x.com
 DOMAIN-SUFFIX,grokbot.com
 DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,grokusercontent.com
 DOMAIN-SUFFIX,h2o.ai
 DOMAIN-SUFFIX,heygen.com
 DOMAIN-SUFFIX,hf.co
@@ -472,9 +471,11 @@ DOMAIN-SUFFIX,replit.dev
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,runway.com
 DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,sillylittleguy.org
 DOMAIN-SUFFIX,sourcegraph.com
+DOMAIN-SUFFIX,spacexsi.com
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,starling.zijieapi.com
@@ -496,6 +497,7 @@ DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,udio.com
 DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,v0.dev
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,you.com
 DOMAIN-SUFFIX,youmind.ai
