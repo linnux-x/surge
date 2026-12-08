@@ -747,7 +747,7 @@ persistent.oaistatic.com,AI.list,AI,OpenAI 客户端静态资源移出代理专�
 stats.s3.us.archive.org,Global.list,Global,Internet Archive 对象 API 支持上传和读取
 wifiman.com,Speedtest.list,Speedtest,WiFiman 网页测速入口
 www.wifiman.com,Speedtest.list,Speedtest,WiFiman 网页测速入口
-speedtest.ubncloud.com,Speedtest.list,Speedtest,WiFiman 官方前端的测速节点服务
+speedtest.ubncloud.com,Global.list,Global,已失效 WiFiman 端点移出 Speedtest 后沿用 Global.list 父域
 desktop.wifiman.com,Download.list,Download,WiFiman 官方桌面安装包
 console.wifiman.com,Global,Global,WiFiman 设备管理入口沿通用海外策略
 https://stealth.net/,Global.list,Global,Stealth 企业官网
@@ -1651,3 +1651,37 @@ bing-shopping.microsoft-falcon.io,Microsoft.list,Microsoft,Bing 购物通用入�
 gateway.bingviz.microsoftapp.net,Microsoft.list,Microsoft,Bing 通用网关排除出 AI 回流 Microsoft
 starling.zijieapi.com,China.list,DIRECT,字节本地化 SDK 非 AI 专属排除后落回 China 直连
 abtestvm-sg.bytedance.com,China.list,DIRECT,字节通用 AB 实验域名排除后落回 China 直连
+librespeed.org,Speedtest.list,Speedtest,LibreSpeed 官方网页入口
+backend.librespeed.org,Speedtest.list,Speedtest,LibreSpeed 官方测速后端由根域后缀覆盖
+speedtest.cn,Speedtest_China.list,DIRECT,SpeedTest.cn 主站与测速体系直连
+www.speedtest.cn,Speedtest_China.list,DIRECT,SpeedTest.cn WWW 入口优先命中专属直连规则
+speedtest.jsinfo.net,Speedtest_China.list,DIRECT,江苏电信测速域从海外测速移入大陆直连
+wuxi.speedtest.jsinfo.net,Speedtest_China.list,DIRECT,江苏电信地市测速节点子域直连
+wifiman.ubncloud.com,Global.list,Global,TEST-NET-1 失效 WiFiman 端点移出测速后回落 Global
+wifiman-stability-test.ubncloud.com,Global.list,Global,NXDOMAIN 失效 WiFiman 稳定性测试端点移出测速后回落 Global
+speed.misaka.one,FINAL,Global,NXDOMAIN 已失效上游测速域名清理出 Speedtest
+speed.pfm.gg,FINAL,Global,NXDOMAIN 已失效上游测速域名清理出 Speedtest
+speedtest.exetel.com.au,FINAL,Global,NXDOMAIN 已失效上游测速域名清理出 Speedtest
+speedtest.seattle.wa.limewave.net,FINAL,Global,NXDOMAIN 已失效上游测速域名清理出 Speedtest
+speedtest.comnet.com.tr,FINAL,Global,NXDOMAIN 已失效上游测速域名清理出 Speedtest
+ookla.rcp.net,FINAL,Global,NXDOMAIN 已失效上游测速域名清理出 Speedtest
+ookla.ddnsgeek.com,FINAL,Global,NXDOMAIN 已失效上游测速域名清理出 Speedtest
+speedtest.mire.sfr.net,FINAL,Global,NXDOMAIN 已失效上游测速域名清理出 Speedtest
+speedtest.fiberfirst.com,FINAL,Global,NXDOMAIN 已失效上游测速域名清理出 Speedtest
+speedtest.bug.pw,FINAL,Global,NXDOMAIN 已失效上游测速域名清理出 Speedtest
+ookla.enventis.net,FINAL,Global,NXDOMAIN 已失效上游测速域名清理出 Speedtest
+5g.shunicomtest.com,FINAL,Global,NXDOMAIN 已失效大陆测速节点清理出 Speedtest_China
+5g.shunicomtest.com.prod.hosts.ooklaserver.net,Speedtest.list,Speedtest,失效大陆 Ookla 别名移出直连列表后落回 Speedtest
+mobile.shunicomtest.com,FINAL,Global,NXDOMAIN 已失效大陆测速节点清理出 Speedtest_China
+mobile.shunicomtest.com.prod.hosts.ooklaserver.net,Speedtest.list,Speedtest,失效大陆 Ookla 别名移出直连列表后落回 Speedtest
+cuscspeed.169ol.com,China.list,DIRECT,仅解析内网段的大陆测速节点移出 Speedtest_China 后落回 China
+cuscspeed.169ol.com.prod.hosts.ooklaserver.net,Speedtest.list,Speedtest,内网不可达大陆 Ookla 别名移出直连列表后落回 Speedtest
+mycuspeed.169ol.com,China.list,DIRECT,失效大陆测速节点移出 Speedtest_China 后落回 China
+mycuspeed.169ol.com.prod.hosts.ooklaserver.net,Speedtest.list,Speedtest,失效大陆 Ookla 别名移出直连列表后落回 Speedtest
+hntelecom5g.cn,China.list,DIRECT,NXDOMAIN 失效大陆测速节点移出 Speedtest_China 后落回 China
+server-24447.prod.hosts.ooklaserver.net,Speedtest.list,Speedtest,失效大陆 Ookla 别名移出直连列表后落回 Speedtest
+speedtest.139play.com,China.list,DIRECT,NXDOMAIN 失效大陆测速节点移出 Speedtest_China 后落回 China
+speedtest.139play.com.prod.hosts.ooklaserver.net,Speedtest.list,Speedtest,失效大陆 Ookla 别名移出直连列表后落回 Speedtest
+speedtest1.sc.chinamobile.com,China.list,DIRECT,SERVFAIL 失效四川移动测速节点移出 Speedtest_China 后落回 China
+speedtest.wasu.cn,China.list,DIRECT,NXDOMAIN 失效华数测速节点移出 Speedtest_China 后落回 China
+speedtest.wasu.cn.prod.hosts.ooklaserver.net,Speedtest.list,Speedtest,失效大陆 Ookla 别名移出直连列表后落回 Speedtest

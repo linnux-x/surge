@@ -1,2 +1,5 @@
-# SpeedTest.cn test API observed on iPhone Ponte.
-DOMAIN,api-v3.speedtest.cn
+# SpeedTest.cn web, API, and regional speedtest nodes (folds node-*.speedtest.cn).
+DOMAIN-SUFFIX,speedtest.cn
+
+# Jiangsu Telecom speedtest node moved out of overseas Speedtest.list.
+DOMAIN-SUFFIX,speedtest.jsinfo.net

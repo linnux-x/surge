@@ -1,17 +1,19 @@
 # NAME: Speedtest
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-08 11:36:40 +0800
+# UPDATED: 2026-12-08 21:37:16 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 126
+# TOTAL: 111
 
 # ======= Manual Rules ========
 DOMAIN-SUFFIX,nperf.com
 
-# WiFiman web speed test and its server discovery endpoint.
+# WiFiman web speed test.
 DOMAIN,wifiman.com
 DOMAIN,www.wifiman.com
-DOMAIN,speedtest.ubncloud.com
+
+# LibreSpeed official web speed test (also folds upstream backend.librespeed.org).
+DOMAIN-SUFFIX,librespeed.org
 
 # Ookla uses port 8080 here, separate from NFOrce's public software mirror.
 AND,((DOMAIN,mirror.nforce.com),(DEST-PORT,8080))
@@ -23,11 +25,9 @@ AND,((DOMAIN,stealth.net),(DEST-PORT,8080))
 DOMAIN-SUFFIX,speedtest.net
 DOMAIN-SUFFIX,speedtestcustom.com
 DOMAIN-SUFFIX,ooklaserver.net
-DOMAIN-SUFFIX,speed.misaka.one
 DOMAIN-SUFFIX,speedtest.rt.ru
 DOMAIN-SUFFIX,speedtest.aptg.com.tw
 DOMAIN-SUFFIX,speedtest.gslnetworks.com
-DOMAIN-SUFFIX,speedtest.jsinfo.net
 DOMAIN-SUFFIX,speedtest.i3d.net
 DOMAIN-SUFFIX,speedtest.telus.com
 DOMAIN-SUFFIX,speedtest.telstra.net
@@ -47,14 +47,12 @@ DOMAIN,speedtest.ropa.de
 DOMAIN,speedtest.sits.su
 DOMAIN,speedtest.tigo.cr
 DOMAIN-SUFFIX,speedtest.pni.tw
-DOMAIN-SUFFIX,speed.pfm.gg
 DOMAIN-SUFFIX,speedtest.faelix.net
 DOMAIN-SUFFIX,speedtest.labixe.net
 DOMAIN-SUFFIX,speedtest.warian.net
 DOMAIN-SUFFIX,speedtest.starhub.com
 DOMAIN-SUFFIX,speedtest.gibir.net.tr
 DOMAIN-SUFFIX,speedtest.ozarksgo.net
-DOMAIN-SUFFIX,speedtest.exetel.com.au
 DOMAIN-SUFFIX,speedtest.sbcglobal.net
 DOMAIN-SUFFIX,speedtest.leaptel.com.au
 DOMAIN-SUFFIX,speedtest.windstream.net
@@ -62,22 +60,18 @@ DOMAIN-SUFFIX,speedtest.vodafone.com.au
 DOMAIN-SUFFIX,speedtest.rascom.ru
 DOMAIN-SUFFIX,speedtest.dchost.com
 DOMAIN-SUFFIX,speedtest.highnet.com
-DOMAIN-SUFFIX,speedtest.seattle.wa.limewave.net
 DOMAIN-SUFFIX,speedtest.optitel.com.au
 DOMAIN-SUFFIX,speednet.net.tr
 DOMAIN-SUFFIX,speedtest.angolacables.co.ao
 DOMAIN-SUFFIX,ookla-speedtest.fsr.com
-DOMAIN-SUFFIX,speedtest.comnet.com.tr
 DOMAIN-SUFFIX,speedtest.gslnetworks.com.au
 DOMAIN-SUFFIX,test.gslnetworks.com.au
 DOMAIN-SUFFIX,speedtestunonet.com.br
 DOMAIN-SUFFIX,speedtest.alagas.net
 DOMAIN,speedtest.surfshark.com
 DOMAIN-SUFFIX,speedtest.aarnet.net.au
-DOMAIN-SUFFIX,ookla.rcp.net
 DOMAIN-SUFFIX,ookla-speedtests.e2ro.com
 DOMAIN-SUFFIX,speedtest.com.sg
-DOMAIN-SUFFIX,ookla.ddnsgeek.com
 DOMAIN-SUFFIX,speedtest.cmcnetworks.net
 DOMAIN-SUFFIX,speedtest.moack.co.kr
 DOMAIN,speedtest.mtnetworks.mn
@@ -96,17 +90,14 @@ DOMAIN-SUFFIX,speedtest.airlinkdc.com
 DOMAIN-SUFFIX,speedtest.soraxus.com
 DOMAIN-SUFFIX,speedtest.singnet.com.sg
 DOMAIN-SUFFIX,ookla.bytel.fr
-DOMAIN-SUFFIX,speedtest.mire.sfr.net
 DOMAIN-SUFFIX,speedtest.mbs.cloud
 DOMAIN-SUFFIX,speedtest.shentel.net
 DOMAIN-SUFFIX,speedtest.brightspeed.com
-DOMAIN-SUFFIX,speedtest.fiberfirst.com
 DOMAIN-SUFFIX,speedtest.civitanet.com
 DOMAIN-SUFFIX,speedtest.fastwyre.com
 DOMAIN-SUFFIX,speedtest.bluespan.com
 DOMAIN-SUFFIX,speedtest.secv.com
 DOMAIN-SUFFIX,speedtest.rtc1.com
-DOMAIN-SUFFIX,speedtest.bug.pw
 DOMAIN-SUFFIX,speedtest.orange.pl
 DOMAIN-SUFFIX,speedtest.welcomeitalia.it
 DOMAIN-SUFFIX,speedtest.aruba.it
@@ -122,20 +113,16 @@ DOMAIN-SUFFIX,speedtest.bluespanwireless.com
 DOMAIN-SUFFIX,speedtest.sukaininfoway.com
 DOMAIN-SUFFIX,speedtest.bhaukaalbaba.com
 DOMAIN-SUFFIX,speedtest.razorblue.com
-DOMAIN-SUFFIX,ookla.enventis.net
 DOMAIN-SUFFIX,ookla.surfinternet.com
 DOMAIN-SUFFIX,ookla.ham1.x-ion.de
 DOMAIN-SUFFIX,speedtest.sg
 DOMAIN-SUFFIX,speed.cloudflare.com
 DOMAIN-SUFFIX,wifiman.me
-DOMAIN-SUFFIX,wifiman.ubncloud.com
-DOMAIN-SUFFIX,wifiman-stability-test.ubncloud.com
 DOMAIN,speedtest.macpaw.com
 DOMAIN-SUFFIX,netspeedtestmaster.com
 DOMAIN-SUFFIX,measurement-lab.org
 DOMAIN-SUFFIX,measurementlab.net
 DOMAIN-SUFFIX,speed.googlefiber.net
-DOMAIN-SUFFIX,backend.librespeed.org
 DOMAIN,open.cachefly.net
 DOMAIN-SUFFIX,speedtest.linode.com
 DOMAIN-SUFFIX,nperf.net

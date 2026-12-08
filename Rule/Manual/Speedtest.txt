@@ -1,9 +1,11 @@
 DOMAIN-SUFFIX,nperf.com
 
-# WiFiman web speed test and its server discovery endpoint.
+# WiFiman web speed test.
 DOMAIN,wifiman.com
 DOMAIN,www.wifiman.com
-DOMAIN,speedtest.ubncloud.com
+
+# LibreSpeed official web speed test (also folds upstream backend.librespeed.org).
+DOMAIN-SUFFIX,librespeed.org
 
 # Ookla uses port 8080 here, separate from NFOrce's public software mirror.
 AND,((DOMAIN,mirror.nforce.com),(DEST-PORT,8080))
