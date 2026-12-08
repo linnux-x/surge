@@ -6,23 +6,21 @@
 
 ## 差异摘要
 
-- 新增：24
-- 删除：125
+- 新增：0
+- 删除：0
 - 来源迁移：0
 
 ## 规则类型
 
 - AND: 10
-- DOMAIN: 829
+- DOMAIN: 1105
 - DOMAIN-KEYWORD: 1
-- DOMAIN-SUFFIX: 140724
+- DOMAIN-SUFFIX: 142895
 - DOMAIN-WILDCARD: 20
 - IP-ASN: 6
 - IP-CIDR: 5203
 - IP-CIDR6: 1295
 - URL-REGEX: 2
-- domain: 276
-- domain-suffix: 2171
 
 ## 来源归属
 

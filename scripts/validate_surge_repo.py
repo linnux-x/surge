@@ -133,6 +133,11 @@ def check_rule_files(errors: list[str], warnings: list[str]) -> None:
         errs = validate_rule_file(rules, path.name)
         for e in errs:
             errors.append(f"{rel(path)} {e}")
+        # Surge 实机核心对 ruleset 内小写规则类型会静默跳过，发布规则一律要求大写规则类型前缀
+        for index, rule in enumerate(rules, start=1):
+            rule_type = rule.split(",", 1)[0].strip()
+            if rule_type != rule_type.upper():
+                errors.append(f"{rel(path)}:{index} rule type must be uppercase for Surge core: {rule}")
         warns = warn_rule_file(rules, path.name)
         for warning in warns:
             warnings.append(f"{rel(path)} {warning}")

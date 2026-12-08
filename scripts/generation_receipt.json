@@ -90,12 +90,10 @@
       "file": "China.list",
       "rules": 112479,
       "types": {
-        "DOMAIN": 175,
-        "DOMAIN-SUFFIX": 109857,
-        "domain": 276,
-        "domain-suffix": 2171
+        "DOMAIN": 451,
+        "DOMAIN-SUFFIX": 112028
       },
-      "sha256": "3099d666914c2b300f70f0e5c0233b412b1e33e3a0f48a88925616e32eb05f6b"
+      "sha256": "a0ce702ab0442a50ffea32e5a843862d2ce88921bf2e3703874f441329075315"
     },
     {
       "file": "ChinaMedia.list",
@@ -360,16 +358,14 @@
   "total_rules": 150537,
   "rule_types": {
     "AND": 10,
-    "DOMAIN": 829,
+    "DOMAIN": 1105,
     "DOMAIN-KEYWORD": 1,
-    "DOMAIN-SUFFIX": 140724,
+    "DOMAIN-SUFFIX": 142895,
     "DOMAIN-WILDCARD": 20,
     "IP-ASN": 6,
     "IP-CIDR": 5203,
     "IP-CIDR6": 1295,
-    "URL-REGEX": 2,
-    "domain": 276,
-    "domain-suffix": 2171
+    "URL-REGEX": 2
   },
   "source_attribution": {
     "ConnersHua AI": 3,
@@ -453,11 +449,11 @@
     "WeChat.manifest": "b7e97fd9d42f2d3c1bb1080265730297af419f4980440f3f3b6cfa6ef5829e12",
     "YouTube.manifest": "5693c5ad6b9a17c96419bd4630fa244295c15b35671d24269279db1b01ae74bc"
   },
-  "sources_sha256": "498c004953d13fec5c47ef5a9166ec105136279d81add88434bea51cceee37fa",
+  "sources_sha256": "deac165f5533e1e2f37f105def3d8655b319b1c57b5d9cd4a6d5b18212229a10",
   "override_manifest_sha256": "9e96c53148532d1c7653a0089c163e323a1deca6aaaa0079dfa69c2fa373592f",
   "diff_summary": {
-    "total_added": 24,
-    "total_removed": 125,
+    "total_added": 0,
+    "total_removed": 0,
     "total_source_changed": 0
   }
 }

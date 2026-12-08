@@ -60,6 +60,10 @@ def convert_domainset(lines: list[str]) -> list[str]:
             out.append(f"DOMAIN-SUFFIX,{low[1:]}")
         elif re.match(r"^[A-Za-z0-9_.-]+\.[A-Za-z0-9.-]+$", line):
             out.append(f"DOMAIN,{low}")
+        elif "," in low:
+            # 兼容上游混入或回切至带类型规则行：Surge 核心严格要求规则类型为大写
+            kind, rest = low.split(",", 1)
+            out.append(f"{kind.strip().upper()},{rest.strip()}")
         else:
             out.append(low)
     return out

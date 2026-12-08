@@ -323,3 +323,9 @@ class SourceTransformTests(unittest.TestCase):
     def test_empty_text_remains_valid_audit_input(self):
         self.assertEqual(convert_source(['# empty'], None), [])
         self.assertEqual(audit.normalize('Test.list', None, '# empty'), set())
+
+    def test_domainset_preserves_uppercase_type_for_typed_upstream_lines(self):
+        self.assertEqual(
+            convert_source(['.Example.CN', 'foo.example.cn', 'DOMAIN-SUFFIX,cn', 'domain,Example.NET'], 'domainset'),
+            ['DOMAIN-SUFFIX,example.cn', 'DOMAIN,foo.example.cn', 'DOMAIN-SUFFIX,cn', 'DOMAIN,example.net'],
+        )
