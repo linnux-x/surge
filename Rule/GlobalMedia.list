@@ -1,9 +1,9 @@
 # NAME: GlobalMedia
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-08 11:36:40 +0800
+# UPDATED: 2026-12-08 13:14:36 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 1256
+# TOTAL: 1244
 
 # ======= Manual Rules ========
 # Keep the FAST.com front end, API and data on the same policy where Netflix.list is disabled.
@@ -14,7 +14,6 @@ DOMAIN-SUFFIX,p-bstarstatic.akamaized.net
 DOMAIN-SUFFIX,upos-bstar-mirrorakam.akamaized.net
 DOMAIN-SUFFIX,upos-bstar1-mirrorakam.akamaized.net
 DOMAIN-SUFFIX,upos-hz-mirrorakam.akamaized.net
-PROCESS-NAME,com.bilibili.comic.intl
 
 # GIPHY animation media service observed in real FINAL traffic
 DOMAIN-SUFFIX,giphy.com
@@ -1236,9 +1235,6 @@ DOMAIN-SUFFIX,youtubei.googleapis.com
 DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,youtubemobilesupport.com
 DOMAIN-SUFFIX,yt.be
-PROCESS-NAME,com.viu.pad
-PROCESS-NAME,com.viu.phone
-PROCESS-NAME,com.vuclip.viu
 
 # ======= SukkaW Stream ========
 DOMAIN,tubi.tv
@@ -1281,11 +1277,3 @@ DOMAIN,d3c7rimkq79yfu.cloudfront.net
 DOMAIN,4gtvfreepcvod-cds.cdn.hinet.net
 DOMAIN,ds-linear-abematv.akamaized.net
 DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
-PROCESS-NAME,com.amazon.avod.thirdpartyclient
-PROCESS-NAME,com.hulu.plus
-PROCESS-NAME,com.tencent.ibg.joox
-PROCESS-NAME,com.linecorp.linetv
-PROCESS-NAME,com.netflix.mediaclient
-PROCESS-NAME,com.twgood.android
-PROCESS-NAME,tv.twitch.android.app
-PROCESS-NAME,com.hktve.viutv

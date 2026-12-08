@@ -59,13 +59,6 @@ DOMAIN_SUFFIX_EXCEPTION_RE = re.compile(
     r"AND,\(\(DOMAIN-SUFFIX,([^,()]+)\),\(NOT,\(\((DOMAIN(?:-SUFFIX)?),([^,()]+)\)\)\)\)",
     re.I,
 )
-TELEGRAM_DNS_EXCEPTION = (
-    "AND,((PROCESS-NAME,telegram-desktop),"
-    "(NOT,((OR,((DOMAIN,dns.google),(DOMAIN,dns.google.com),"
-    "(IP-CIDR,8.8.8.8/32,no-resolve),(IP-CIDR,8.8.4.4/32,no-resolve),"
-    "(IP-CIDR6,2001:4860:4860::8888/128,no-resolve),"
-    "(IP-CIDR6,2001:4860:4860::8844/128,no-resolve))))))"
-)
 CONTROL_CHAR_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
 
 PAYPAL_CN_DOMAINS = {
@@ -142,9 +135,6 @@ def validate_rule_file(lines: list[str], target_name: str) -> list[str]:
                 version = 6 if cidr_type.upper() == "IP-CIDR6" else 4
                 if UDP_MEDIA_PORTS.get(target_name) != ports or network.version != version or not network.is_global:
                     errors.append(f"{target_name}:{index} invalid UDP media rule: {rule}")
-            continue
-
-        if target_name == "Telegram.list" and low == TELEGRAM_DNS_EXCEPTION.lower():
             continue
 
         if rule_type == "AND" and (domain_boundary := DOMAIN_SUFFIX_EXCEPTION_RE.fullmatch(rule)):

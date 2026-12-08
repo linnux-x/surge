@@ -17,4 +17,8 @@ DOMAIN-SUFFIX,disco-api.com
 # Shared streaming infrastructure used across regions.
 DOMAIN-SUFFIX,uplynk.com
 DOMAIN-SUFFIX,theplatform.com
+
+# Exclude Android package name (Surge runs on iOS/macOS/tvOS only).
+PROCESS-NAME,com.hulu.plus
+
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe

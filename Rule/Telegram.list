@@ -1,9 +1,9 @@
 # NAME: Telegram
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-11-22 16:38:45 +0800
+# UPDATED: 2026-12-08 13:14:36 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 39
+# TOTAL: 38
 
 # ======= Manual Rules ========
 # Third-party Telegram client root host observed in real FINAL traffic
@@ -12,9 +12,6 @@ DOMAIN,swiftgram.app
 
 # Nicegram client website. Other services and ads on its subdomains follow their own rules.
 DOMAIN,nicegram.me
-
-# Telegram Desktop process routing allows Google Public DNS to match Google.
-AND,((PROCESS-NAME,telegram-desktop),(NOT,((OR,((DOMAIN,dns.google),(DOMAIN,dns.google.com),(IP-CIDR,8.8.8.8/32,no-resolve),(IP-CIDR,8.8.4.4/32,no-resolve),(IP-CIDR6,2001:4860:4860::8888/128,no-resolve),(IP-CIDR6,2001:4860:4860::8844/128,no-resolve))))))
 
 # ======= blackmatrix7 Telegram ========
 DOMAIN,api.imem.app

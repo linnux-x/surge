@@ -1,9 +1,9 @@
 # NAME: Spotify
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-11-23 09:17:11 +0800
+# UPDATED: 2026-12-08 13:14:36 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 29
+# TOTAL: 28
 
 # ======= Manual Rules ========
 # Broader UA fallback than upstream's USER-AGENT,Spotify* — catches clients
@@ -43,4 +43,3 @@ DOMAIN-SUFFIX,spotifyjobs.com
 DOMAIN-SUFFIX,spotifynewsroom.jp
 DOMAIN-SUFFIX,spotilocal.com
 DOMAIN-SUFFIX,tospotify.com
-PROCESS-NAME,com.spotify.music

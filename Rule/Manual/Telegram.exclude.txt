@@ -30,5 +30,5 @@ PROCESS-NAME,org.telegram.messenger
 PROCESS-NAME,tw.nekomimi.nekogram
 PROCESS-NAME,xyz.nextalone.nagram
 
-# Use the process rule with a Google Public DNS exception.
+# Exclude Linux/Windows process name; macOS uses executable name Telegram.
 PROCESS-NAME,telegram-desktop

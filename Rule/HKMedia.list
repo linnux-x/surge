@@ -1,9 +1,9 @@
 # NAME: HKMedia
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-11-22 17:37:11 +0800
+# UPDATED: 2026-12-08 13:14:36 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 27
+# TOTAL: 23
 
 # ======= Manual Rules ========
 # Radio Television Hong Kong and its identified Akamai live host.
@@ -32,7 +32,3 @@ DOMAIN,dfp6rglgjqszk.cloudfront.net
 DOMAIN,d1k2us671qcoau.cloudfront.net
 DOMAIN,d2anahhhmp1ffz.cloudfront.net
 DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
-PROCESS-NAME,com.viu.pad
-PROCESS-NAME,com.viu.phone
-PROCESS-NAME,com.vuclip.viu
-PROCESS-NAME,com.hktve.viutv

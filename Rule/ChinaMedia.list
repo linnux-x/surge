@@ -1,9 +1,9 @@
 # NAME: ChinaMedia
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-11-23 08:25:29 +0800
+# UPDATED: 2026-12-08 13:14:36 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 343
+# TOTAL: 338
 
 # ======= Manual Rules ========
 # Preserve Sohu Video when the shared parent domains fall through to China.
@@ -351,8 +351,3 @@ IP-CIDR,59.111.160.197/32,no-resolve
 IP-CIDR,59.111.181.35/32,no-resolve
 IP-CIDR,59.111.181.38/32,no-resolve
 IP-CIDR,59.111.181.60/32,no-resolve
-PROCESS-NAME,com.bilibili.app.blue
-PROCESS-NAME,com.bilibili.app.in
-PROCESS-NAME,com.bilibili.comic
-PROCESS-NAME,tv.danmaku.bili
-PROCESS-NAME,tv.danmaku.bilibilihd
