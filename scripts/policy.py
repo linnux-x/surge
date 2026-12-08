@@ -150,7 +150,7 @@ def is_risky_domain_keyword(keyword: str) -> bool:
 SHARED_CDN_PARENTS = {
     "akadns.net", "akamaiedge.net", "akamaihd.net", "akamaized.net",
     "azureedge.net", "b-cdn.net", "cdn77.org", "cloudfront.net",
-    "edgekey.net", "edgesuite.net", "fastly.net",
+    "edgekey.net", "edgesuite.net", "fastly.net", "llnwd.net",
 }
 
 # Shared telemetry / consent / identity platforms: never valid as whole-domain
@@ -162,7 +162,9 @@ SHARED_THIRD_PARTY_SUFFIXES = {
     "braze.com", "braze.eu", "conviva.com", "newrelic.com", "nr-data.net",
     "optimizely.com", "segment.io", "sentry.io",
 }
-SHARED_THIRD_PARTY_DOMAINS = {"js-agent.newrelic.com"}
+SHARED_THIRD_PARTY_DOMAINS = {
+    "js-agent.newrelic.com", "bam.nr-data.net", "mobile-collector.newrelic.com",
+}
 
 # Aggregate rulesets exempt from shared-infrastructure checks.
 SHARED_INFRA_EXEMPT_FILES = {

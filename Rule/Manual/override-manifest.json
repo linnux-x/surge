@@ -4186,24 +4186,6 @@
       ]
     },
     {
-      "source_file": "ChinaMedia.txt",
-      "rule": "USER-AGENT,bilibili/*",
-      "reason": "以产品名和分隔符保留国内客户端识别",
-      "destination": "ChinaMedia.list → ChinaMedia",
-      "route_tests": [
-        "bilibili.com"
-      ]
-    },
-    {
-      "source_file": "ChinaMedia.txt",
-      "rule": "USER-AGENT,bili/*",
-      "reason": "以产品名和分隔符保留国内客户端识别",
-      "destination": "ChinaMedia.list → ChinaMedia",
-      "route_tests": [
-        "bilibili.com"
-      ]
-    },
-    {
       "source_file": "Game.exclude.txt",
       "rule": "IP-CIDR,35.192.0.0/12,no-resolve",
       "reason": "Google Cloud 通用客户网段改归 Global，保留具体游戏域名",
@@ -13470,6 +13452,150 @@
       "destination": "FINAL → Global",
       "route_tests": [
         "geminiweb-pa.clients.example"
+      ]
+    },
+    {
+      "source_file": "GlobalMedia.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,llnwd.net",
+      "reason": "Limelight/Edgio 共享商用 CDN 父域不属于特定流媒体",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "cdn.llnwd.net"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,llnwd.net",
+      "reason": "Limelight/Edgio 共享商用 CDN 父域不在 Global 规则集保留整域后缀",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "cdn.llnwd.net"
+      ]
+    },
+    {
+      "source_file": "GlobalMedia.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,bam.nr-data.net",
+      "reason": "New Relic 共享遥测数据域，非流媒体专属",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "bam.nr-data.net"
+      ]
+    },
+    {
+      "source_file": "GlobalMedia.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,mobile-collector.newrelic.com",
+      "reason": "New Relic 共享移动端遥测入口，非流媒体专属",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "mobile-collector.newrelic.com"
+      ]
+    },
+    {
+      "source_file": "SocialMedia.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,ip6.static.sl-reverse.com",
+      "reason": "IBM SoftLayer 共享机房 IPv6 反向解析父域不属于社交服务",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "test.ip6.static.sl-reverse.com"
+      ]
+    },
+    {
+      "source_file": "SocialMedia.exclude.txt",
+      "rule": "IP-CIDR,69.195.160.0/19,no-resolve",
+      "reason": "Twitter 旧网段当前已改由 Cloudflare (AS13335) 广播，移除出社交组",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "69.195.160.1"
+      ]
+    },
+    {
+      "source_file": "SocialMedia.exclude.txt",
+      "rule": "IP-CIDR,108.168.176.192/26,no-resolve",
+      "reason": "IBM SoftLayer 共享机房网段不属于特定社交平台",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "108.168.176.193"
+      ]
+    },
+    {
+      "source_file": "SocialMedia.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,reactjs.org",
+      "reason": "开源技术文档与非社交项目站点归入通用 Global（Global.exclude 已过滤，落入 FINAL）",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "reactjs.org"
+      ]
+    },
+    {
+      "source_file": "Microsoft.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,here.com",
+      "reason": "HERE 地图已独立脱离微软体系，改走通用分流",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "here.com"
+      ]
+    },
+    {
+      "source_file": "Game.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,dkr.com",
+      "reason": "通用三字母商业域不属于游戏服务",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "dkr.com"
+      ]
+    },
+    {
+      "source_file": "China.txt",
+      "rule": "DOMAIN-SUFFIX,biying.com",
+      "reason": "中国内地必应域名由 Microsoft 代理组收窄改直连",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "biying.com"
+      ]
+    },
+    {
+      "source_file": "China.txt",
+      "rule": "DOMAIN-SUFFIX,renlifang.com",
+      "reason": "微软亚洲研究院人立方中国直连域名由 Microsoft 移回 China/DIRECT",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "renlifang.com"
+      ]
+    },
+    {
+      "source_file": "China.txt",
+      "rule": "DOMAIN-SUFFIX,unity3dcloud.cn",
+      "reason": "Azure China 上海区容器业务域名由 Microsoft 移回 China/DIRECT",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "unity3dcloud.cn"
+      ]
+    },
+    {
+      "source_file": "China.txt",
+      "rule": "DOMAIN-SUFFIX,cegid-cloud.cn",
+      "reason": "Azure China 业务域名由 Microsoft 移回 China/DIRECT",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "cegid-cloud.cn"
+      ]
+    },
+    {
+      "source_file": "China.txt",
+      "rule": "DOMAIN-SUFFIX,playfabcn.com",
+      "reason": "PlayFab 中国区域名由 Microsoft 移回 China/DIRECT",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "playfabcn.com"
+      ]
+    },
+    {
+      "source_file": "China.txt",
+      "rule": "DOMAIN,xz.pphimalayanrt.com",
+      "reason": "解析至国内阿里云 CDN 的下载域名由 Game 移回 China/DIRECT",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "xz.pphimalayanrt.com"
       ]
     }
   ]

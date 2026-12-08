@@ -1,9 +1,9 @@
 # NAME: China
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-08 12:54:31 +0800
+# UPDATED: 2026-12-08 16:05:11 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 112479
+# TOTAL: 112482
 
 # ======= Manual Rules ========
 # Mainland China game services and download domains
@@ -39,6 +39,11 @@ DOMAIN-SUFFIX,snssdk.com
 
 # Mainland Tencent gaming community and Samsung China support.
 DOMAIN-SUFFIX,support-cn.samsung.com
+
+# Mainland Bing, Azure China / Unity China, and AliKunlun game CDN hosts freed from Microsoft/Game.
+DOMAIN-SUFFIX,biying.com
+DOMAIN-SUFFIX,renlifang.com
+DOMAIN-SUFFIX,playfabcn.com
 
 # ======= SukkaW Domestic ========
 DOMAIN-SUFFIX,jd.hk

@@ -1,9 +1,9 @@
 # NAME: Microsoft
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-04 19:44:52 +0800
+# UPDATED: 2026-12-08 16:05:11 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 474
+# TOTAL: 464
 
 # ======= Manual Rules ========
 # First-party Microsoft applications and isolated Office content.
@@ -34,7 +34,6 @@ AND,((PROTOCOL,UDP),(DEST-PORT,3478-3481),(IP-CIDR,52.122.0.0/15,no-resolve))
 AND,((PROTOCOL,UDP),(DEST-PORT,3478-3481),(IP-CIDR6,2603:1063::/38,no-resolve))
 
 # ======= blackmatrix7 Microsoft ========
-DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN-SUFFIX,1drv.ms
 DOMAIN-SUFFIX,a-msedge.net
 DOMAIN-SUFFIX,a1158.g.akamai.net
@@ -119,7 +118,6 @@ DOMAIN-SUFFIX,bingtoolbar.com
 DOMAIN-SUFFIX,bingtranslator.com
 DOMAIN-SUFFIX,bingvisualsearch.com
 DOMAIN-SUFFIX,bingworld.com
-DOMAIN-SUFFIX,biying.com
 DOMAIN-SUFFIX,blazor.net
 DOMAIN-SUFFIX,bluehatil.com
 DOMAIN-SUFFIX,boswp.com
@@ -127,7 +125,6 @@ DOMAIN-SUFFIX,botframework.com
 DOMAIN-SUFFIX,brazilpartneruniversity.com
 DOMAIN-SUFFIX,breakdown.me
 DOMAIN-SUFFIX,c-msedge.net
-DOMAIN-SUFFIX,cegid-cloud.cn
 DOMAIN-SUFFIX,centralvalidation.com
 DOMAIN-SUFFIX,ch9.ms
 DOMAIN-SUFFIX,charticulator.com
@@ -172,9 +169,6 @@ DOMAIN-SUFFIX,gigjam.com
 DOMAIN-SUFFIX,gotcosmos.com
 DOMAIN-SUFFIX,graphengine.io
 DOMAIN-SUFFIX,groupme.com
-DOMAIN-SUFFIX,here.com
-DOMAIN-SUFFIX,here.net
-DOMAIN-SUFFIX,heremaps.cn
 DOMAIN-SUFFIX,hockeyapp.net
 DOMAIN-SUFFIX,hololens.com
 DOMAIN-SUFFIX,hotmail
@@ -397,11 +391,9 @@ DOMAIN-SUFFIX,outingsapp.com
 DOMAIN-SUFFIX,outlook.com
 DOMAIN-SUFFIX,outlookgroups.ms
 DOMAIN-SUFFIX,outlookmobile.com
-DOMAIN-SUFFIX,ovi.com.cn
 DOMAIN-SUFFIX,passport.net
 DOMAIN-SUFFIX,phonefactor.net
 DOMAIN-SUFFIX,pixapp.net
-DOMAIN-SUFFIX,playfabcn.com
 DOMAIN-SUFFIX,poshtestgallery.com
 DOMAIN-SUFFIX,powerautomate.com
 DOMAIN-SUFFIX,powerbi.com
@@ -411,7 +403,6 @@ DOMAIN-SUFFIX,projectsangam.com
 DOMAIN-SUFFIX,public-trust.com
 DOMAIN-SUFFIX,pwabuilder.com
 DOMAIN-SUFFIX,pxt.io
-DOMAIN-SUFFIX,renlifang.com
 DOMAIN-SUFFIX,renovacionoffice.com
 DOMAIN-SUFFIX,s-msedge.net
 DOMAIN-SUFFIX,s-msft.com
@@ -440,7 +431,6 @@ DOMAIN-SUFFIX,tfsallin.net
 DOMAIN-SUFFIX,timelinestoryteller.com
 DOMAIN-SUFFIX,translatetheweb.com
 DOMAIN-SUFFIX,tryfunctions.com
-DOMAIN-SUFFIX,unity3dcloud.cn
 DOMAIN-SUFFIX,unlocklimitlesslearning.com
 DOMAIN-SUFFIX,userpxt.io
 DOMAIN-SUFFIX,uservoice.com

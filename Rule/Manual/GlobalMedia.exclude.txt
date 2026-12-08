@@ -297,4 +297,27 @@ PROCESS-NAME,com.viu.phone
 PROCESS-NAME,com.vuclip.viu
 PROCESS-NAME,tv.twitch.android.app
 
+# Broken upstream typo (NXDOMAIN).
+DOMAIN,dashasiafox.akamaized.netflix
+
+# Shared multi-tenant CDN parent and New Relic telemetry endpoints.
+DOMAIN-SUFFIX,llnwd.net
+DOMAIN-SUFFIX,bam.nr-data.net
+DOMAIN-SUFFIX,mobile-collector.newrelic.com
+
+# Non-streaming corporate recruiting, promotions, merch stores and lifestyle blogs belong to Global.
+DOMAIN-SUFFIX,amazon.jobs
+DOMAIN-SUFFIX,amazonuniversity.jobs
+DOMAIN-SUFFIX,foxcincy.jobs
+DOMAIN-SUFFIX,disneymeetingsandevents.com
+DOMAIN-SUFFIX,disneymusicpromotion.com
+DOMAIN-SUFFIX,disneynewseries.com
+DOMAIN-SUFFIX,eater.com
+DOMAIN-SUFFIX,curbed.com
+DOMAIN-SUFFIX,adx.promo
+DOMAIN-SUFFIX,afpforum.com
+DOMAIN-SUFFIX,cbsstore.com
+DOMAIN-SUFFIX,foxsoccershop.com
+DOMAIN-SUFFIX,shopspeedtv.com
+
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
