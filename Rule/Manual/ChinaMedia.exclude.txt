@@ -21,7 +21,7 @@ IP-CIDR,23.53.32.88/32,no-resolve
 DOMAIN-KEYWORD,bilibili
 DOMAIN-KEYWORD,qiyi
 
-# Bilibili international / B-Star belongs to GlobalMedia, not ChinaMedia DIRECT.
+# Bilibili international / B-Star belongs to GlobalMedia (domain rules), not ChinaMedia DIRECT.
 DOMAIN-SUFFIX,p-bstarstatic.akamaized.net
 DOMAIN-SUFFIX,p.bstarstatic.com
 DOMAIN-SUFFIX,upos-bstar-mirrorakam.akamaized.net
@@ -96,3 +96,10 @@ DOMAIN-SUFFIX,smtcdns.net
 
 # Shared Akamai edge inside the general 23.211.15.0/24 CDN prefix.
 IP-CIDR,23.211.15.99/32,no-resolve
+
+# Exclude Android package names (Surge runs on iOS/macOS/tvOS only).
+PROCESS-NAME,com.bilibili.app.blue
+PROCESS-NAME,com.bilibili.app.in
+PROCESS-NAME,com.bilibili.comic
+PROCESS-NAME,tv.danmaku.bili
+PROCESS-NAME,tv.danmaku.bilibilihd

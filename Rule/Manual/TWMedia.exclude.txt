@@ -19,4 +19,8 @@ DOMAIN-SUFFIX,fanfox.net
 DOMAIN-SUFFIX,mangafox.me
 DOMAIN-SUFFIX,viblast.com
 USER-AGENT,Anime*
+
+# Exclude Android package name (Surge runs on iOS/macOS/tvOS only).
+PROCESS-NAME,com.linecorp.linetv
+
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe

@@ -1095,7 +1095,7 @@ workspace.turns.goog,Google.list,Google,Google Meet 官方媒体 SNI
 2001:4860:4864:4:8000::,Google.list,Google,Google Meet 官方媒体网络
 2001:4860:4864:5::1,Google.list,Google,Google Meet 官方媒体网络
 2001:4860:4864:6::1,Google.list,Google,Google Meet 官方媒体网络
-dns.google.com,Google.list,Google,Telegram Desktop 进程规则为 Google Public DNS 留出目的地址例外
+dns.google.com,Google.list,Google,Google Public DNS over HTTPS（由 Google.list 匹配）
 34.0.160.3,FINAL,Global,欧洲 Google Cloud 客户 IPv4 地址回通用分流
 2600:1902:260::3,FINAL,Global,Google Cloud 客户 IPv6 地址回通用分流
 35.207.128.3,Global.list,Global,Google Cloud 客户地址在已有 Global 网段中

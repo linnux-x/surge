@@ -283,4 +283,18 @@ URL-REGEX,^https?:\/\/www\.amazon\.com\/(Amazon-Video|gp\/video)\/
 
 # A generic process basename can capture unrelated traffic.
 PROCESS-NAME,music
+
+# Exclude Android package names (Surge runs on iOS/macOS/tvOS only).
+PROCESS-NAME,com.amazon.avod.thirdpartyclient
+PROCESS-NAME,com.hktve.viutv
+PROCESS-NAME,com.hulu.plus
+PROCESS-NAME,com.linecorp.linetv
+PROCESS-NAME,com.netflix.mediaclient
+PROCESS-NAME,com.tencent.ibg.joox
+PROCESS-NAME,com.twgood.android
+PROCESS-NAME,com.viu.pad
+PROCESS-NAME,com.viu.phone
+PROCESS-NAME,com.vuclip.viu
+PROCESS-NAME,tv.twitch.android.app
+
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe

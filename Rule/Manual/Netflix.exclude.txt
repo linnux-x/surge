@@ -60,3 +60,6 @@ DOMAIN-SUFFIX,ir.netflix.net
 DOMAIN-SUFFIX,netflixinvestor.com
 DOMAIN-SUFFIX,netflixstudios.com
 DOMAIN-SUFFIX,netflixtechblog.com
+
+# Exclude Android package name (Surge runs on iOS/macOS/tvOS only).
+PROCESS-NAME,com.netflix.mediaclient

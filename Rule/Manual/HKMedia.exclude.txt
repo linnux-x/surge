@@ -11,4 +11,11 @@ DOMAIN,apm-misaka.biliapi.net
 DOMAIN,upos-bstar-mirrorakam.akamaized.net
 DOMAIN,upos-bstar1-mirrorakam.akamaized.net
 PROCESS-NAME,com.bstar.intl
+
+# Exclude Android package names (Surge runs on iOS/macOS/tvOS only).
+PROCESS-NAME,com.hktve.viutv
+PROCESS-NAME,com.viu.pad
+PROCESS-NAME,com.viu.phone
+PROCESS-NAME,com.vuclip.viu
+
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
