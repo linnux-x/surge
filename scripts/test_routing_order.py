@@ -39,7 +39,6 @@ FALLBACK_ORDER: list[tuple[str, str]] = [
     ("Download.list", "Download"),
     ("Claude.list", "Claude"),
     ("AI.list", "AI"),
-    ("AI_Voice_IP.list", "AI", "UDP", 3478),
     ("Game.list", "Game"),
     ("Microsoft.list", "Microsoft"),
     ("Telegram.list", "Telegram"),
@@ -172,15 +171,6 @@ def load_routing_order() -> list[tuple[str, str]]:
         if not in_rule_section:
             continue
 
-        # AND,((PROTOCOL,UDP),(DEST-PORT,3478),(RULE-SET,url)),POLICY
-        m_udp_rs = re.match(
-            r"AND,\(\(PROTOCOL,(UDP|TCP)\),\(DEST-PORT,([0-9]{1,5})\),\(RULE-SET,.*?/Rule/([A-Za-z0-9_]+\.list)\)\),([^,]+)(?:,|$)",
-            line,
-        )
-        if m_udp_rs:
-            order.append((m_udp_rs.group(3), m_udp_rs.group(4), m_udp_rs.group(1), int(m_udp_rs.group(2))))
-            continue
-
         # RULE-SET,url,POLICY
         m = re.match(
             r"RULE-SET,.*?/Rule/([A-Za-z0-9_]+\.list),([^,]+)(?:,|$)", line
@@ -254,9 +244,7 @@ def simulate_routing(domain: str, routing_order: list[tuple[str, str]],
         if ruleset_name == "FINAL":
             return f"FINAL→{policy}"
 
-        # Check if this is a .list ruleset (optionally gated by protocol & port)
-        if len(entry) == 4 and (protocol.upper() != entry[2] or port != entry[3]):
-            continue
+        # Check if this is a .list ruleset
         if ruleset_name in rulesets:
             if match_domain(domain, rulesets[ruleset_name], url=url, port=port, protocol=protocol):
                 return f"{ruleset_name}→{policy}"
