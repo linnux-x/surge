@@ -1,17 +1,18 @@
 {
-  "generated_at": "2026-12-08T12:03:29.309484",
-  "total_added": 1782,
-  "total_removed": 5334,
-  "total_source_changed": 41,
+  "generated_at": "2026-12-08T12:47:21.419184",
+  "total_added": 442,
+  "total_removed": 444,
+  "total_source_changed": 0,
   "diffs": [
     {
       "file": "AI.list",
-      "prev_total": 432,
-      "curr_total": 876,
-      "added_count": 444,
-      "removed_count": 0,
+      "prev_total": 876,
+      "curr_total": 432,
+      "added_count": 0,
+      "removed_count": 444,
       "source_changed_count": 0,
-      "added_sample": [
+      "added_sample": [],
+      "removed_sample": [
         {
           "id": "003db6211d33",
           "source": "OpenAI ChatGPT Voice",
@@ -513,6 +514,517 @@
           "rule": "AND,((PROTOCOL,UDP),(DEST-PORT,3478),(IP-CIDR,74.248.35.102/32,no-resolve))"
         }
       ],
+      "source_changed_sample": []
+    },
+    {
+      "file": "AI_Voice_IP.list",
+      "prev_total": 0,
+      "curr_total": 442,
+      "added_count": 442,
+      "removed_count": 0,
+      "source_changed_count": 0,
+      "added_sample": [
+        {
+          "id": "024f123e199b",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,52.188.65.158/32,no-resolve"
+        },
+        {
+          "id": "02c3a269217d",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,74.152.48.241/32,no-resolve"
+        },
+        {
+          "id": "0332868c765f",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,191.232.190.216/32,no-resolve"
+        },
+        {
+          "id": "035aa8ccce7d",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,172.212.177.184/32,no-resolve"
+        },
+        {
+          "id": "03b4a3f36855",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,74.248.35.12/32,no-resolve"
+        },
+        {
+          "id": "03eeb9a5a155",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,52.253.104.78/32,no-resolve"
+        },
+        {
+          "id": "05174624502d",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,74.7.33.140/32,no-resolve"
+        },
+        {
+          "id": "05277745c712",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,68.155.152.41/32,no-resolve"
+        },
+        {
+          "id": "05e2fbd24998",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,70.153.151.108/32,no-resolve"
+        },
+        {
+          "id": "06c5e4a521a8",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.211.28.213/32,no-resolve"
+        },
+        {
+          "id": "07735bfa6957",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.114.70.148/32,no-resolve"
+        },
+        {
+          "id": "082f0115c2d2",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,51.116.3.178/32,no-resolve"
+        },
+        {
+          "id": "095182ff6dc0",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,23.101.216.138/32,no-resolve"
+        },
+        {
+          "id": "098bc98ac475",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,85.211.245.237/32,no-resolve"
+        },
+        {
+          "id": "0a2a8b257e2e",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,48.193.41.165/32,no-resolve"
+        },
+        {
+          "id": "0cb300168396",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.165.148.234/32,no-resolve"
+        },
+        {
+          "id": "0cc08dad18d6",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.219.100.169/32,no-resolve"
+        },
+        {
+          "id": "0d833dedf781",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,172.184.108.82/32,no-resolve"
+        },
+        {
+          "id": "0e2c8a5c7b63",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,172.198.75.176/32,no-resolve"
+        },
+        {
+          "id": "117e95a72d6d",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.162.96.163/32,no-resolve"
+        },
+        {
+          "id": "1272461245f5",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,9.160.162.11/32,no-resolve"
+        },
+        {
+          "id": "12a52dd73f83",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.206.69.234/32,no-resolve"
+        },
+        {
+          "id": "139c33d7232c",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,9.160.36.206/32,no-resolve"
+        },
+        {
+          "id": "147ee04b6810",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,52.143.181.161/32,no-resolve"
+        },
+        {
+          "id": "1491ff9bf237",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,74.248.21.95/32,no-resolve"
+        },
+        {
+          "id": "14fbf216698b",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.207.202.126/32,no-resolve"
+        },
+        {
+          "id": "15e011a9dcc9",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,104.211.223.134/32,no-resolve"
+        },
+        {
+          "id": "16a90f096910",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,4.150.48.254/32,no-resolve"
+        },
+        {
+          "id": "16c720dec187",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,74.248.148.7/32,no-resolve"
+        },
+        {
+          "id": "16f956e284c9",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.215.254.178/32,no-resolve"
+        },
+        {
+          "id": "176e5163b43b",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,57.154.67.255/32,no-resolve"
+        },
+        {
+          "id": "178df50da609",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,4.151.200.38/32,no-resolve"
+        },
+        {
+          "id": "17c5595f274f",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,51.116.82.1/32,no-resolve"
+        },
+        {
+          "id": "17cbb342c6bf",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,51.116.89.102/32,no-resolve"
+        },
+        {
+          "id": "184e4116cca4",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.101.89.121/32,no-resolve"
+        },
+        {
+          "id": "18614050ce44",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,172.204.26.194/32,no-resolve"
+        },
+        {
+          "id": "187572f5fb0e",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,158.158.47.203/32,no-resolve"
+        },
+        {
+          "id": "19132fafc3b5",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,4.201.155.22/32,no-resolve"
+        },
+        {
+          "id": "195b89946e28",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,191.233.251.27/32,no-resolve"
+        },
+        {
+          "id": "19cffa1fc417",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,4.190.204.74/32,no-resolve"
+        },
+        {
+          "id": "19d5513815c6",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,4.197.185.255/32,no-resolve"
+        },
+        {
+          "id": "19edc9b0c336",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.169.22.39/32,no-resolve"
+        },
+        {
+          "id": "1a604f8147d4",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.89.101.223/32,no-resolve"
+        },
+        {
+          "id": "1aab95cb7f08",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,57.154.55.99/32,no-resolve"
+        },
+        {
+          "id": "1b01a6ad7781",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,172.213.16.221/32,no-resolve"
+        },
+        {
+          "id": "1b9fe862208b",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,9.160.35.238/32,no-resolve"
+        },
+        {
+          "id": "1bc386fce9d4",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,48.193.41.10/32,no-resolve"
+        },
+        {
+          "id": "1c3554796e65",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.226.52.74/32,no-resolve"
+        },
+        {
+          "id": "1ca5d617220e",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,72.146.20.246/32,no-resolve"
+        },
+        {
+          "id": "1cb4e3945b4c",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.210.247.237/32,no-resolve"
+        },
+        {
+          "id": "1cd066311381",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,9.160.160.178/32,no-resolve"
+        },
+        {
+          "id": "1d53205946d3",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,9.205.91.41/32,no-resolve"
+        },
+        {
+          "id": "1e41305cdf0c",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,172.202.169.179/32,no-resolve"
+        },
+        {
+          "id": "1eca39e0509b",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,172.204.24.194/32,no-resolve"
+        },
+        {
+          "id": "1fc78dfaa229",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.100.176.238/32,no-resolve"
+        },
+        {
+          "id": "20075077eec0",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,9.205.159.128/32,no-resolve"
+        },
+        {
+          "id": "2080e90793ee",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,64.236.175.115/32,no-resolve"
+        },
+        {
+          "id": "20ea7d7de3e8",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,85.211.182.61/32,no-resolve"
+        },
+        {
+          "id": "21063e04a97e",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,172.196.50.223/32,no-resolve"
+        },
+        {
+          "id": "22f242cf1708",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,13.78.35.240/32,no-resolve"
+        },
+        {
+          "id": "23022c530ea4",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,68.221.76.47/32,no-resolve"
+        },
+        {
+          "id": "2306cc6950c7",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,134.138.50.236/32,no-resolve"
+        },
+        {
+          "id": "2315d8b07c36",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.89.216.20/32,no-resolve"
+        },
+        {
+          "id": "2356e5d844aa",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,52.243.62.231/32,no-resolve"
+        },
+        {
+          "id": "23d8b97314c0",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,51.116.89.99/32,no-resolve"
+        },
+        {
+          "id": "2410f1636e3e",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,51.107.175.203/32,no-resolve"
+        },
+        {
+          "id": "24ef3462c4dc",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.29.73.138/32,no-resolve"
+        },
+        {
+          "id": "2532aa448acc",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,172.198.138.218/32,no-resolve"
+        },
+        {
+          "id": "25db4f70e7fa",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,52.236.51.132/32,no-resolve"
+        },
+        {
+          "id": "25e856b80b05",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,134.138.50.190/32,no-resolve"
+        },
+        {
+          "id": "268c1a48fe28",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,70.153.147.32/32,no-resolve"
+        },
+        {
+          "id": "271a53fe26b6",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,134.138.48.220/32,no-resolve"
+        },
+        {
+          "id": "28432807ec43",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.118.174.239/32,no-resolve"
+        },
+        {
+          "id": "285847336f91",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,130.33.52.154/32,no-resolve"
+        },
+        {
+          "id": "2889791666df",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.203.136.26/32,no-resolve"
+        },
+        {
+          "id": "28963a51e2c9",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,135.225.27.170/32,no-resolve"
+        },
+        {
+          "id": "29ecde251b8d",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.196.195.248/32,no-resolve"
+        },
+        {
+          "id": "2a92f92f48fd",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,40.118.236.137/32,no-resolve"
+        },
+        {
+          "id": "2ab29f9d3a58",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.199.240.35/32,no-resolve"
+        },
+        {
+          "id": "2b7c98e978b4",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.195.188.94/32,no-resolve"
+        },
+        {
+          "id": "2c7197030f46",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.97.18.7/32,no-resolve"
+        },
+        {
+          "id": "2c791c8cb39e",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.203.145.145/32,no-resolve"
+        },
+        {
+          "id": "2d4f2649c9b7",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.213.235.219/32,no-resolve"
+        },
+        {
+          "id": "2e2df0779658",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,104.215.182.146/32,no-resolve"
+        },
+        {
+          "id": "2e35336aa182",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,172.173.91.17/32,no-resolve"
+        },
+        {
+          "id": "2edc44cfd1fb",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,4.151.178.112/32,no-resolve"
+        },
+        {
+          "id": "2f7039d75c19",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,137.116.45.81/32,no-resolve"
+        },
+        {
+          "id": "2fab924e92f0",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.212.83.76/32,no-resolve"
+        },
+        {
+          "id": "2ff54e15ee43",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,172.204.25.108/32,no-resolve"
+        },
+        {
+          "id": "30da55df6f34",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,74.249.249.6/32,no-resolve"
+        },
+        {
+          "id": "313b57b6f5fc",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.226.42.137/32,no-resolve"
+        },
+        {
+          "id": "316852deeeaf",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,40.115.143.140/32,no-resolve"
+        },
+        {
+          "id": "32df80292a38",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.74.221.21/32,no-resolve"
+        },
+        {
+          "id": "3310b7b1838e",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,74.152.49.125/32,no-resolve"
+        },
+        {
+          "id": "3334267b5ce6",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.193.73.108/32,no-resolve"
+        },
+        {
+          "id": "3384776dcc81",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,172.214.254.250/32,no-resolve"
+        },
+        {
+          "id": "33fe8ee77d48",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,134.138.50.120/31,no-resolve"
+        },
+        {
+          "id": "3574381ca8e9",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,134.138.49.233/32,no-resolve"
+        },
+        {
+          "id": "35d8abe51365",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.208.217.90/32,no-resolve"
+        },
+        {
+          "id": "35f2737a667a",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,4.154.76.98/32,no-resolve"
+        }
+      ],
       "removed_sample": [],
       "source_changed_sample": []
     },
@@ -529,661 +1041,14 @@
     },
     {
       "file": "Apple.list",
-      "prev_total": 1363,
+      "prev_total": 39,
       "curr_total": 39,
       "added_count": 0,
-      "removed_count": 1324,
-      "source_changed_count": 29,
+      "removed_count": 0,
+      "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "0062ecbe624e",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,imoviestage.com"
-        },
-        {
-          "id": "008e79bbfdd2",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,beatsoutlet.net"
-        },
-        {
-          "id": "021bd0d801f6",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,beatsheadphonesonline.com"
-        },
-        {
-          "id": "0250074265ae",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,discountbeatsbydre-us.com"
-        },
-        {
-          "id": "02667ff9e998",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,itunesstore.co"
-        },
-        {
-          "id": "0269b28e97b5",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,applestore.cc"
-        },
-        {
-          "id": "02734a63d94b",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,iphone5casescovers.com"
-        },
-        {
-          "id": "02883a078462",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,quicktime.eu"
-        },
-        {
-          "id": "02b39c01a343",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,cheapbeatsbydremonster.com"
-        },
-        {
-          "id": "02db85da65bd",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,monsterbeatsnegozi.net"
-        },
-        {
-          "id": "02f8433b4115",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,headphones-outlet-online.com"
-        },
-        {
-          "id": "03053cfbc08f",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,beatsstudiosite.com"
-        },
-        {
-          "id": "03b480238896",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,macreach.com"
-        },
-        {
-          "id": "03d06dd36e14",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,mach-os.net"
-        },
-        {
-          "id": "03ff0570500d",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,itunes.co"
-        },
-        {
-          "id": "044f52c4b9e2",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,applemusic.co"
-        },
-        {
-          "id": "0488b8e3d5d3",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,imovie.eu"
-        },
-        {
-          "id": "048f449049d8",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,darwinsource.org"
-        },
-        {
-          "id": "04ac1a0affba",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,icloud.se"
-        },
-        {
-          "id": "04c68df85ebe",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,ipod.no"
-        },
-        {
-          "id": "04c749baedfe",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,monsterbeatssydneyaustralia.com"
-        },
-        {
-          "id": "04c813d7ccda",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,beats4outlets.com"
-        },
-        {
-          "id": "04cc26b4e8f7",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,iphone-vip2.com"
-        },
-        {
-          "id": "04e320edc4f4",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,airtunes.com"
-        },
-        {
-          "id": "04f67294552e",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,apple-expo.com"
-        },
-        {
-          "id": "04fbebc9b456",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,appleone.website"
-        },
-        {
-          "id": "050e9cf026f8",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,beatsdrdrekaufenschweiz.net"
-        },
-        {
-          "id": "05270821c6d3",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,cheapbeatsbydresale.com"
-        },
-        {
-          "id": "055979fb3b7b",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,beatbydrekopen.com"
-        },
-        {
-          "id": "05a57881e0a9",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,beatsbydreirelandsonline.com"
-        },
-        {
-          "id": "05ad4a78e450",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,monsterbeatsbydre-usa.com"
-        },
-        {
-          "id": "05dd80f2ea73",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,beatsdremonster-uk.com"
-        },
-        {
-          "id": "05de3dc06ce6",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,monsterbeatsbydrebilligde.com"
-        },
-        {
-          "id": "06559bbf663a",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,applepay.info"
-        },
-        {
-          "id": "0683f0e03faa",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,cups.org"
-        },
-        {
-          "id": "068d79bdad43",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,casque-fr.com"
-        },
-        {
-          "id": "06909880ca05",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,drdrebeatsale.com"
-        },
-        {
-          "id": "06b3a428d2ee",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,yourmonsterbeats.com"
-        },
-        {
-          "id": "06f2bbaa11ed",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,2013cheapestbeats.com"
-        },
-        {
-          "id": "06f6fecfadf2",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,applestore.de"
-        },
-        {
-          "id": "07786ec964ba",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,monsterbeatsstore.com"
-        },
-        {
-          "id": "07ee63f25564",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,myicloud.net"
-        },
-        {
-          "id": "07f11dbdfe4f",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,negoziomonsterbeats.com"
-        },
-        {
-          "id": "084562a66309",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,monstershopcheapbeats.net"
-        },
-        {
-          "id": "086ace642080",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,beatsbysdrdres.com"
-        },
-        {
-          "id": "08cd5e3a7d18",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,beatsforcheap-usa.com"
-        },
-        {
-          "id": "08fd79894e10",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,applecomputer.com.tw"
-        },
-        {
-          "id": "092f6cd33b7e",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,applecentre.info"
-        },
-        {
-          "id": "093536f6699f",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,applestore.co.uk"
-        },
-        {
-          "id": "096646dcb285",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,monsterdrebeats-canada.net"
-        },
-        {
-          "id": "09962c9b7739",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,iphonecollcase.com"
-        },
-        {
-          "id": "09bf7619042e",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,discussionsapple.com"
-        },
-        {
-          "id": "0a5ac8276263",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,cheapheadphonessale.com"
-        },
-        {
-          "id": "0a7322301a14",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,mybeatsbydreuk.com"
-        },
-        {
-          "id": "0ae34f0992d2",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,emac.co.in"
-        },
-        {
-          "id": "0ae81ca33c25",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,myappleid.com"
-        },
-        {
-          "id": "0b35e94ecf26",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,apple.ie"
-        },
-        {
-          "id": "0bff56caa8db",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,straightouttasomewhere.com"
-        },
-        {
-          "id": "0c11b17fe9e6",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,beatsbydreaustraliaonlines.com"
-        },
-        {
-          "id": "0c647da35cea",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,cheapbeatsla.com"
-        },
-        {
-          "id": "0c70d3934a8d",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,drbeatsukmart.com"
-        },
-        {
-          "id": "0c79baa884c1",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,ipod.ca"
-        },
-        {
-          "id": "0c9404950973",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,kobbeatssbydredk.com"
-        },
-        {
-          "id": "0c9f8cbb71e6",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,monsterbeatscommunity.com"
-        },
-        {
-          "id": "0d1fb4a298db",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,macbooksale.com"
-        },
-        {
-          "id": "0d5ac690360c",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,quicktime.net"
-        },
-        {
-          "id": "0d5c041a3aac",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,macintosh.eu"
-        },
-        {
-          "id": "0d66916b13d5",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,apple.com.lk"
-        },
-        {
-          "id": "0e9ac842de71",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,2013beatsbydreshop.com"
-        },
-        {
-          "id": "0ef4532761b5",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,xn--gtvz22d.xn--hxt814e"
-        },
-        {
-          "id": "0f1701c544a6",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,applestore.com.ph"
-        },
-        {
-          "id": "0f372ccc4dc3",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,macruby.com"
-        },
-        {
-          "id": "0f3f8b61d1f6",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,macbookair.co.uk"
-        },
-        {
-          "id": "0fd15405ae8b",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,apple.ch"
-        },
-        {
-          "id": "101ef0c07d18",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,ipod.pk"
-        },
-        {
-          "id": "104e76bb8d5f",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,headphonesretailer.com"
-        },
-        {
-          "id": "10525cd824a7",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,drebeats-singaporecheap.com"
-        },
-        {
-          "id": "10ddfac0f713",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,apple-hk.com"
-        },
-        {
-          "id": "10f96cd6ac83",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,cheapdrdrebeats8.com"
-        },
-        {
-          "id": "110320aac1a5",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,buyaapl.com"
-        },
-        {
-          "id": "113446e9b805",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,apple.com.mg"
-        },
-        {
-          "id": "114bf8e06740",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,hotbeatsonsale.com"
-        },
-        {
-          "id": "118abb80eb87",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,applestore.com.gr"
-        },
-        {
-          "id": "11aa203ce242",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,beats-bydreoutletsale.net"
-        },
-        {
-          "id": "125db41b4b5f",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,beatsbydrdreus.com"
-        },
-        {
-          "id": "126c593feaff",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,beatssingaporeshop.com"
-        },
-        {
-          "id": "12803877e208",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,cozydrdrebeats.com"
-        },
-        {
-          "id": "12c1ffda2403",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,hellokittybeats.com"
-        },
-        {
-          "id": "12e1ede542ca",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,drebeatssite.com"
-        },
-        {
-          "id": "12e3031d3f57",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,foundationdb.org"
-        },
-        {
-          "id": "13b0d688e05d",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,qwapi.com"
-        },
-        {
-          "id": "13d3e65e64e6",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,macbook.co"
-        },
-        {
-          "id": "14027494b642",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,apple.com.jm"
-        },
-        {
-          "id": "1403112355ed",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,mac.rs"
-        },
-        {
-          "id": "1409784425e2",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,ipadpro.buzz"
-        },
-        {
-          "id": "1435997361cf",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,monsterbeatsbydrdre-usa.com"
-        },
-        {
-          "id": "148505774763",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,beatsbysdrbre.com"
-        },
-        {
-          "id": "14b3ee20ece6",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,beats-headphones.us"
-        },
-        {
-          "id": "14b61842560f",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,beatsbydrdrestore.com"
-        },
-        {
-          "id": "14e32b5276e3",
-          "source": "blackmatrix7 Apple",
-          "rule": "DOMAIN-SUFFIX,texture.com"
-        }
-      ],
-      "source_changed_sample": [
-        {
-          "id": "3126f36b03ec",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "ab649c510245",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "d8b3afcde12a",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "ad1e7dd22ac1",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "525321389874",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "ab626594522e",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "0480432952b0",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "2eb0b7769ff9",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "5827ed70a668",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "039a9064f7c8",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "35be3bc4efaf",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "954da857e005",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "92e7d95b6102",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "7bad26ee08ba",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "a8f99aaf6698",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "4ca022f94669",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "ff81e6f9a515",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "d88894af4194",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "64ab018d447d",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "96b2ce69f573",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "4be0dc2f9da1",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "2d7d996ffb15",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "452f6d7d2d02",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "a08e819f2412",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "aa6c50afc888",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "90f592e65f86",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "6d9a4d1c4c8c",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "f9f6ca96d280",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "c83e7ebbc49b",
-          "old_source": "blackmatrix7 Apple",
-          "new_source": "Manual Rules"
-        }
-      ]
+      "removed_sample": [],
+      "source_changed_sample": []
     },
     {
       "file": "AppleMedia.list",
@@ -1297,576 +1162,14 @@
     },
     {
       "file": "Download.list",
-      "prev_total": 1613,
+      "prev_total": 79,
       "curr_total": 79,
       "added_count": 0,
-      "removed_count": 1534,
-      "source_changed_count": 12,
+      "removed_count": 0,
+      "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "00178a94004e",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirrors.opensource.is"
-        },
-        {
-          "id": "00858a2b59f5",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,gpl.savoirfairelinux.net"
-        },
-        {
-          "id": "00c522178f3d",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ftp.u-strasbg.fr"
-        },
-        {
-          "id": "00c6f77817a8",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ftp.klid.dk"
-        },
-        {
-          "id": "018926ff65cb",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,download.gimp.org"
-        },
-        {
-          "id": "01b59f0a86d9",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,cdn.fwupd.org"
-        },
-        {
-          "id": "02236092fd9c",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,downloads.cloudflareclient.com"
-        },
-        {
-          "id": "02949d640076",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.hep.gg"
-        },
-        {
-          "id": "029b315c2cb8",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,repos.del.extreme-ix.org"
-        },
-        {
-          "id": "031465ad6e6b",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.yannic-bonenberger.com"
-        },
-        {
-          "id": "034f4c06b470",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.xtom.ee"
-        },
-        {
-          "id": "03bebd7c3a14",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN-SUFFIX,mirrors.ionfish.org"
-        },
-        {
-          "id": "03c02e1aff96",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,addins.deepl.com"
-        },
-        {
-          "id": "03f25cbd7369",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,cran.nic.cz"
-        },
-        {
-          "id": "04277c4b9356",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ca.dyi.ng"
-        },
-        {
-          "id": "044609dc1e22",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.evowise.com"
-        },
-        {
-          "id": "04522c343b97",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirrors.lug.mtu.edu"
-        },
-        {
-          "id": "0457c5cb84d5",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ftp.funet.fi"
-        },
-        {
-          "id": "046a7a375d5b",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ftp.tu-graz.ac.at"
-        },
-        {
-          "id": "047b0a8c661c",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.mci-1.serverforge.org"
-        },
-        {
-          "id": "04a31464a1a0",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.rise.ph"
-        },
-        {
-          "id": "04dea5ca4b43",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror2.keiminem.com"
-        },
-        {
-          "id": "04ef0d8dd48f",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.maeen.sa"
-        },
-        {
-          "id": "051649100392",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,get.pixelexperience.org"
-        },
-        {
-          "id": "056747b1f03a",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,apache.claz.org"
-        },
-        {
-          "id": "057b753258ad",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN-SUFFIX,releases.hashicorp.com"
-        },
-        {
-          "id": "05e5898f02fc",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,debian.redimadrid.es"
-        },
-        {
-          "id": "05f0d07ed735",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,registry.gitlab.com"
-        },
-        {
-          "id": "061361558827",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,cdn-fi-1.comaps.app"
-        },
-        {
-          "id": "061b0f04423f",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN-SUFFIX,1fichier.com"
-        },
-        {
-          "id": "0621fe14c5f8",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirrors.chroot.ro"
-        },
-        {
-          "id": "065d4ab72f0f",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,debian.a1.bg"
-        },
-        {
-          "id": "0685fe3ae83a",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,archive.raspberrypi.com"
-        },
-        {
-          "id": "06aaf0413bb6",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,debian.inf.tu-dresden.de"
-        },
-        {
-          "id": "06be21e7b0a1",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.verinomi.com"
-        },
-        {
-          "id": "0714aa5b2ec1",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirrors.ic.unicamp.br"
-        },
-        {
-          "id": "0734c757c0a3",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,repo.xtom.com"
-        },
-        {
-          "id": "075294fcdee3",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,linuxsoft.cern.ch"
-        },
-        {
-          "id": "0771f85240ff",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,linorg.usp.br"
-        },
-        {
-          "id": "07aaf1a077cc",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.debian.ikoula.com"
-        },
-        {
-          "id": "07fd7f8be59c",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ucmirror.canterbury.ac.nz"
-        },
-        {
-          "id": "0833735ffb6d",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,download.mlcc.google.com"
-        },
-        {
-          "id": "086719be71fe",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirrors.nxthost.com"
-        },
-        {
-          "id": "08a75bb1f2c9",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.djvg.sg"
-        },
-        {
-          "id": "08b676061e51",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN-SUFFIX,copr.fedorainfracloud.org"
-        },
-        {
-          "id": "08c13ecbaf9f",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ftpmirror1.infania.net"
-        },
-        {
-          "id": "08df2e55c3ff",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ucho.ignum.cz"
-        },
-        {
-          "id": "08e5eb21da52",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,skimdb.npmjs.com"
-        },
-        {
-          "id": "0908c094110a",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,debian.anexia.at"
-        },
-        {
-          "id": "090bf4c4a9eb",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirrors.glesys.net"
-        },
-        {
-          "id": "092cf394410d",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ftp.nc.debian.org"
-        },
-        {
-          "id": "09487ccaad97",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,www.gtlib.gatech.edu"
-        },
-        {
-          "id": "094c77ba9f75",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,cdn.opensuse.org"
-        },
-        {
-          "id": "095201aafd5d",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,downloads.marketplace.jetbrains.com"
-        },
-        {
-          "id": "0979876cbbf7",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,builds.paranoidandroid.co"
-        },
-        {
-          "id": "098c7cf49d4e",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,kali.cs.nycu.edu.tw"
-        },
-        {
-          "id": "09d7437f4f3d",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,down.filen-4.net"
-        },
-        {
-          "id": "09e937bab7e8",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,repo.maven.apache.org"
-        },
-        {
-          "id": "09fc97afc10d",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,gimp.ip-connect.vn.ua"
-        },
-        {
-          "id": "0a2f9457b6d4",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,builds.parsec.app"
-        },
-        {
-          "id": "0a518c4a7dcf",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirrors.usinternet.com"
-        },
-        {
-          "id": "0a551c9c82c4",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,download.cypress.io"
-        },
-        {
-          "id": "0a66b448c5a0",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,download.fydeos.io"
-        },
-        {
-          "id": "0b07483a1178",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN-SUFFIX,download.nvidia.com"
-        },
-        {
-          "id": "0b50b4e50bdf",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror2.evolution-host.com"
-        },
-        {
-          "id": "0b58b00de4c5",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,cursor.blob.core.windows.net"
-        },
-        {
-          "id": "0b676ab4667a",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,su.virtualbuddy.app"
-        },
-        {
-          "id": "0b8da7469ef0",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ftp.unicamp.br"
-        },
-        {
-          "id": "0b8e61095c81",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.ekiphost.com"
-        },
-        {
-          "id": "0b99e36b1db4",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ctan.crest.fr"
-        },
-        {
-          "id": "0ba8b4b4b311",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ftp.stu.edu.tw"
-        },
-        {
-          "id": "0bd4846c6721",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.united-gameserver.de"
-        },
-        {
-          "id": "0c28f94f3f71",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,cpan.pair.com"
-        },
-        {
-          "id": "0c3f8e112ed9",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.kakao.com"
-        },
-        {
-          "id": "0c4164958752",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ftp.ntua.gr"
-        },
-        {
-          "id": "0c6c42ad439b",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN-SUFFIX,pixeldrain.com"
-        },
-        {
-          "id": "0c847d4ccd6b",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.init7.net"
-        },
-        {
-          "id": "0c9226c42969",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ftp.linux.cz"
-        },
-        {
-          "id": "0cbd341b9531",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ftp.rz.tu-bs.de"
-        },
-        {
-          "id": "0cd657976f5e",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ubuntu.linux-bg.org"
-        },
-        {
-          "id": "0ce720fc70fa",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,lib.ugent.be"
-        },
-        {
-          "id": "0d2336c0dd49",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.metrocast.net"
-        },
-        {
-          "id": "0d66cce15b39",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ghp.ci"
-        },
-        {
-          "id": "0d7fd0017e47",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,crysys.hit.bme.hu"
-        },
-        {
-          "id": "0d8d3a95f052",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirrors.tino.org"
-        },
-        {
-          "id": "0d9c1e6cee1a",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,releases.warp.dev"
-        },
-        {
-          "id": "0dc2d4cd74e4",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirrors.layeronline.com"
-        },
-        {
-          "id": "0dc5c6a5cc34",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirrors.xmissions.com"
-        },
-        {
-          "id": "0dd8cc0574e3",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.renu.ac.ug"
-        },
-        {
-          "id": "0e29d1b375de",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.sabay.com.kh"
-        },
-        {
-          "id": "0e3d6f799144",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ctan.math.ca"
-        },
-        {
-          "id": "0e4a45e0953a",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.xtom.jp"
-        },
-        {
-          "id": "0ea3bf301d36",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror.physik-pool.tu-berlin.de"
-        },
-        {
-          "id": "0f09acf6e609",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror-gw.elastis.id"
-        },
-        {
-          "id": "0f0b06b26743",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,ftp.gtlib.gatech.edu"
-        },
-        {
-          "id": "0f1f6bb68683",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,mirror-hk.koddos.net"
-        },
-        {
-          "id": "0f2caf160b64",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN-SUFFIX,mirrors.spacedump.net"
-        },
-        {
-          "id": "0f64d948ebf9",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,pkg.adfinis-on-exoscale.ch"
-        },
-        {
-          "id": "0fab028298e0",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN,dl.cleverfiles.com"
-        },
-        {
-          "id": "0fb765121607",
-          "source": "SukkaW Download",
-          "rule": "DOMAIN-SUFFIX,mirror.flokinet.net"
-        }
-      ],
-      "source_changed_sample": [
-        {
-          "id": "86b2e762a708",
-          "old_source": "SukkaW Download",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "14914b3af992",
-          "old_source": "SukkaW Download",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "76eafedbaefe",
-          "old_source": "SukkaW Download",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "8397de31bcb8",
-          "old_source": "SukkaW Download",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "c65a212f3ef6",
-          "old_source": "SukkaW Download",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "a055e8095b0b",
-          "old_source": "SukkaW Download",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "894813143070",
-          "old_source": "SukkaW Download",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "1b7be16edbfc",
-          "old_source": "SukkaW Download",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "6e07f4faa91e",
-          "old_source": "SukkaW Download",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "ef55245530dc",
-          "old_source": "SukkaW Download",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "d796dcb4620f",
-          "old_source": "SukkaW Download",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "423632f775f9",
-          "old_source": "SukkaW Download",
-          "new_source": "Manual Rules"
-        }
-      ]
+      "removed_sample": [],
+      "source_changed_sample": []
     },
     {
       "file": "Game.list",
@@ -1881,1026 +1184,24 @@
     },
     {
       "file": "Global.list",
-      "prev_total": 24610,
+      "prev_total": 25948,
       "curr_total": 25948,
-      "added_count": 1338,
+      "added_count": 0,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [
-        {
-          "id": "0062ecbe624e",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,imoviestage.com"
-        },
-        {
-          "id": "008e79bbfdd2",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,beatsoutlet.net"
-        },
-        {
-          "id": "021bd0d801f6",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,beatsheadphonesonline.com"
-        },
-        {
-          "id": "0250074265ae",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,discountbeatsbydre-us.com"
-        },
-        {
-          "id": "02667ff9e998",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,itunesstore.co"
-        },
-        {
-          "id": "0269b28e97b5",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,applestore.cc"
-        },
-        {
-          "id": "02734a63d94b",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,iphone5casescovers.com"
-        },
-        {
-          "id": "02883a078462",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,quicktime.eu"
-        },
-        {
-          "id": "02b39c01a343",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,cheapbeatsbydremonster.com"
-        },
-        {
-          "id": "02db85da65bd",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,monsterbeatsnegozi.net"
-        },
-        {
-          "id": "02f8433b4115",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,headphones-outlet-online.com"
-        },
-        {
-          "id": "03053cfbc08f",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,beatsstudiosite.com"
-        },
-        {
-          "id": "03b480238896",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,macreach.com"
-        },
-        {
-          "id": "03d06dd36e14",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,mach-os.net"
-        },
-        {
-          "id": "03ff0570500d",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,itunes.co"
-        },
-        {
-          "id": "044f52c4b9e2",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,applemusic.co"
-        },
-        {
-          "id": "0488b8e3d5d3",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,imovie.eu"
-        },
-        {
-          "id": "048f449049d8",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,darwinsource.org"
-        },
-        {
-          "id": "04ac1a0affba",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,icloud.se"
-        },
-        {
-          "id": "04c68df85ebe",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,ipod.no"
-        },
-        {
-          "id": "04c749baedfe",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,monsterbeatssydneyaustralia.com"
-        },
-        {
-          "id": "04c813d7ccda",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,beats4outlets.com"
-        },
-        {
-          "id": "04cc26b4e8f7",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,iphone-vip2.com"
-        },
-        {
-          "id": "04e320edc4f4",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,airtunes.com"
-        },
-        {
-          "id": "04f67294552e",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,apple-expo.com"
-        },
-        {
-          "id": "04fbebc9b456",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,appleone.website"
-        },
-        {
-          "id": "050e9cf026f8",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,beatsdrdrekaufenschweiz.net"
-        },
-        {
-          "id": "05270821c6d3",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,cheapbeatsbydresale.com"
-        },
-        {
-          "id": "055979fb3b7b",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,beatbydrekopen.com"
-        },
-        {
-          "id": "05a57881e0a9",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,beatsbydreirelandsonline.com"
-        },
-        {
-          "id": "05ad4a78e450",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,monsterbeatsbydre-usa.com"
-        },
-        {
-          "id": "05dd80f2ea73",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,beatsdremonster-uk.com"
-        },
-        {
-          "id": "05de3dc06ce6",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,monsterbeatsbydrebilligde.com"
-        },
-        {
-          "id": "06559bbf663a",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,applepay.info"
-        },
-        {
-          "id": "0683f0e03faa",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,cups.org"
-        },
-        {
-          "id": "068d79bdad43",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,casque-fr.com"
-        },
-        {
-          "id": "06909880ca05",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,drdrebeatsale.com"
-        },
-        {
-          "id": "06b3a428d2ee",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,yourmonsterbeats.com"
-        },
-        {
-          "id": "06f2bbaa11ed",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,2013cheapestbeats.com"
-        },
-        {
-          "id": "06f6fecfadf2",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,applestore.de"
-        },
-        {
-          "id": "07786ec964ba",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,monsterbeatsstore.com"
-        },
-        {
-          "id": "07ee63f25564",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,myicloud.net"
-        },
-        {
-          "id": "07f11dbdfe4f",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,negoziomonsterbeats.com"
-        },
-        {
-          "id": "084562a66309",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,monstershopcheapbeats.net"
-        },
-        {
-          "id": "086ace642080",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,beatsbysdrdres.com"
-        },
-        {
-          "id": "08cd5e3a7d18",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,beatsforcheap-usa.com"
-        },
-        {
-          "id": "08fd79894e10",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,applecomputer.com.tw"
-        },
-        {
-          "id": "092f6cd33b7e",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,applecentre.info"
-        },
-        {
-          "id": "093536f6699f",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,applestore.co.uk"
-        },
-        {
-          "id": "096646dcb285",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,monsterdrebeats-canada.net"
-        },
-        {
-          "id": "09962c9b7739",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,iphonecollcase.com"
-        },
-        {
-          "id": "09bf7619042e",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,discussionsapple.com"
-        },
-        {
-          "id": "0a5ac8276263",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,cheapheadphonessale.com"
-        },
-        {
-          "id": "0a7322301a14",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,mybeatsbydreuk.com"
-        },
-        {
-          "id": "0ae34f0992d2",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,emac.co.in"
-        },
-        {
-          "id": "0ae81ca33c25",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,myappleid.com"
-        },
-        {
-          "id": "0b35e94ecf26",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,apple.ie"
-        },
-        {
-          "id": "0bff56caa8db",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,straightouttasomewhere.com"
-        },
-        {
-          "id": "0c11b17fe9e6",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,beatsbydreaustraliaonlines.com"
-        },
-        {
-          "id": "0c647da35cea",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,cheapbeatsla.com"
-        },
-        {
-          "id": "0c6c42ad439b",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,pixeldrain.com"
-        },
-        {
-          "id": "0c70d3934a8d",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,drbeatsukmart.com"
-        },
-        {
-          "id": "0c79baa884c1",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,ipod.ca"
-        },
-        {
-          "id": "0c9404950973",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,kobbeatssbydredk.com"
-        },
-        {
-          "id": "0c9f8cbb71e6",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,monsterbeatscommunity.com"
-        },
-        {
-          "id": "0d1fb4a298db",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,macbooksale.com"
-        },
-        {
-          "id": "0d5ac690360c",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,quicktime.net"
-        },
-        {
-          "id": "0d5c041a3aac",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,macintosh.eu"
-        },
-        {
-          "id": "0d66916b13d5",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,apple.com.lk"
-        },
-        {
-          "id": "0e9ac842de71",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,2013beatsbydreshop.com"
-        },
-        {
-          "id": "0ef4532761b5",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,xn--gtvz22d.xn--hxt814e"
-        },
-        {
-          "id": "0f1701c544a6",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,applestore.com.ph"
-        },
-        {
-          "id": "0f372ccc4dc3",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,macruby.com"
-        },
-        {
-          "id": "0f3f8b61d1f6",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,macbookair.co.uk"
-        },
-        {
-          "id": "0fd15405ae8b",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,apple.ch"
-        },
-        {
-          "id": "101ef0c07d18",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,ipod.pk"
-        },
-        {
-          "id": "104e76bb8d5f",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,headphonesretailer.com"
-        },
-        {
-          "id": "10525cd824a7",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,drebeats-singaporecheap.com"
-        },
-        {
-          "id": "10ddfac0f713",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,apple-hk.com"
-        },
-        {
-          "id": "10f96cd6ac83",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,cheapdrdrebeats8.com"
-        },
-        {
-          "id": "110320aac1a5",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,buyaapl.com"
-        },
-        {
-          "id": "113446e9b805",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,apple.com.mg"
-        },
-        {
-          "id": "114bf8e06740",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,hotbeatsonsale.com"
-        },
-        {
-          "id": "118abb80eb87",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,applestore.com.gr"
-        },
-        {
-          "id": "11aa203ce242",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,beats-bydreoutletsale.net"
-        },
-        {
-          "id": "125db41b4b5f",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,beatsbydrdreus.com"
-        },
-        {
-          "id": "126c593feaff",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,beatssingaporeshop.com"
-        },
-        {
-          "id": "12803877e208",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,cozydrdrebeats.com"
-        },
-        {
-          "id": "12c1ffda2403",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,hellokittybeats.com"
-        },
-        {
-          "id": "12e1ede542ca",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,drebeatssite.com"
-        },
-        {
-          "id": "12e3031d3f57",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,foundationdb.org"
-        },
-        {
-          "id": "13b0d688e05d",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,qwapi.com"
-        },
-        {
-          "id": "13d3e65e64e6",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,macbook.co"
-        },
-        {
-          "id": "14027494b642",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,apple.com.jm"
-        },
-        {
-          "id": "1403112355ed",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,mac.rs"
-        },
-        {
-          "id": "1409784425e2",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,ipadpro.buzz"
-        },
-        {
-          "id": "1435997361cf",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,monsterbeatsbydrdre-usa.com"
-        },
-        {
-          "id": "148505774763",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,beatsbysdrbre.com"
-        },
-        {
-          "id": "14b3ee20ece6",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,beats-headphones.us"
-        },
-        {
-          "id": "14b61842560f",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,beatsbydrdrestore.com"
-        }
-      ],
+      "added_sample": [],
       "removed_sample": [],
       "source_changed_sample": []
     },
     {
       "file": "GlobalMedia.list",
-      "prev_total": 2138,
+      "prev_total": 1256,
       "curr_total": 1256,
       "added_count": 0,
-      "removed_count": 882,
+      "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "0067e3b9e8f8",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,81.45.152.124/32,no-resolve"
-        },
-        {
-          "id": "009d6694256d",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,216.68.248.182/32,no-resolve"
-        },
-        {
-          "id": "00d82565722e",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,184.150.14.137/32,no-resolve"
-        },
-        {
-          "id": "01079a371d52",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,184.150.14.97/32,no-resolve"
-        },
-        {
-          "id": "01d34b8e1718",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,50.125.68.250/32,no-resolve"
-        },
-        {
-          "id": "01e53e8b728a",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,192.148.237.18/32,no-resolve"
-        },
-        {
-          "id": "01f7fe78bc38",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,213.140.51.111/32,no-resolve"
-        },
-        {
-          "id": "0223cca2cfaf",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,81.45.152.76/32,no-resolve"
-        },
-        {
-          "id": "023780ac357d",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,71.33.48.91/32,no-resolve"
-        },
-        {
-          "id": "02426fba4bcc",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,184.150.14.7/32,no-resolve"
-        },
-        {
-          "id": "02841435e5d5",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,103.87.204.0/22,no-resolve"
-        },
-        {
-          "id": "02a183b247c7",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,173.219.132.226/32,no-resolve"
-        },
-        {
-          "id": "02c27defa1fd",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,184.150.14.195/32,no-resolve"
-        },
-        {
-          "id": "030cf53d5496",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,209.166.100.22/32,no-resolve"
-        },
-        {
-          "id": "03ed8364ea93",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,24.101.91.13/32,no-resolve"
-        },
-        {
-          "id": "03f2c4016d6a",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,190.98.134.144/32,no-resolve"
-        },
-        {
-          "id": "046fe9c02340",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,50.27.152.107/32,no-resolve"
-        },
-        {
-          "id": "04e627546b04",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,62.75.21.33/32,no-resolve"
-        },
-        {
-          "id": "052be1486547",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,24.200.239.70/32,no-resolve"
-        },
-        {
-          "id": "056008036af2",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,67.218.93.89/32,no-resolve"
-        },
-        {
-          "id": "056667104123",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,89.27.244.121/32,no-resolve"
-        },
-        {
-          "id": "05728ad32259",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,71.33.49.29/32,no-resolve"
-        },
-        {
-          "id": "05beb6417484",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,68.65.44.190/32,no-resolve"
-        },
-        {
-          "id": "06494703be60",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,145.253.34.151/32,no-resolve"
-        },
-        {
-          "id": "0689564b363a",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,71.33.50.131/32,no-resolve"
-        },
-        {
-          "id": "069869864759",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,184.150.14.151/32,no-resolve"
-        },
-        {
-          "id": "0704ef361f45",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,62.127.102.34/32,no-resolve"
-        },
-        {
-          "id": "070a18060b6c",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,71.33.48.67/32,no-resolve"
-        },
-        {
-          "id": "07560a80cd62",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,89.27.244.125/32,no-resolve"
-        },
-        {
-          "id": "07abe5e3dd06",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,184.150.14.81/32,no-resolve"
-        },
-        {
-          "id": "08043d342a27",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,62.4.253.177/32,no-resolve"
-        },
-        {
-          "id": "0829fd58b594",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,207.172.195.182/32,no-resolve"
-        },
-        {
-          "id": "08c31148b9e1",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,66.90.138.12/32,no-resolve"
-        },
-        {
-          "id": "08ec3eec824f",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,96.23.20.74/32,no-resolve"
-        },
-        {
-          "id": "094d8fc48608",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,145.253.34.141/32,no-resolve"
-        },
-        {
-          "id": "099db072e3ba",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,167.142.208.146/32,no-resolve"
-        },
-        {
-          "id": "0a20d86ab54c",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,66.90.138.10/32,no-resolve"
-        },
-        {
-          "id": "0a2b78115557",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,62.4.253.155/32,no-resolve"
-        },
-        {
-          "id": "0a484a58bdf5",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,173.219.222.237/32,no-resolve"
-        },
-        {
-          "id": "0a6e68ab0252",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,64.50.224.130/32,no-resolve"
-        },
-        {
-          "id": "0ab9ad9b9da0",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,71.33.48.7/32,no-resolve"
-        },
-        {
-          "id": "0abab3c44fe5",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,62.4.253.143/32,no-resolve"
-        },
-        {
-          "id": "0ac70eb6614c",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,24.101.91.15/32,no-resolve"
-        },
-        {
-          "id": "0af1db14a9e5",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,208.180.59.229/32,no-resolve"
-        },
-        {
-          "id": "0b50a1faac2f",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,139.45.192.1/32,no-resolve"
-        },
-        {
-          "id": "0bbcaf6c1fba",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,71.33.48.37/32,no-resolve"
-        },
-        {
-          "id": "0c2637d717fa",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,195.121.126.197/32,no-resolve"
-        },
-        {
-          "id": "0c4d91aee00d",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,208.54.16.65/32,no-resolve"
-        },
-        {
-          "id": "0c6d446e420d",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,172.110.32.0/21,no-resolve"
-        },
-        {
-          "id": "0ca25439a8a7",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,96.20.0.78/32,no-resolve"
-        },
-        {
-          "id": "0d4eaa709199",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,208.54.2.3/32,no-resolve"
-        },
-        {
-          "id": "0d79985e714a",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,62.254.47.2/32,no-resolve"
-        },
-        {
-          "id": "0d862b74e683",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,24.220.183.156/31,no-resolve"
-        },
-        {
-          "id": "0dc626782f6c",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,40.133.138.57/32,no-resolve"
-        },
-        {
-          "id": "0e038ebe5264",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,184.150.14.13/32,no-resolve"
-        },
-        {
-          "id": "0e562b755d26",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,200.114.34.130/32,no-resolve"
-        },
-        {
-          "id": "0eb8fce48c07",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,208.54.67.30/32,no-resolve"
-        },
-        {
-          "id": "0f1aab12ee61",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,216.68.10.54/32,no-resolve"
-        },
-        {
-          "id": "0fb38bb169fb",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,90.255.254.70/32,no-resolve"
-        },
-        {
-          "id": "1010ae27604b",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,81.45.152.74/32,no-resolve"
-        },
-        {
-          "id": "10723c2ec20e",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,184.150.14.83/32,no-resolve"
-        },
-        {
-          "id": "10963f3cd83e",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,71.33.50.87/32,no-resolve"
-        },
-        {
-          "id": "10fc8bd3fe5b",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,184.150.14.129/32,no-resolve"
-        },
-        {
-          "id": "116403343cbb",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR6,2a03:5640::/32,no-resolve"
-        },
-        {
-          "id": "116c845d2fbb",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,184.150.14.139/32,no-resolve"
-        },
-        {
-          "id": "119ab1d70ccb",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,186.179.71.154/32,no-resolve"
-        },
-        {
-          "id": "11ba41796b1e",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,62.4.253.153/32,no-resolve"
-        },
-        {
-          "id": "125aae5e66c7",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,81.45.152.10/32,no-resolve"
-        },
-        {
-          "id": "137925b7660b",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,192.148.237.130/32,no-resolve"
-        },
-        {
-          "id": "137fff6ef8c4",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,89.27.129.94/32,no-resolve"
-        },
-        {
-          "id": "138440fec219",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,184.150.14.73/32,no-resolve"
-        },
-        {
-          "id": "13f6bbfe5acf",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,184.150.14.29/32,no-resolve"
-        },
-        {
-          "id": "14f330e7d0bc",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,71.33.48.109/32,no-resolve"
-        },
-        {
-          "id": "14fafe180cf7",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,62.4.253.159/32,no-resolve"
-        },
-        {
-          "id": "1500d48aec9f",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,208.54.37.30/32,no-resolve"
-        },
-        {
-          "id": "15555f540bb2",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,81.45.152.4/32,no-resolve"
-        },
-        {
-          "id": "15626c790d2d",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,206.196.177.135/32,no-resolve"
-        },
-        {
-          "id": "15efae9cc3cc",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,66.76.32.19/32,no-resolve"
-        },
-        {
-          "id": "16be97e35c93",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,206.192.244.33/32,no-resolve"
-        },
-        {
-          "id": "16d9089a4a3b",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,81.45.152.60/32,no-resolve"
-        },
-        {
-          "id": "17080bcf9c52",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,184.150.14.219/32,no-resolve"
-        },
-        {
-          "id": "17580cc01f30",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,64.4.89.227/32,no-resolve"
-        },
-        {
-          "id": "176b89e1f8bf",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,207.44.123.46/32,no-resolve"
-        },
-        {
-          "id": "177b53546dc9",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,212.230.122.34/32,no-resolve"
-        },
-        {
-          "id": "178f6d0cf76e",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,62.253.139.131/32,no-resolve"
-        },
-        {
-          "id": "17be07ad6d43",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR6,2a00:86c0::/32,no-resolve"
-        },
-        {
-          "id": "17c492725e6e",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,96.23.20.78/32,no-resolve"
-        },
-        {
-          "id": "182702144a65",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,182.79.164.136/32,no-resolve"
-        },
-        {
-          "id": "19171c85340a",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,81.45.152.72/32,no-resolve"
-        },
-        {
-          "id": "1959d8b2a818",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,66.232.66.154/32,no-resolve"
-        },
-        {
-          "id": "1a01496c3c80",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,200.114.32.66/32,no-resolve"
-        },
-        {
-          "id": "1a0837b07ed7",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,62.252.213.88/32,no-resolve"
-        },
-        {
-          "id": "1a2f9f771dd9",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,151.5.17.43/32,no-resolve"
-        },
-        {
-          "id": "1a4658454740",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,193.212.179.146/32,no-resolve"
-        },
-        {
-          "id": "1a807a46f4d7",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,184.150.15.23/32,no-resolve"
-        },
-        {
-          "id": "1a86e858c975",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,145.253.34.153/32,no-resolve"
-        },
-        {
-          "id": "1aa35e998c49",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,208.180.184.241/32,no-resolve"
-        },
-        {
-          "id": "1afd6f059c3a",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,104.109.129.153/32,no-resolve"
-        },
-        {
-          "id": "1b0216c883e2",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,181.36.10.210/32,no-resolve"
-        },
-        {
-          "id": "1b0ee6655a99",
-          "source": "blackmatrix7 GlobalMedia",
-          "rule": "IP-CIDR,71.33.48.69/32,no-resolve"
-        }
-      ],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
@@ -3004,514 +1305,13 @@
     },
     {
       "file": "Speedtest.list",
-      "prev_total": 1720,
+      "prev_total": 126,
       "curr_total": 126,
       "added_count": 0,
-      "removed_count": 1594,
+      "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "0007d76fe8a6",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,sptdad.taiwanmobile.com"
-        },
-        {
-          "id": "001b57654ec1",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,mct-speed.twmbroadband.com"
-        },
-        {
-          "id": "002dc64955a8",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.myrepublic.com.sg"
-        },
-        {
-          "id": "0076a9da8a36",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest01.ams6.solcon.nl"
-        },
-        {
-          "id": "00a13d975d14",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest9.digimobil.es"
-        },
-        {
-          "id": "00c2c0d63eac",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest001.dnainfotel.com"
-        },
-        {
-          "id": "00f2d0dd6105",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,stmilton.rogers.com"
-        },
-        {
-          "id": "00fb6540fbda",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.wifitelekom.com"
-        },
-        {
-          "id": "010770237191",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,stscarborough.rogers.com"
-        },
-        {
-          "id": "011b4214a4d1",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,testvelocidad.ibersontel.com"
-        },
-        {
-          "id": "015f763ac8d9",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,ookla-speedtest.hgconair.hgc.com.hk"
-        },
-        {
-          "id": "0180b6d15d2d",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest-coda.noc.gatech.edu"
-        },
-        {
-          "id": "0183ff03958a",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest-cbr.cdn.on.net"
-        },
-        {
-          "id": "01c24bc5fc00",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedapi.race.com"
-        },
-        {
-          "id": "01d06b461e5c",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.readingsd.org"
-        },
-        {
-          "id": "01eab8f39292",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.twerion.net"
-        },
-        {
-          "id": "01ed99982f56",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.war.fdcservers.net"
-        },
-        {
-          "id": "02b76802bc33",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,hkt.hkspeedtest.com"
-        },
-        {
-          "id": "02d48045e4e3",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speed12.gonetspeed.com"
-        },
-        {
-          "id": "030afc0d216e",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,sthamiltonwireless.rogers.com"
-        },
-        {
-          "id": "0314368e6495",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.goingnet.at"
-        },
-        {
-          "id": "0346be29ace4",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.bri01.launtel.net.au"
-        },
-        {
-          "id": "03a4f5fa1d5d",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedmad.sarenet.es"
-        },
-        {
-          "id": "03c0341fdec0",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.asimonetworks.com"
-        },
-        {
-          "id": "03cda3145e17",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,t4y-toronto-ca-osts1.ser.tek4you.ca"
-        },
-        {
-          "id": "03cfd3a44c56",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.fastwebnetworks.in"
-        },
-        {
-          "id": "03d3d7f67067",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.schlueter-server.de"
-        },
-        {
-          "id": "03efef610367",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.skynet.net.pl"
-        },
-        {
-          "id": "0422030de2b8",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.us-at.kamatera.com"
-        },
-        {
-          "id": "047413379689",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.kraftcom.at"
-        },
-        {
-          "id": "04845669a3be",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,wipl-speedtest.wipl.online"
-        },
-        {
-          "id": "0484b1b0dae8",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,erz1speedtest.turktelekom.com.tr"
-        },
-        {
-          "id": "04a73d45dd03",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.ip-works.de"
-        },
-        {
-          "id": "04d8d24c3714",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest-lil.one-elephant.org"
-        },
-        {
-          "id": "04ea0c2c07a5",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,melndm1speed1.wireline.com.au"
-        },
-        {
-          "id": "053f4a198e7a",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.global-layer.com"
-        },
-        {
-          "id": "054411ea92ca",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest-schio.wifiweb.it"
-        },
-        {
-          "id": "0556791063c8",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.agw2.as49436.net"
-        },
-        {
-          "id": "0578ed72ddf9",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest-1.keyubu.com"
-        },
-        {
-          "id": "05bf0d7776f4",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,spdtst.xenyth.net"
-        },
-        {
-          "id": "05f675abd2e1",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest01.ber.server.camp"
-        },
-        {
-          "id": "063c632d0d2a",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,st-konya-1.turksatkablo.com.tr"
-        },
-        {
-          "id": "065b60c386e6",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,ookla.paulonet.srv.br"
-        },
-        {
-          "id": "073e4753f87e",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,ookla.snt.utwente.nl"
-        },
-        {
-          "id": "07db6e7c0721",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,h1-speedtest-ba.htelecom.es"
-        },
-        {
-          "id": "07dbf250f8b6",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.way2netbroadband.com"
-        },
-        {
-          "id": "0811cb3546c0",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,stwellandpelhamwireless.rogers.com"
-        },
-        {
-          "id": "08387dc66f48",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,st1.tzulo.com"
-        },
-        {
-          "id": "08c66fe724f2",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.ind1.gigabitnow.com"
-        },
-        {
-          "id": "08d5f1d0416a",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest-server-lax.starry.com"
-        },
-        {
-          "id": "0977e2572112",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,custom.tbcnet.net.tw"
-        },
-        {
-          "id": "09a5ea67a888",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.stnet.in"
-        },
-        {
-          "id": "09a7a31e8861",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,spt1.seed.net.tw"
-        },
-        {
-          "id": "09bc504efacb",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtestmia.gethotwired.com"
-        },
-        {
-          "id": "09ea1f14ec9f",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,ooklatins.redeconexaonet.com"
-        },
-        {
-          "id": "09fc74e64d5f",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,testdevelocidadbil.jazztel.com"
-        },
-        {
-          "id": "0a1ed9cd71bb",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.cadence.net.uk"
-        },
-        {
-          "id": "0a44aee90caa",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.imais.com.br"
-        },
-        {
-          "id": "0a53afdc5142",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.antisatelecom.es"
-        },
-        {
-          "id": "0a599229d139",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.capti.com.au"
-        },
-        {
-          "id": "0a742e13d9a9",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.hochschule-trier.de"
-        },
-        {
-          "id": "0a820be2b345",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.del.excitel.in"
-        },
-        {
-          "id": "0ac543b03149",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.frankfurt-am-main.valtrix.org"
-        },
-        {
-          "id": "0ac7e28f33e6",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,kami.smartone.com"
-        },
-        {
-          "id": "0b19a7cc3e58",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest-engine.primus.ca"
-        },
-        {
-          "id": "0b5cb8d626e2",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.fibernetwork.com.br"
-        },
-        {
-          "id": "0b9990425486",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest-sjdm.newworld.ph"
-        },
-        {
-          "id": "0b9b05379399",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest-server-nyc.starry.com"
-        },
-        {
-          "id": "0bb6da7f0722",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.ahm.vodafone.nl"
-        },
-        {
-          "id": "0bf54972fae7",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest-vr.wifiweb.it"
-        },
-        {
-          "id": "0c10837728b7",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest-tls.one-elephant.org"
-        },
-        {
-          "id": "0c5bac317f29",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.serversistemleri.com"
-        },
-        {
-          "id": "0c8011b54f64",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,ivry.testdebit.info"
-        },
-        {
-          "id": "0c9f4eae206e",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.newsxs.nl"
-        },
-        {
-          "id": "0ca7fdd621d2",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.7stardigitalnetwork.com"
-        },
-        {
-          "id": "0cbe4114bbf2",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,ookla-mil.seeweb.it"
-        },
-        {
-          "id": "0cc435ecaed2",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,teste.freedomnetwork.net.br"
-        },
-        {
-          "id": "0d042562df31",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,sp1.burstfire.net"
-        },
-        {
-          "id": "0d0703caa8ae",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,mia-eqx1-ookla-1.99.network"
-        },
-        {
-          "id": "0d4a151a1c35",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,ooklaspeedtest.as198053.net"
-        },
-        {
-          "id": "0d59b329464a",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtestshriganganagar.777network.net"
-        },
-        {
-          "id": "0d80d951d16d",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,testvelocidadsev.orange.es"
-        },
-        {
-          "id": "0d92c25480e9",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtestlon.orbital.net"
-        },
-        {
-          "id": "0d973191ae62",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtestla.gethotwired.com"
-        },
-        {
-          "id": "0d9b9f55b7a6",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,lifitelecom.brsserver.com.br"
-        },
-        {
-          "id": "0daa1e24418a",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest-de.webdade.com"
-        },
-        {
-          "id": "0df919f8f00e",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.nrflvaaa.metronetinc.com"
-        },
-        {
-          "id": "0e792152524f",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest-syr.northland.net"
-        },
-        {
-          "id": "0e7caefed7d5",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,izm1speedtest.turktelekom.com.tr"
-        },
-        {
-          "id": "0e95b17dfd4c",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,sptty1.taiwanmobile.com"
-        },
-        {
-          "id": "0ea5a2edb4fa",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speed08.gonetspeed.com"
-        },
-        {
-          "id": "0eaf2927ef0b",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.dfw1.sonic.net"
-        },
-        {
-          "id": "0edf466de81a",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,de.riospeed.com"
-        },
-        {
-          "id": "0edf83b85a3d",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest4.vodafone.com.tr"
-        },
-        {
-          "id": "0ef16a17f7b4",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,stbowmanville.rogers.com"
-        },
-        {
-          "id": "0ef9863137a5",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest-hkg.retn.net"
-        },
-        {
-          "id": "0f3d8f6ff739",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.archtopfiber.com"
-        },
-        {
-          "id": "0f56643c702c",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,stosat-crls-01.sys.comcast.net"
-        },
-        {
-          "id": "0f7513ed92f9",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,speedtest.as215296.net"
-        },
-        {
-          "id": "0faf5afa3fdc",
-          "source": "SukkaW Speedtest Servers International",
-          "rule": "DOMAIN,st-balikesir-1.turksatkablo.com.tr"
-        }
-      ],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {

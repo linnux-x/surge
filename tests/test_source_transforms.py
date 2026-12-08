@@ -49,6 +49,20 @@ class SourceTransformTests(unittest.TestCase):
             with self.subTest(prefixes=prefixes), self.assertRaises(ValueError):
                 convert_source([json.dumps({"prefixes": prefixes})], "chatgpt-voice-json")
 
+    def test_chatgpt_voice_ips_collapses_adjacent_cidrs(self):
+        lines = [json.dumps({"prefixes": [
+            {"ipv4Prefix": "1.2.3.0/32"},
+            {"ipv4Prefix": "1.2.3.1/32"},
+            {"ipv6Prefix": "2606:4700:4700::1111/128"},
+        ]})]
+        self.assertEqual(
+            convert_source(lines, "chatgpt-voice-ip-json"),
+            [
+                "IP-CIDR,1.2.3.0/31,no-resolve",
+                "IP-CIDR6,2606:4700:4700::1111/128,no-resolve",
+            ],
+        )
+
     def test_ai_exclusions_use_complete_rules_for_both_upstream_formats(self):
         exclude = Path(__file__).resolve().parents[1] / 'Rule/Manual/AI.exclude.txt'
         shared_hosts = [
