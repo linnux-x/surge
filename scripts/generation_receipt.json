@@ -3,15 +3,22 @@
   "rule_files": [
     {
       "file": "AI.list",
-      "rules": 876,
+      "rules": 432,
       "types": {
-        "AND": 444,
         "DOMAIN": 94,
         "DOMAIN-SUFFIX": 329,
         "DOMAIN-WILDCARD": 8,
         "IP-ASN": 1
       },
-      "sha256": "b19e3aaacca9b91ec0478874533d0af4dfa778220e38edc11f00893ce10485d8"
+      "sha256": "4d79a2d628fe3b5d10d272a33b0666da1c61727ed3c3f8e3091a16ac15920d96"
+    },
+    {
+      "file": "AI_Voice_IP.list",
+      "rules": 442,
+      "types": {
+        "IP-CIDR": 442
+      },
+      "sha256": "1495c32e8839e4e0dda8029d995ffa19046c95a3a1c9228df35c0507aee01b60"
     },
     {
       "file": "AdBlock.list",
@@ -359,15 +366,15 @@
       "sha256": "978ca938676b434955d6775ac43d0cf055b2ba30b87f55b4eec4f229b2d8511b"
     }
   ],
-  "total_rules": 152734,
+  "total_rules": 152732,
   "rule_types": {
-    "AND": 455,
+    "AND": 11,
     "DOMAIN": 828,
     "DOMAIN-KEYWORD": 1,
     "DOMAIN-SUFFIX": 141329,
     "DOMAIN-WILDCARD": 20,
     "IP-ASN": 6,
-    "IP-CIDR": 6483,
+    "IP-CIDR": 6925,
     "IP-CIDR6": 3583,
     "PROCESS-NAME": 27,
     "URL-REGEX": 2
@@ -376,7 +383,7 @@
     "ConnersHua AI": 3,
     "Loyalsoldier China CIDR": 9735,
     "Manual Rules": 874,
-    "OpenAI ChatGPT Voice": 444,
+    "OpenAI ChatGPT Voice": 442,
     "Rabbit-Spec AIGC": 236,
     "Rabbit-Spec China": 375,
     "RocM301 Apple-AI": 6,
@@ -415,9 +422,10 @@
     "blackmatrix7 YouTube": 174,
     "spiritLHLS Speedtest.cn China": 52
   },
-  "manifest_files": 35,
+  "manifest_files": 36,
   "manifests_sha256": {
-    "AI.manifest": "8976ed87a5142292470a5b4a18aa7206ff23097afeb844700f57968559e5338e",
+    "AI.manifest": "4c89a244bb69354f8d3ee42a791913644a22b2f207b2e805de4dbd68a797fd73",
+    "AI_Voice_IP.manifest": "ce49c937ba66499e84586272fbd9642110943ffda1b8b6510d36f8de348b3910",
     "AdBlock.manifest": "c7bedbd5e84159b346bc079d882aec3b25d0c9f9d4fd5923a4046d6e47ab065d",
     "Apple.manifest": "e4220dafc53b1969f1f1ae00f716e6f5084ecb82de05bdd931d864ef05183787",
     "AppleMedia.manifest": "d06efaca30249307cc6d5b1fe0df1039d7e6564c270412a944a26509f06ed085",
@@ -453,11 +461,11 @@
     "WeChat.manifest": "d3084ce7e23c44e8e792dadcf800b2db7c42059ad62b6abf4cb631c4e5305d02",
     "YouTube.manifest": "5693c5ad6b9a17c96419bd4630fa244295c15b35671d24269279db1b01ae74bc"
   },
-  "sources_sha256": "9e6e6ab99a1060c1a2004e5e80ae2d9dc0667dda7cd988fe73d4756c0bcb76f6",
+  "sources_sha256": "93dd17ff6d3287b439c55cbcb8f0ef153b8864f1e784226b3c92be7cc5d499e9",
   "override_manifest_sha256": "0e43e29e03481491886bb8c9a3b108e92a0b49afced806816b0331079ca8dd8f",
   "diff_summary": {
-    "total_added": 1782,
-    "total_removed": 5334,
-    "total_source_changed": 41
+    "total_added": 442,
+    "total_removed": 444,
+    "total_source_changed": 0
   }
 }

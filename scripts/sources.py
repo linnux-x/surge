@@ -46,7 +46,7 @@ CHATGPT_VOICE_PREFIXES = "https://openai.com/chatgpt-voice.json"
 
 # ── Canonical source list ─────────────────────────────────────────────────
 # Each entry: (source_label, source_url, target_ruleset, format_or_None)
-# format: "domainset" | "cidr" | "strip-ip-cidr" | "chatgpt-voice-json" | "speedtest-json-cn" | "speedtest-json-international" | "speedtest-cn-csv" | None
+# format: "domainset" | "cidr" | "strip-ip-cidr" | "chatgpt-voice-json" | "chatgpt-voice-ip-json" | "speedtest-json-cn" | "speedtest-json-international" | "speedtest-cn-csv" | None
 
 _SOURCES: list[tuple[str, str, str, str | None]] = [
     # Apple_AI.list
@@ -55,7 +55,8 @@ _SOURCES: list[tuple[str, str, str, str | None]] = [
     ("SukkaW AI", f"{SUKKA}/non_ip/ai.conf", "AI.list", None),
     ("Rabbit-Spec AIGC", f"{RABBIT}/AIGC.list", "AI.list", None),
     ("ConnersHua AI", f"{CHUA}/AI.list", "AI.list", None),
-    ("OpenAI ChatGPT Voice", CHATGPT_VOICE_PREFIXES, "AI.list", "chatgpt-voice-json"),
+    # AI_Voice_IP.list（由原 AI.list 中的 UDP:3478 AND 规则拆出，配合 AND+RULE-SET 短路匹配）
+    ("OpenAI ChatGPT Voice", CHATGPT_VOICE_PREFIXES, "AI_Voice_IP.list", "chatgpt-voice-ip-json"),
     # Apple.list（改为 Manual 核心精简维护，移除 1,353 条上游长尾/商标抢注域名）
     # Apple_CN.list
     ("SukkaW Apple CN", f"{SUKKA}/non_ip/apple_cn.conf", "Apple_CN.list", None),
