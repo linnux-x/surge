@@ -28,7 +28,6 @@ BASE_URIS = {
     # remove it during source-pruning unless a manual full-generation audit
     # finds a concrete replacement with equal or better coverage.
     "RABBIT": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules",
-    "CHUA": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra",
     "ROC301": "https://raw.githubusercontent.com/RocM301/Apple-Rule/refs/heads/main",
 }
 
@@ -36,7 +35,6 @@ BM7 = BASE_URIS["BM7"]
 SUKKA = BASE_URIS["SUKKA"]
 SUKKA_SOURCE = BASE_URIS["SUKKA_SOURCE"]
 RABBIT = BASE_URIS["RABBIT"]
-CHUA = BASE_URIS["CHUA"]
 ROC301 = BASE_URIS["ROC301"]
 
 # Official Sukka build output; the same response supplies both geographic views.
@@ -51,10 +49,9 @@ CHATGPT_VOICE_PREFIXES = "https://openai.com/chatgpt-voice.json"
 _SOURCES: list[tuple[str, str, str, str | None]] = [
     # Apple_AI.list
     ("RocM301 Apple-AI", f"{ROC301}/Apple-AI.list", "Apple_AI.list", None),
-    # AI.list
+    # AI.list（ConnersHua AI 于 2026-12-08 因净贡献归零退役）
     ("SukkaW AI", f"{SUKKA}/non_ip/ai.conf", "AI.list", None),
     ("Rabbit-Spec AIGC", f"{RABBIT}/AIGC.list", "AI.list", None),
-    ("ConnersHua AI", f"{CHUA}/AI.list", "AI.list", None),
     # AI_Voice_IP.list（由原 AI.list 中的 UDP:3478 AND 规则拆出，配合 AND+RULE-SET 短路匹配）
     ("OpenAI ChatGPT Voice", CHATGPT_VOICE_PREFIXES, "AI_Voice_IP.list", "chatgpt-voice-ip-json"),
     # Apple.list（改为 Manual 核心精简维护，移除 1,353 条上游长尾/商标抢注域名）

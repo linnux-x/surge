@@ -1985,38 +1985,34 @@
     },
     {
       "source_file": "Claude.txt",
-      "rule": "DOMAIN,claude.site",
-      "reason": "精确匹配 Anthropic 公共入口",
+      "rule": "DOMAIN-SUFFIX,claude.site",
+      "reason": "使用供应商官方根域后缀覆盖 Anthropic 入口及子域",
       "destination": "Claude.list → Claude",
       "route_tests": [
-        "claude.site"
+        "claude.site",
+        "sub.claude.site"
       ]
     },
     {
       "source_file": "Claude.txt",
-      "rule": "DOMAIN,claude.new",
-      "reason": "精确匹配 Anthropic 公共入口",
+      "rule": "DOMAIN-SUFFIX,claude.new",
+      "reason": "使用供应商官方根域后缀覆盖 Claude 新会话及子域",
       "destination": "Claude.list → Claude",
       "route_tests": [
-        "claude.new"
+        "claude.new",
+        "www.claude.new",
+        "sub.claude.new"
       ]
     },
     {
       "source_file": "Claude.txt",
-      "rule": "DOMAIN,claude.dev",
-      "reason": "精确匹配 Anthropic 公共入口",
+      "rule": "DOMAIN-SUFFIX,claude.dev",
+      "reason": "使用供应商官方根域后缀覆盖 Anthropic 开发者入口及子域",
       "destination": "Claude.list → Claude",
       "route_tests": [
-        "claude.dev"
-      ]
-    },
-    {
-      "source_file": "Claude.txt",
-      "rule": "DOMAIN,www.claude.dev",
-      "reason": "精确匹配 Anthropic 公共入口",
-      "destination": "Claude.list → Claude",
-      "route_tests": [
-        "www.claude.dev"
+        "claude.dev",
+        "www.claude.dev",
+        "sub.claude.dev"
       ]
     },
     {
@@ -3829,24 +3825,6 @@
       "destination": "Claude.list → Claude",
       "route_tests": [
         "claudeusercontent.com"
-      ]
-    },
-    {
-      "source_file": "Claude.txt",
-      "rule": "DOMAIN,downloads.claude.ai",
-      "reason": "Claude 安装包下载使用独立 Claude 策略",
-      "destination": "Claude.list → Claude",
-      "route_tests": [
-        "downloads.claude.ai"
-      ]
-    },
-    {
-      "source_file": "Claude.txt",
-      "rule": "DOMAIN,releases.claude.com",
-      "reason": "Claude 客户端更新使用独立 Claude 策略",
-      "destination": "Claude.list → Claude",
-      "route_tests": [
-        "releases.claude.com"
       ]
     },
     {
@@ -5962,15 +5940,6 @@
       ]
     },
     {
-      "source_file": "Claude.txt",
-      "rule": "DOMAIN,www.claude.new",
-      "reason": "跳转到 Claude 新会话",
-      "destination": "Claude.list → Claude",
-      "route_tests": [
-        "www.claude.new"
-      ]
-    },
-    {
       "source_file": "AI.txt",
       "rule": "DOMAIN,www.claude.new",
       "reason": "跳转到 Claude 新会话，兼容独立订阅 AI",
@@ -5981,11 +5950,13 @@
     },
     {
       "source_file": "Claude.txt",
-      "rule": "DOMAIN,claudeacademy.com",
-      "reason": "跳转到 Anthropic 官方学院",
+      "rule": "DOMAIN-SUFFIX,claudeacademy.com",
+      "reason": "使用供应商官方根域后缀覆盖 Anthropic 官方学院及子域",
       "destination": "Claude.list → Claude",
       "route_tests": [
-        "claudeacademy.com"
+        "claudeacademy.com",
+        "www.claudeacademy.com",
+        "sub.claudeacademy.com"
       ]
     },
     {
@@ -5995,15 +5966,6 @@
       "destination": "Claude.list → Claude 或单订阅 AI.list → AI",
       "route_tests": [
         "claudeacademy.com"
-      ]
-    },
-    {
-      "source_file": "Claude.txt",
-      "rule": "DOMAIN,www.claudeacademy.com",
-      "reason": "跳转到 Anthropic 官方学院",
-      "destination": "Claude.list → Claude",
-      "route_tests": [
-        "www.claudeacademy.com"
       ]
     },
     {
@@ -13996,6 +13958,249 @@
       "destination": "FINAL → Global",
       "route_tests": [
         "acebooik.com"
+      ]
+    },
+    {
+      "source_file": "Claude.txt",
+      "rule": "DOMAIN-SUFFIX,claudepages.dev",
+      "reason": "Anthropic 官方 Pages 服务托管于 AS399358，统一归入 Claude 组",
+      "destination": "Claude.list → Claude",
+      "route_tests": [
+        "claudepages.dev"
+      ]
+    },
+    {
+      "source_file": "Claude.txt",
+      "rule": "DOMAIN-SUFFIX,claudestudio.com",
+      "reason": "Anthropic 官方 Studio 域托管于 AS399358，统一归入 Claude 组",
+      "destination": "Claude.list → Claude",
+      "route_tests": [
+        "claudestudio.com"
+      ]
+    },
+    {
+      "source_file": "Claude.txt",
+      "rule": "DOMAIN-SUFFIX,ant.dev",
+      "reason": "Anthropic 官方 Cloudflare NS 域统一归入 Claude 组",
+      "destination": "Claude.list → Claude",
+      "route_tests": [
+        "ant.dev"
+      ]
+    },
+    {
+      "source_file": "Claude.txt",
+      "rule": "DOMAIN-SUFFIX,antspace.dev",
+      "reason": "Anthropic 官方内部与认证域托管于 AS399358，统一归入 Claude 组",
+      "destination": "Claude.list → Claude",
+      "route_tests": [
+        "antspace.dev"
+      ]
+    },
+    {
+      "source_file": "Claude.txt",
+      "rule": "DOMAIN-SUFFIX,anthropic.team",
+      "reason": "Anthropic 官方 Cloudflare NS 域统一归入 Claude 组",
+      "destination": "Claude.list → Claude",
+      "route_tests": [
+        "anthropic.team"
+      ]
+    },
+    {
+      "source_file": "Claude.txt",
+      "rule": "DOMAIN-SUFFIX,chatbotclaude.com",
+      "reason": "Anthropic 官方 Cloudflare NS 域统一归入 Claude 组",
+      "destination": "Claude.list → Claude",
+      "route_tests": [
+        "chatbotclaude.com"
+      ]
+    },
+    {
+      "source_file": "Claude.txt",
+      "rule": "DOMAIN-SUFFIX,sillylittleguy.org",
+      "reason": "Anthropic 官方跳转 claude.ai 彩蛋域名托管于 AS399358，统一归入 Claude 组",
+      "destination": "Claude.list → Claude",
+      "route_tests": [
+        "sillylittleguy.org"
+      ]
+    },
+    {
+      "source_file": "Claude.txt",
+      "rule": "DOMAIN-SUFFIX,muthos.com",
+      "reason": "Anthropic Mythos 相关域托管于 AS399358，统一归入 Claude 组",
+      "destination": "Claude.list → Claude",
+      "route_tests": [
+        "muthos.com"
+      ]
+    },
+    {
+      "source_file": "Claude.txt",
+      "rule": "DOMAIN-SUFFIX,lcicat.org",
+      "reason": "Anthropic AS399358 关联端点统一归入 Claude 组",
+      "destination": "Claude.list → Claude",
+      "route_tests": [
+        "lcicat.org"
+      ]
+    },
+    {
+      "source_file": "Claude.txt",
+      "rule": "DOMAIN-SUFFIX,lcicollections.org",
+      "reason": "Anthropic AS399358 关联端点统一归入 Claude 组",
+      "destination": "Claude.list → Claude",
+      "route_tests": [
+        "lcicollections.org"
+      ]
+    },
+    {
+      "source_file": "Claude.txt",
+      "rule": "DOMAIN-SUFFIX,mcpservertest.online",
+      "reason": "Anthropic AS399358 MCP 测试端点统一归入 Claude 组",
+      "destination": "Claude.list → Claude",
+      "route_tests": [
+        "mcpservertest.online"
+      ]
+    },
+    {
+      "source_file": "Apple_AI.exclude.txt",
+      "rule": "DOMAIN,mask-t.apple-dns.net",
+      "reason": "Google 与 Cloudflare DNS 双重返回 SERVFAIL，其父委托 t.apple-dns.net 为 NXDOMAIN（沿用 Apple.list apple-dns.net）",
+      "destination": "Apple.list → Apple",
+      "route_tests": [
+        "mask-t.apple-dns.net"
+      ]
+    },
+    {
+      "source_file": "Apple_AI.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,mask-t.apple-dns.net",
+      "reason": "排除上游失效别名及其子域覆盖变体",
+      "destination": "Apple.list → Apple",
+      "route_tests": [
+        "mask-t.apple-dns.net"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN,oystermercury.top",
+      "reason": "个人 ComfyUI PyPI 镜像域且根/www/api 无解析记录，不属于通用官方 AI 服务",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "oystermercury.top"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,oystermercury.top",
+      "reason": "个人 ComfyUI PyPI 镜像域排除出 AI",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "oystermercury.top"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN,edgeservices.bing.com",
+      "reason": "Edge 侧边栏通用服务且 CNAME 至 www.bing.com，保持归属 Microsoft",
+      "destination": "Microsoft.list → Microsoft",
+      "route_tests": [
+        "edgeservices.bing.com"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,edgeservices.bing.com",
+      "reason": "Edge 侧边栏通用服务保持归属 Microsoft",
+      "destination": "Microsoft.list → Microsoft",
+      "route_tests": [
+        "edgeservices.bing.com"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN,bing-shopping.microsoft-falcon.io",
+      "reason": "Bing 购物通用入口排除出 AI 后由 Microsoft.list microsoft-falcon.io 承接",
+      "destination": "Microsoft.list → Microsoft",
+      "route_tests": [
+        "bing-shopping.microsoft-falcon.io"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io",
+      "reason": "Bing 购物通用入口排除出 AI 后由 Microsoft.list 承接",
+      "destination": "Microsoft.list → Microsoft",
+      "route_tests": [
+        "bing-shopping.microsoft-falcon.io"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN,gateway.bingviz.microsoftapp.net",
+      "reason": "跳回 www.bing.com 的通用网关排除出 AI 后由 Microsoft.list microsoftapp.net 承接",
+      "destination": "Microsoft.list → Microsoft",
+      "route_tests": [
+        "gateway.bingviz.microsoftapp.net"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,gateway.bingviz.microsoftapp.net",
+      "reason": "跳回 www.bing.com 的通用网关保持归属 Microsoft",
+      "destination": "Microsoft.list → Microsoft",
+      "route_tests": [
+        "gateway.bingviz.microsoftapp.net"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN,starling.zijieapi.com",
+      "reason": "字节国际化本地化接口（非 AI 专属），排除后落回 China.list zijieapi.com 直连",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "starling.zijieapi.com"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,starling.zijieapi.com",
+      "reason": "字节国际化本地化接口落回 China.list 直连",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "starling.zijieapi.com"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN,abtestvm-sg.bytedance.com",
+      "reason": "字节新加坡通用 AB 实验接口（HTTP 404），排除后落回 China.list bytedance.com 直连",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "abtestvm-sg.bytedance.com"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,abtestvm-sg.bytedance.com",
+      "reason": "字节新加坡通用 AB 实验接口落回 China.list 直连",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "abtestvm-sg.bytedance.com"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN,oystermercury.top",
+      "reason": "个人 ComfyUI PyPI 镜像域同步从 Global 排除",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "oystermercury.top"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,oystermercury.top",
+      "reason": "个人 ComfyUI PyPI 镜像域同步从 Global 排除",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "oystermercury.top"
       ]
     }
   ]

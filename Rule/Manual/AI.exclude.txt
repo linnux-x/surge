@@ -209,7 +209,17 @@ DOMAIN-SUFFIX,talkai.info
 DOMAIN-SUFFIX,coderabbit.gallery.vsassets.io
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
 
-# Strip inline extended-matching duplicates from ConnersHua AI (redeclared cleanly in Manual/AI.txt).
-DOMAIN-SUFFIX,cici.com
-DOMAIN-SUFFIX,ciciai.com
-DOMAIN-SUFFIX,dola.com
+# Personal ComfyUI PyPI mirror (non-official AI service), generic Bing endpoints (Microsoft),
+# and ByteDance domestic/localization SDK hosts (China).
+DOMAIN,oystermercury.top
+DOMAIN-SUFFIX,oystermercury.top
+DOMAIN,edgeservices.bing.com
+DOMAIN-SUFFIX,edgeservices.bing.com
+DOMAIN,bing-shopping.microsoft-falcon.io
+DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
+DOMAIN,gateway.bingviz.microsoftapp.net
+DOMAIN-SUFFIX,gateway.bingviz.microsoftapp.net
+DOMAIN,starling.zijieapi.com
+DOMAIN-SUFFIX,starling.zijieapi.com
+DOMAIN,abtestvm-sg.bytedance.com
+DOMAIN-SUFFIX,abtestvm-sg.bytedance.com

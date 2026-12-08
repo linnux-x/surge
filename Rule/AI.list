@@ -1,9 +1,9 @@
 # NAME: AI
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-08 18:53:22 +0800
+# UPDATED: 2026-12-08 21:13:51 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 423
+# TOTAL: 417
 
 # ======= Manual Rules ========
 
@@ -281,7 +281,6 @@ DOMAIN,codewhisperer.us-east-1.amazonaws.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
-DOMAIN,gateway.bingviz.microsoftapp.net
 DOMAIN,geminiweb-pa.clients.google.com
 DOMAIN,geminiweb-pa.clients6.google.com
 DOMAIN,idetoolkits-hostedfiles.amazonaws.com
@@ -297,7 +296,6 @@ DOMAIN,pplx-res.cloudinary.com
 DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,q-developer-integration.us-east-1.api.aws
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
-DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.azure.com
 DOMAIN-SUFFIX,ai.cloudflare.com
@@ -321,7 +319,6 @@ DOMAIN-SUFFIX,arena.ai
 DOMAIN-SUFFIX,atmeta.com
 DOMAIN-SUFFIX,augmentcode.com
 DOMAIN-SUFFIX,bfl.ai
-DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
 DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,bytegate-sg.byteintlapi.com
 DOMAIN-SUFFIX,cerebras.ai
@@ -365,7 +362,6 @@ DOMAIN-SUFFIX,diabrowser.com
 DOMAIN-SUFFIX,diabrowser.engineering
 DOMAIN-SUFFIX,dreamgen.com
 DOMAIN-SUFFIX,duck.ai
-DOMAIN-SUFFIX,edgeservices.bing.com
 DOMAIN-SUFFIX,eigent.ai
 DOMAIN-SUFFIX,elevenlabs.com
 DOMAIN-SUFFIX,elevenlabs.io
@@ -445,7 +441,6 @@ DOMAIN-SUFFIX,openclaw.ai
 DOMAIN-SUFFIX,openrouter.ai
 DOMAIN-SUFFIX,openspec.dev
 DOMAIN-SUFFIX,otter.ai
-DOMAIN-SUFFIX,oystermercury.top
 DOMAIN-SUFFIX,perplexity.com
 DOMAIN-SUFFIX,phind.com
 DOMAIN-SUFFIX,pi.ai
@@ -474,7 +469,6 @@ DOMAIN-SUFFIX,sourcegraph.com
 DOMAIN-SUFFIX,spacexsi.com
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,stability.ai
-DOMAIN-SUFFIX,starling.zijieapi.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,suno.ai
 DOMAIN-SUFFIX,suno.com
@@ -498,5 +492,3 @@ DOMAIN-SUFFIX,youmind.ai
 DOMAIN-SUFFIX,youmind.com
 DOMAIN-SUFFIX,youmind.site
 IP-ASN,399358,no-resolve
-
-# ======= ConnersHua AI ========

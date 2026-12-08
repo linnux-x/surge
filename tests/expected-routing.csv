@@ -1629,3 +1629,25 @@ fbidb.io,Global.list,Global,Meta 开源文档 idb 排除出 SocialMedia 回流 G
 209.237.192.1,FINAL,Global,未在 BGP 广播的 Twitter 地址段排除出 SocialMedia
 acebooik.com,FINAL,Global,MarkMonitor 品牌保护拼写变体排除出 SocialMedia 与 Global
 broadbandreports.com,FINAL,Global,已失效 SERVFAIL 论坛域从 SocialMedia 与 Global 清理
+sub.claude.site,Claude.list,Claude,Claude.txt 根域后缀覆盖子域
+sub.claude.new,Claude.list,Claude,Claude.txt 根域后缀覆盖子域
+sub.claude.dev,Claude.list,Claude,Claude.txt 根域后缀覆盖子域
+sub.claudeacademy.com,Claude.list,Claude,Claude.txt 根域后缀覆盖子域
+claudepages.dev,Claude.list,Claude,Anthropic AS399358 Pages 域归入 Claude 组
+claudestudio.com,Claude.list,Claude,Anthropic AS399358 Studio 域归入 Claude 组
+ant.dev,Claude.list,Claude,Anthropic 官方 NS 域归入 Claude 组
+antspace.dev,Claude.list,Claude,Anthropic AS399358 认证域归入 Claude 组
+anthropic.team,Claude.list,Claude,Anthropic 官方 NS 域归入 Claude 组
+chatbotclaude.com,Claude.list,Claude,Anthropic 官方 NS 域归入 Claude 组
+sillylittleguy.org,Claude.list,Claude,Anthropic AS399358 跳转 claude.ai 域归入 Claude 组
+muthos.com,Claude.list,Claude,Anthropic AS399358 Mythos 域归入 Claude 组
+lcicat.org,Claude.list,Claude,Anthropic AS399358 关联域归入 Claude 组
+lcicollections.org,Claude.list,Claude,Anthropic AS399358 关联域归入 Claude 组
+mcpservertest.online,Claude.list,Claude,Anthropic AS399358 MCP 测试域归入 Claude 组
+mask-t.apple-dns.net,Apple.list,Apple,SERVFAIL 失效别名排除出 Apple_AI 后沿用 Apple.list apple-dns.net（父委托 t.apple-dns.net NXDOMAIN）
+oystermercury.top,FINAL,Global,个人 ComfyUI PyPI 镜像域排除出 AI
+edgeservices.bing.com,Microsoft.list,Microsoft,Edge 侧边栏通用服务排除出 AI 回流 Microsoft
+bing-shopping.microsoft-falcon.io,Microsoft.list,Microsoft,Bing 购物通用入口排除出 AI 回流 Microsoft
+gateway.bingviz.microsoftapp.net,Microsoft.list,Microsoft,Bing 通用网关排除出 AI 回流 Microsoft
+starling.zijieapi.com,China.list,DIRECT,字节本地化 SDK 非 AI 专属排除后落回 China 直连
+abtestvm-sg.bytedance.com,China.list,DIRECT,字节通用 AB 实验域名排除后落回 China 直连

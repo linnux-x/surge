@@ -1,6 +1,4 @@
 # Claude / Anthropic services, installer downloads and updates
-DOMAIN,downloads.claude.ai
-DOMAIN,releases.claude.com
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
@@ -9,13 +7,21 @@ DOMAIN-SUFFIX,clau.de
 DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,claudemcpclient.com
 DOMAIN-SUFFIX,claudemcpcontent.com
-DOMAIN,claude.site
-DOMAIN,claude.new
-DOMAIN,www.claude.new
-DOMAIN,claude.dev
-DOMAIN,www.claude.dev
-DOMAIN,claudeacademy.com
-DOMAIN,www.claudeacademy.com
+DOMAIN-SUFFIX,claude.site
+DOMAIN-SUFFIX,claude.new
+DOMAIN-SUFFIX,claude.dev
+DOMAIN-SUFFIX,claudeacademy.com
+DOMAIN-SUFFIX,claudepages.dev
+DOMAIN-SUFFIX,claudestudio.com
+DOMAIN-SUFFIX,ant.dev
+DOMAIN-SUFFIX,antspace.dev
+DOMAIN-SUFFIX,anthropic.team
+DOMAIN-SUFFIX,chatbotclaude.com
+DOMAIN-SUFFIX,sillylittleguy.org
+DOMAIN-SUFFIX,muthos.com
+DOMAIN-SUFFIX,lcicat.org
+DOMAIN-SUFFIX,lcicollections.org
+DOMAIN-SUFFIX,mcpservertest.online
 DOMAIN,claude.md
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
