@@ -111,3 +111,75 @@ DOMAIN-SUFFIX,dkr.com
 DOMAIN-SUFFIX,blizzardgearstore.com
 DOMAIN-SUFFIX,eastore.com
 DOMAIN-SUFFIX,biowarestore.com
+
+# Dead SERVFAIL domains across Google Public DNS and Cloudflare.
+DOMAIN-SUFFIX,100classicbooks.com
+DOMAIN-SUFFIX,futunited.com
+DOMAIN-SUFFIX,garena.live
+DOMAIN-SUFFIX,heroesofdragonage.com
+DOMAIN-SUFFIX,lol-europe.com
+DOMAIN-SUFFIX,pokedex3d.com
+
+# Expired domain hijacked by unrelated SEO spam.
+DOMAIN-SUFFIX,gloryofheracles.com
+
+# Unannounced Tencent Cloud Singapore /32 host entries (ACEVILLEPTELTD-SG).
+IP-CIDR,162.62.33.45/32,no-resolve
+IP-CIDR,162.62.33.70/32,no-resolve
+IP-CIDR,162.62.34.10/32,no-resolve
+
+# Third-party piracy, cheating scripts, marketing automation, Adobe telemetry, and Mainland Quantil CDN.
+DOMAIN-SUFFIX,steamunlocked.net
+DOMAIN-SUFFIX,leagueoflegendsscripts.com
+DOMAIN-SUFFIX,leaguesharp.info
+DOMAIN,gog.salesmanago.com
+DOMAIN-SUFFIX,ea.tt.omtrdc.net
+DOMAIN-SUFFIX,gog.qtlglb.com
+
+# Confirmed dead 503/504 endpoints, retired campaigns, and brand typos.
+DOMAIN-SUFFIX,ayudanintendo.com
+DOMAIN-SUFFIX,nintendo-europe-sales.com
+DOMAIN-SUFFIX,giratina.com
+DOMAIN-SUFFIX,eacodigos.com
+DOMAIN-SUFFIX,battlefieldheroes.com
+DOMAIN-SUFFIX,darkness-risen.com
+DOMAIN-SUFFIX,ultimaforever.com
+DOMAIN-SUFFIX,leaguehighschool.com
+DOMAIN-SUFFIX,learnwithleague.com
+DOMAIN-SUFFIX,lolespor.com
+DOMAIN-SUFFIX,molesports.com
+DOMAIN-SUFFIX,pvp.tv
+DOMAIN-SUFFIX,riotpin.com
+DOMAIN-SUFFIX,riotpoints.com
+DOMAIN-SUFFIX,lolclub.org
+DOMAIN-SUFFIX,lolfanart.net
+DOMAIN-SUFFIX,supremacy.com
+DOMAIN-SUFFIX,supremacy.net
+DOMAIN-SUFFIX,yogify.com
+DOMAIN-SUFFIX,nentindo.net
+DOMAIN-SUFFIX,leaguoflegends.com
+DOMAIN-SUFFIX,bejewled-stars.com
+
+# Retired regional ISP Steam cache subdomains.
+DOMAIN-SUFFIX,steam.cdn.on.net
+DOMAIN-SUFFIX,steam.cdn.orcon.net.nz
+DOMAIN-SUFFIX,steam.cdn.slingshot.co.nz
+DOMAIN-SUFFIX,steam.cdn.webra.ru
+
+# Mainland China .cn/.com.cn game and promo domains already handled DIRECT by China.list.
+DOMAIN-SUFFIX,dungeonkeeper.cn
+DOMAIN-SUFFIX,dungeonkeeper.com.cn
+DOMAIN-SUFFIX,legendofzelda.cn
+DOMAIN-SUFFIX,legendofzelda.com.cn
+DOMAIN-SUFFIX,mariokart.cn
+DOMAIN-SUFFIX,mariokart.com.cn
+DOMAIN-SUFFIX,miitomo.com.cn
+DOMAIN-SUFFIX,nintendolabo.cn
+DOMAIN-SUFFIX,nintendoswitch.cn
+DOMAIN-SUFFIX,nintendoswitch.com.cn
+DOMAIN-SUFFIX,supermariobros.com.cn
+DOMAIN-SUFFIX,supersmashbros.cn
+DOMAIN-SUFFIX,supersmashbros.com.cn
+DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn
+DOMAIN-SUFFIX,leagueoflegends.cn
+DOMAIN-SUFFIX,lpl.com.cn

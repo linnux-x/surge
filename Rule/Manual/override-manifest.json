@@ -13664,6 +13664,339 @@
       "route_tests": [
         "gs2.ww.prod.dl.playstation.net"
       ]
+    },
+    {
+      "source_file": "AI.txt",
+      "rule": "DOMAIN-SUFFIX,cici.com",
+      "reason": "保留字节海外 Cici 入口并接管上游带 extended-matching 的重复项",
+      "destination": "AI.list → AI",
+      "route_tests": [
+        "cici.com"
+      ]
+    },
+    {
+      "source_file": "AI.txt",
+      "rule": "DOMAIN-SUFFIX,ciciai.com",
+      "reason": "保留字节海外 Cici AI 入口并接管上游带 extended-matching 的重复项",
+      "destination": "AI.list → AI",
+      "route_tests": [
+        "ciciai.com"
+      ]
+    },
+    {
+      "source_file": "AI.txt",
+      "rule": "DOMAIN-SUFFIX,dola.com",
+      "reason": "保留字节海外 Dola 入口并接管上游带 extended-matching 的重复项",
+      "destination": "AI.list → AI",
+      "route_tests": [
+        "dola.com"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN,gateway.bingviz.microsoft.net",
+      "reason": "Google 与 Cloudflare DNS 均返回 NXDOMAIN，微软已由 microsoftapp.net 承载（微软根域后缀落回 Microsoft.list）",
+      "destination": "Microsoft.list → Microsoft",
+      "route_tests": [
+        "gateway.bingviz.microsoft.net"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,comfyci.org",
+      "reason": "Google 与 Cloudflare DNS 均返回 NXDOMAIN，无 NS/WWW 存活记录",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "comfyci.org"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,windsurf.build",
+      "reason": "Google 与 Cloudflare DNS 均返回 NXDOMAIN，无 NS/WWW 存活记录",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "windsurf.build"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,anthropic.com.cn",
+      "reason": "万网 DNS 无 A/TXT 记录且 HTTP 503，.cn 域名落回 China 直连规则",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "anthropic.com.cn"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,interface.feedback",
+      "reason": "MarkMonitor 品牌保护占位页，非可用 AI 服务端点",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "interface.feedback"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,talkai.info",
+      "reason": "第三方免费镜像站非官方 AI 服务，与 Global 同步排除",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "talkai.info"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,coderabbit.gallery.vsassets.io",
+      "reason": "已被前置 Microsoft_CDN.list (vsassets.io) 完全遮蔽，保持插件市场 CDN 直连",
+      "destination": "Microsoft_CDN.list → DIRECT",
+      "route_tests": [
+        "coderabbit.gallery.vsassets.io"
+      ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "DOMAIN,openaicomproductionae4b.blob.core.windows.net",
+      "reason": "已由前置 Download.list 优先承接，移除 AI.list 中的跨表遮蔽副本",
+      "destination": "Download.list → Download",
+      "route_tests": [
+        "openaicomproductionae4b.blob.core.windows.net"
+      ]
+    },
+    {
+      "source_file": "Game.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,100classicbooks.com",
+      "reason": "DNS SERVFAIL 失效历史任天堂站点，与 Global 同步排除",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "100classicbooks.com"
+      ]
+    },
+    {
+      "source_file": "Game.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,gloryofheracles.com",
+      "reason": "过期域名已跳转至无关西班牙火腿 SEO 垃圾站，与 Global 同步排除",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "gloryofheracles.com"
+      ]
+    },
+    {
+      "source_file": "Game.exclude.txt",
+      "rule": "IP-CIDR,162.62.33.45/32,no-resolve",
+      "reason": "未在 BGP 广播的 Aceville/Tencent 新加坡 /32 历史主机构建条目",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "162.62.33.45"
+      ]
+    },
+    {
+      "source_file": "Game.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,steamunlocked.net",
+      "reason": "第三方破解盗版站，非 Steam/Valve 官方服务",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "steamunlocked.net"
+      ]
+    },
+    {
+      "source_file": "Game.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,leaguesharp.info",
+      "reason": "第三方已失效外挂脚本站，非 Riot 官方资产，与 Global 同步排除",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "leaguesharp.info"
+      ]
+    },
+    {
+      "source_file": "Game.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,ea.tt.omtrdc.net",
+      "reason": "Adobe Target 通用营销遥测子域（adobetarget.data.adobedc.net），与 Global 同步排除",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "ea.tt.omtrdc.net"
+      ]
+    },
+    {
+      "source_file": "Game.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,gog.qtlglb.com",
+      "reason": "Quantil 国内 CDN（AliDNS 解析江苏电信节点），排回 China.list qtlglb.com 直连",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "gog.qtlglb.com"
+      ]
+    },
+    {
+      "source_file": "Game.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,nintendoswitch.cn",
+      "reason": "国行腾讯 Nintendo Switch .cn 域名已由 China.list 直连承接",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "nintendoswitch.cn"
+      ]
+    },
+    {
+      "source_file": "Game.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,lpl.com.cn",
+      "reason": "中国大陆 .cn 域名已由 China.list 直连承接且海外 HTTP 503",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "lpl.com.cn"
+      ]
+    },
+    {
+      "source_file": "Game.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,steam.cdn.webra.ru",
+      "reason": "已下线的历史区域 ISP Steam 缓存域名",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "steam.cdn.webra.ru"
+      ]
+    },
+    {
+      "source_file": "SocialMedia.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,discordpartygames.com",
+      "reason": "Google 与 Cloudflare DNS 均返回 NXDOMAIN，与 Global 同步排除",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "discordpartygames.com"
+      ]
+    },
+    {
+      "source_file": "SocialMedia.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,discordapp.io",
+      "reason": "已关停站点且 DNS 指向 127.0.0.1，与 Global 同步排除",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "discordapp.io"
+      ]
+    },
+    {
+      "source_file": "SocialMedia.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,crowdtangle.com",
+      "reason": "已关停平台且 DNS SERVFAIL，与 Global 同步排除",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "crowdtangle.com"
+      ]
+    },
+    {
+      "source_file": "SocialMedia.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,tellapart.com",
+      "reason": "原 Twitter 广告域名已易主为独立第三方站点 Afterclick",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "tellapart.com"
+      ]
+    },
+    {
+      "source_file": "SocialMedia.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,twimg.org",
+      "reason": "停放 SSL 超时域（Namecheap URL 转发），与 Global 同步排除",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "twimg.org"
+      ]
+    },
+    {
+      "source_file": "SocialMedia.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,react.com",
+      "reason": "React 开源文档重定向域排除出 SocialMedia 回流 Global",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "react.com"
+      ]
+    },
+    {
+      "source_file": "SocialMedia.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,yogalayout.com",
+      "reason": "Yoga 开源布局文档排除出 SocialMedia 回流 Global",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "yogalayout.com"
+      ]
+    },
+    {
+      "source_file": "SocialMedia.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,fbinfer.com",
+      "reason": "Meta 开源静态分析文档站排除出 SocialMedia 回流 Global",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "fbinfer.com"
+      ]
+    },
+    {
+      "source_file": "SocialMedia.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,fblitho.com",
+      "reason": "Meta 开源 UI 框架文档站排除出 SocialMedia 回流 Global",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "fblitho.com"
+      ]
+    },
+    {
+      "source_file": "SocialMedia.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,fbredex.com",
+      "reason": "Meta 开源字节码优化文档站排除出 SocialMedia 回流 Global",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "fbredex.com"
+      ]
+    },
+    {
+      "source_file": "SocialMedia.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,fbidb.io",
+      "reason": "Meta 开源 iOS 调试工具文档站排除出 SocialMedia 回流 Global",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "fbidb.io"
+      ]
+    },
+    {
+      "source_file": "SocialMedia.exclude.txt",
+      "rule": "IP-CIDR,209.237.192.0/19,no-resolve",
+      "reason": "未在 BGP 广播的 Twitter 历史地址段",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "209.237.192.1"
+      ]
+    },
+    {
+      "source_file": "SocialMedia.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,acebooik.com",
+      "reason": "MarkMonitor 品牌保护拼写变体（57.145.12.141），与 Global 同步排除",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "acebooik.com"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,broadbandreports.com",
+      "reason": "Manual 移除的 SERVFAIL 历史域名同步从 Global 排除",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "broadbandreports.com"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN,gog.qtlglb.com",
+      "reason": "Quantil 国内 CDN 主机同步从 Global 排除以落回 China qtlglb.com 直连",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "gog.qtlglb.com"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,acebooik.com",
+      "reason": "Meta/MarkMonitor 品牌保护拼写变体同步从 Global 排除",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "acebooik.com"
+      ]
     }
   ]
 }
