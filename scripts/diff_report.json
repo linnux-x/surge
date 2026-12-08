@@ -1,91 +1,50 @@
 {
-  "generated_at": "2026-12-08T18:53:23.366816",
-  "total_added": 6,
-  "total_removed": 479,
-  "total_source_changed": 3,
+  "generated_at": "2026-12-08T21:15:01.351950",
+  "total_added": 15,
+  "total_removed": 14,
+  "total_source_changed": 0,
   "diffs": [
     {
       "file": "AI.list",
-      "prev_total": 434,
-      "curr_total": 423,
+      "prev_total": 423,
+      "curr_total": 417,
       "added_count": 0,
-      "removed_count": 11,
-      "source_changed_count": 3,
+      "removed_count": 6,
+      "source_changed_count": 0,
       "added_sample": [],
       "removed_sample": [
         {
-          "id": "0b1f2ebe8564",
+          "id": "10a5cafc7cf6",
           "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN-SUFFIX,comfyci.org"
+          "rule": "DOMAIN-SUFFIX,starling.zijieapi.com"
         },
         {
-          "id": "0dc1e449f52c",
+          "id": "3eba7e5ecf3d",
           "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN-SUFFIX,interface.feedback"
+          "rule": "DOMAIN,gateway.bingviz.microsoftapp.net"
         },
         {
-          "id": "0e764216738c",
+          "id": "58b7a5b7d6fe",
           "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN-SUFFIX,windsurf.build"
+          "rule": "DOMAIN-SUFFIX,edgeservices.bing.com"
         },
         {
-          "id": "19e47f4f08d2",
+          "id": "659d472b6743",
           "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN,openaicomproductionae4b.blob.core.windows.net"
+          "rule": "DOMAIN-SUFFIX,abtestvm-sg.bytedance.com"
         },
         {
-          "id": "3ff484234224",
+          "id": "95aef813a956",
           "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN-SUFFIX,coderabbit.gallery.vsassets.io"
+          "rule": "DOMAIN-SUFFIX,oystermercury.top"
         },
         {
-          "id": "51d65161803a",
-          "source": "ConnersHua AI",
-          "rule": "DOMAIN-SUFFIX,cici.com,extended-matching"
-        },
-        {
-          "id": "6b2b4ee2e589",
+          "id": "ae5c52a2a441",
           "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN-SUFFIX,anthropic.com.cn"
-        },
-        {
-          "id": "9ff4fc42a3a6",
-          "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN,gateway.bingviz.microsoft.net"
-        },
-        {
-          "id": "aabcd6b3013e",
-          "source": "ConnersHua AI",
-          "rule": "DOMAIN-SUFFIX,ciciai.com,extended-matching"
-        },
-        {
-          "id": "f3b2c7c16e0b",
-          "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN-SUFFIX,talkai.info"
-        },
-        {
-          "id": "f829593e715c",
-          "source": "ConnersHua AI",
-          "rule": "DOMAIN-SUFFIX,dola.com,extended-matching"
+          "rule": "DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io"
         }
       ],
-      "source_changed_sample": [
-        {
-          "id": "95033fd92bc9",
-          "old_source": "Rabbit-Spec AIGC",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "41d76d67ae8c",
-          "old_source": "Rabbit-Spec AIGC",
-          "new_source": "Manual Rules"
-        },
-        {
-          "id": "bba344715e37",
-          "old_source": "Rabbit-Spec AIGC",
-          "new_source": "Manual Rules"
-        }
-      ]
+      "source_changed_sample": []
     },
     {
       "file": "AI_Voice_IP.list",
@@ -134,12 +93,18 @@
     {
       "file": "Apple_AI.list",
       "prev_total": 19,
-      "curr_total": 19,
+      "curr_total": 18,
       "added_count": 0,
-      "removed_count": 0,
+      "removed_count": 1,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [],
+      "removed_sample": [
+        {
+          "id": "447c143ab992",
+          "source": "RocM301 Apple-AI",
+          "rule": "DOMAIN,mask-t.apple-dns.net"
+        }
+      ],
       "source_changed_sample": []
     },
     {
@@ -211,12 +176,124 @@
     {
       "file": "Claude.list",
       "prev_total": 20,
-      "curr_total": 20,
-      "added_count": 0,
-      "removed_count": 0,
+      "curr_total": 28,
+      "added_count": 15,
+      "removed_count": 7,
       "source_changed_count": 0,
-      "added_sample": [],
-      "removed_sample": [],
+      "added_sample": [
+        {
+          "id": "0f160f7335e0",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,claude.dev"
+        },
+        {
+          "id": "4b3491a1725d",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,ant.dev"
+        },
+        {
+          "id": "6f1edbdba9e4",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,mcpservertest.online"
+        },
+        {
+          "id": "7490702e4d65",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,muthos.com"
+        },
+        {
+          "id": "9464ee13b59d",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,chatbotclaude.com"
+        },
+        {
+          "id": "9e49db6e06dc",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,anthropic.team"
+        },
+        {
+          "id": "9e938dc5c9c2",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,antspace.dev"
+        },
+        {
+          "id": "b849525a4e78",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,claudeacademy.com"
+        },
+        {
+          "id": "b85332a07b99",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,lcicollections.org"
+        },
+        {
+          "id": "bde927d4d8f4",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,claude.site"
+        },
+        {
+          "id": "d37d92eaaf15",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,claudepages.dev"
+        },
+        {
+          "id": "e5a203127750",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,claude.new"
+        },
+        {
+          "id": "ec8dcbe65712",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,claudestudio.com"
+        },
+        {
+          "id": "f08b16d6a05b",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,lcicat.org"
+        },
+        {
+          "id": "ff617e0c086a",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,sillylittleguy.org"
+        }
+      ],
+      "removed_sample": [
+        {
+          "id": "17ed196cec02",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,claude.new"
+        },
+        {
+          "id": "391d402853fb",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,claude.site"
+        },
+        {
+          "id": "68aa8ae76307",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,www.claude.new"
+        },
+        {
+          "id": "783c8c8ed09b",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,www.claudeacademy.com"
+        },
+        {
+          "id": "aad2bbc989a4",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,claudeacademy.com"
+        },
+        {
+          "id": "d11c097d9e3a",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,www.claude.dev"
+        },
+        {
+          "id": "e6680e1bca06",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,claude.dev"
+        }
+      ],
       "source_changed_sample": []
     },
     {
@@ -243,357 +320,24 @@
     },
     {
       "file": "Game.list",
-      "prev_total": 544,
+      "prev_total": 486,
       "curr_total": 486,
       "added_count": 0,
-      "removed_count": 58,
+      "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "02a9cff08545",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,lpl.com.cn"
-        },
-        {
-          "id": "096f4ea36f6b",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,dungeonkeeper.cn"
-        },
-        {
-          "id": "098d9baf3df7",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,dungeonkeeper.com.cn"
-        },
-        {
-          "id": "0ac1d2a54ad5",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,steam.cdn.on.net"
-        },
-        {
-          "id": "0c9566ff28b5",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,heroesofdragonage.com"
-        },
-        {
-          "id": "0fd62fcf3473",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,molesports.com"
-        },
-        {
-          "id": "154f4d36f259",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,ea.tt.omtrdc.net"
-        },
-        {
-          "id": "1f27fb25272a",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,leagueoflegendsscripts.com"
-        },
-        {
-          "id": "2307e789181f",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,steam.cdn.webra.ru"
-        },
-        {
-          "id": "259cce8de797",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,nintendo-europe-sales.com"
-        },
-        {
-          "id": "2cf74004c2c8",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,legendofzelda.cn"
-        },
-        {
-          "id": "2e04ef08fed1",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,futunited.com"
-        },
-        {
-          "id": "302128a11133",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,leagueoflegends.cn"
-        },
-        {
-          "id": "3db28dd7190e",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN,gog.salesmanago.com"
-        },
-        {
-          "id": "3dd1fbef0f06",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,riotpin.com"
-        },
-        {
-          "id": "42a2a6377ee7",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,supersmashbros.cn"
-        },
-        {
-          "id": "441c809d863e",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,darkness-risen.com"
-        },
-        {
-          "id": "4b2459aeedb1",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,pvp.tv"
-        },
-        {
-          "id": "4bb15a0b756d",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,nintendoswitch.cn"
-        },
-        {
-          "id": "4e21a89bf941",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,steam.cdn.orcon.net.nz"
-        },
-        {
-          "id": "53f9ad7af8b8",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,ayudanintendo.com"
-        },
-        {
-          "id": "54073f71c793",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,gloryofheracles.com"
-        },
-        {
-          "id": "5979c533e386",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,bejewled-stars.com"
-        },
-        {
-          "id": "5d9b2458d0df",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,leaguesharp.info"
-        },
-        {
-          "id": "60d27f0ac227",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,supermariobros.com.cn"
-        },
-        {
-          "id": "642efc532bd9",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,giratina.com"
-        },
-        {
-          "id": "6db8fee79a20",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,pokedex3d.com"
-        },
-        {
-          "id": "7be6dcb2c740",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,gog.qtlglb.com"
-        },
-        {
-          "id": "7cae7f252835",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,supersmashbros.com.cn"
-        },
-        {
-          "id": "83a1d5da6259",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,ultimaforever.com"
-        },
-        {
-          "id": "85e14dbc18f4",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,lolespor.com"
-        },
-        {
-          "id": "8a0f9e487dc1",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,learnwithleague.com"
-        },
-        {
-          "id": "8c4683e73d47",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,nintendolabo.cn"
-        },
-        {
-          "id": "8cdfdab99012",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,lol-europe.com"
-        },
-        {
-          "id": "962fbe6fe093",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,legendofzelda.com.cn"
-        },
-        {
-          "id": "9921ad8a0137",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,leaguoflegends.com"
-        },
-        {
-          "id": "9af90d253f55",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,nintendoswitch.com.cn"
-        },
-        {
-          "id": "9edaf1ebb237",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,100classicbooks.com"
-        },
-        {
-          "id": "a0c8ae0f849d",
-          "source": "blackmatrix7 Game",
-          "rule": "IP-CIDR,162.62.34.10/32,no-resolve"
-        },
-        {
-          "id": "a38ef240d5a1",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,leaguehighschool.com"
-        },
-        {
-          "id": "ac739937e12c",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,riotpoints.com"
-        },
-        {
-          "id": "b05201e8801f",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,yogify.com"
-        },
-        {
-          "id": "b76d419f3b7a",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,garena.live"
-        },
-        {
-          "id": "bcb3fb50a652",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,mariokart.cn"
-        },
-        {
-          "id": "bf1ee5dd9d7b",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,lolfanart.net"
-        },
-        {
-          "id": "c1ffdec03474",
-          "source": "blackmatrix7 Game",
-          "rule": "IP-CIDR,162.62.33.45/32,no-resolve"
-        },
-        {
-          "id": "c6362d16d685",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,miitomo.com.cn"
-        },
-        {
-          "id": "cafcdc279eb5",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,lolclub.org"
-        },
-        {
-          "id": "cdb0b77883be",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,supremacy.com"
-        },
-        {
-          "id": "ce9bc63563b3",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,mariokart.com.cn"
-        },
-        {
-          "id": "ceba865b9ae4",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,nentindo.net"
-        },
-        {
-          "id": "eb7f7a6da09a",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,steamunlocked.net"
-        },
-        {
-          "id": "ecc05787a0d3",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,steam.cdn.slingshot.co.nz"
-        },
-        {
-          "id": "ee454f16583d",
-          "source": "blackmatrix7 Game",
-          "rule": "IP-CIDR,162.62.33.70/32,no-resolve"
-        },
-        {
-          "id": "f34ed6399188",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,battlefieldheroes.com"
-        },
-        {
-          "id": "f742fd2a877d",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,eacodigos.com"
-        },
-        {
-          "id": "f7ddcf09d17b",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,supremacy.net"
-        },
-        {
-          "id": "fb7a35c4f936",
-          "source": "blackmatrix7 Game",
-          "rule": "DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn"
-        }
-      ],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
       "file": "Global.list",
-      "prev_total": 26002,
+      "prev_total": 26006,
       "curr_total": 26006,
-      "added_count": 6,
-      "removed_count": 2,
+      "added_count": 0,
+      "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [
-        {
-          "id": "0fe4b3b1dc74",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,react.com"
-        },
-        {
-          "id": "2505af02d0a4",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,fblitho.com"
-        },
-        {
-          "id": "5ce006cb04be",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,yogalayout.com"
-        },
-        {
-          "id": "8a1f125e9422",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,fbidb.io"
-        },
-        {
-          "id": "a526870d7a2f",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,fbinfer.com"
-        },
-        {
-          "id": "d25e4aabb775",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,fbredex.com"
-        }
-      ],
-      "removed_sample": [
-        {
-          "id": "aa9a1ba33082",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN,ea.tt.omtrdc.net"
-        },
-        {
-          "id": "f25e96df0fb3",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN,gog.qtlglb.com"
-        }
-      ],
+      "added_sample": [],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
@@ -697,514 +441,13 @@
     },
     {
       "file": "SocialMedia.list",
-      "prev_total": 603,
+      "prev_total": 195,
       "curr_total": 195,
       "added_count": 0,
-      "removed_count": 408,
+      "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "0093d493bbdb",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,faceebot.com"
-        },
-        {
-          "id": "0116c3e05f5c",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,faebookc.com"
-        },
-        {
-          "id": "016cf5396875",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,fscebook.com"
-        },
-        {
-          "id": "021d549578d3",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebock.com"
-        },
-        {
-          "id": "0270d8c9aa9a",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebookmarketingpartners.com"
-        },
-        {
-          "id": "02b8027bdd4e",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,fadebook.com"
-        },
-        {
-          "id": "02c8497b7b1f",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,myfbfans.com"
-        },
-        {
-          "id": "04b07f303619",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,instagran.com"
-        },
-        {
-          "id": "04e2425f44f1",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,instagramtakipcisatinal.net"
-        },
-        {
-          "id": "05e4c1c77418",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebokbook.com"
-        },
-        {
-          "id": "0648d37d9a6e",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,oculuscasino.net"
-        },
-        {
-          "id": "0653a4c9d6a3",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebooktv.net"
-        },
-        {
-          "id": "06ddb277c172",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,httpwwwfacebook.com"
-        },
-        {
-          "id": "0baf048fe152",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebooj.com"
-        },
-        {
-          "id": "0ce94667a304",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebok.com"
-        },
-        {
-          "id": "0e26826fa2ed",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,gameroom.com"
-        },
-        {
-          "id": "0e4c6175c8f7",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebuok.com"
-        },
-        {
-          "id": "0eabaf485ea8",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,buyingfacebooklikes.com"
-        },
-        {
-          "id": "0f071a0d44df",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,fbhome.com"
-        },
-        {
-          "id": "0f677024059a",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebookflow.com"
-        },
-        {
-          "id": "0fe4b3b1dc74",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,react.com"
-        },
-        {
-          "id": "101e63399a86",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,oculus3d.com"
-        },
-        {
-          "id": "102e1616d026",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebookland.com"
-        },
-        {
-          "id": "10496c574bd4",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,friendfed.com"
-        },
-        {
-          "id": "105f9a758768",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,wwwmfacebook.com"
-        },
-        {
-          "id": "10ce66442e2d",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facdbook.com"
-        },
-        {
-          "id": "130cee032f43",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,instagramdi.com"
-        },
-        {
-          "id": "14bbdead4696",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,instachecker.com"
-        },
-        {
-          "id": "153015c2e77f",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,faceboof.com"
-        },
-        {
-          "id": "16919cba4ddd",
-          "source": "blackmatrix7 Discord",
-          "rule": "DOMAIN-SUFFIX,discordapp.io"
-        },
-        {
-          "id": "170e70c82c5b",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,faacebook.com"
-        },
-        {
-          "id": "1865d3b84d35",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,whyfacebook.com"
-        },
-        {
-          "id": "186b87b7535a",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facecbook.com"
-        },
-        {
-          "id": "1926e9dcc2ea",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,fbbmarket.com"
-        },
-        {
-          "id": "1b0f21fd697a",
-          "source": "blackmatrix7 Twitter",
-          "rule": "DOMAIN-SUFFIX,tellapart.com"
-        },
-        {
-          "id": "1c0fafee7210",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebooksafety.com"
-        },
-        {
-          "id": "1c261a1bb59d",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebookgraphsearch.com"
-        },
-        {
-          "id": "1c5bd35ffa84",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebookworld.com"
-        },
-        {
-          "id": "1cebbefe9db9",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,feceboox.com"
-        },
-        {
-          "id": "1f1a2bdc0713",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebookappcenter.info"
-        },
-        {
-          "id": "1f849a388978",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facegbook.com"
-        },
-        {
-          "id": "1fca8d01b1a5",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebook.br"
-        },
-        {
-          "id": "20126c8f9fef",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,wwwfacebok.com"
-        },
-        {
-          "id": "22032ac26a9a",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,carstagram.com"
-        },
-        {
-          "id": "2251bb99e882",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,feacboo.com"
-        },
-        {
-          "id": "2281f15b1cb8",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,freefacebook.com"
-        },
-        {
-          "id": "231736f99a8b",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebo-ok.com"
-        },
-        {
-          "id": "238b3085aedc",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,wwwinstagram.com"
-        },
-        {
-          "id": "2505af02d0a4",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,fblitho.com"
-        },
-        {
-          "id": "25118e8e1c62",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebook-texas-holdem.net"
-        },
-        {
-          "id": "270a7df3ffd2",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,instastyle.tv"
-        },
-        {
-          "id": "272f61fab4ee",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,faceboonk.com"
-        },
-        {
-          "id": "27588598d173",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,instagramhilecim.com"
-        },
-        {
-          "id": "2797e6c94a7f",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebookck.com"
-        },
-        {
-          "id": "27e6458321d5",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,askfacebook.net"
-        },
-        {
-          "id": "284dc6184bc1",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,howtohackfacebook-account.com"
-        },
-        {
-          "id": "2a0b206acdac",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,instagram-help.com"
-        },
-        {
-          "id": "2a102c718297",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,sportsfacebook.com"
-        },
-        {
-          "id": "2abb01f40c6f",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebookporn.org"
-        },
-        {
-          "id": "2b1f5485bfc3",
-          "source": "blackmatrix7 Twitter",
-          "rule": "DOMAIN-SUFFIX,twimg.org"
-        },
-        {
-          "id": "2b2d836d6c3f",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,fcebookk.com"
-        },
-        {
-          "id": "2b4ae0fd60e3",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,instagramkusu.com"
-        },
-        {
-          "id": "2cbaec2f2365",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facrbook.com"
-        },
-        {
-          "id": "2cf5b457ad47",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,whatsapp-plus.net"
-        },
-        {
-          "id": "2daa67df16af",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,celebgramme.com"
-        },
-        {
-          "id": "2e873ff5c416",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,dotfacebook.com"
-        },
-        {
-          "id": "2f4f6d8f6aab",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebooknude.com"
-        },
-        {
-          "id": "2f9ff4b44b02",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,instangram.com"
-        },
-        {
-          "id": "305d1be8f31e",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,fecbooc.com"
-        },
-        {
-          "id": "308570a47736",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,oculus2014.com"
-        },
-        {
-          "id": "311264efcecd",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebookcovers.org"
-        },
-        {
-          "id": "33094d288e15",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,whatsapp-plus.info"
-        },
-        {
-          "id": "330f473c5dea",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebokok.com"
-        },
-        {
-          "id": "335ef9fe1345",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,acheterfollowersinstagram.com"
-        },
-        {
-          "id": "3398fd4d9a1e",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebookgraphsearch.info"
-        },
-        {
-          "id": "339bc55a3370",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebocke.com"
-        },
-        {
-          "id": "33f1d68a53ff",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,china-facebook.com"
-        },
-        {
-          "id": "340e75d8676b",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,feacebook.com"
-        },
-        {
-          "id": "341ac0ffc585",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,faccebook.com"
-        },
-        {
-          "id": "34ad6b4469df",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebof.com"
-        },
-        {
-          "id": "3545c1ddc174",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,faseboox.com"
-        },
-        {
-          "id": "35ea1408440b",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebookdusexe.org"
-        },
-        {
-          "id": "363ea144fe11",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,hackerfacebook.com"
-        },
-        {
-          "id": "379450be8b82",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,theinstagramhack.com"
-        },
-        {
-          "id": "389b37ebcde2",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,faceboks.com"
-        },
-        {
-          "id": "3a4a78aebf66",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,thefacebook.net"
-        },
-        {
-          "id": "3afc8b982a12",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facfacebook.com"
-        },
-        {
-          "id": "3b651443f6f5",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,acheter-followers-instagram.com"
-        },
-        {
-          "id": "3b6e3c49a970",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,faycbok.com"
-        },
-        {
-          "id": "3cfae53977b6",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,freefacebook.net"
-        },
-        {
-          "id": "3cfc3acb528d",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,wwwfacebook.com"
-        },
-        {
-          "id": "3d7afe485b38",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebookpmdcenter.com"
-        },
-        {
-          "id": "3dea20391d27",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,faceobook.com"
-        },
-        {
-          "id": "3e34e66cf627",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,instagtram.com"
-        },
-        {
-          "id": "3f69a3a84021",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,instagainer.com"
-        },
-        {
-          "id": "404ebdbde0bb",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebookenespanol.com"
-        },
-        {
-          "id": "419ff97227d0",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,faceboom.com"
-        },
-        {
-          "id": "41e7775b36b2",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,faceboooik.com"
-        },
-        {
-          "id": "42e65893e0ca",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,atlasonepoint.com"
-        },
-        {
-          "id": "4470a380f2ff",
-          "source": "blackmatrix7 Facebook",
-          "rule": "DOMAIN-SUFFIX,facebookhome.info"
-        }
-      ],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {

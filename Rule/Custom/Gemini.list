@@ -1,24 +1,59 @@
-# Gemini, Google AI Studio and Google Antigravity — Surge RULE-SET
+# Gemini, Google AI Studio, NotebookLM, Vertex AI and Google Antigravity — Surge RULE-SET
 
-# Gemini app, developer API, CLI and Code Assist
+# Gemini app, developer API, CLI, Code Assist and DeepMind
 # https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings
 # https://aistudio.google.com/api-reference
 # https://geminicli.com/docs/get-started/authentication/
 # https://docs.cloud.google.com/gemini/docs/codeassist/set-up-gemini
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,gemini.google
-DOMAIN,gemini.gstatic.com
+DOMAIN-SUFFIX,gemini.gstatic.com
+DOMAIN-SUFFIX,bard.google.com
 DOMAIN,geminiweb-pa.clients.google.com
 DOMAIN,geminiweb-pa.clients6.google.com
-DOMAIN,robinfrontend-pa.googleapis.com
-DOMAIN,generativelanguage.googleapis.com
-DOMAIN,ai.google.dev
+DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,generativeai.google
+DOMAIN-SUFFIX,ai.google.dev
+DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aistudio.google.com
-DOMAIN,makersuite.google.com
+DOMAIN-SUFFIX,makersuite.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,geminicli.com
+DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
 DOMAIN,cloudaicompanion.googleapis.com
+DOMAIN,geminicloudassist.googleapis.com
+DOMAIN,firebasevertexai.googleapis.com
 DOMAIN,gemini-api-docs-mcp.dev
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,g.ai
+DOMAIN-SUFFIX,aicode.googleapis.com
+DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
+DOMAIN,appsgenaiserver-pa.clients.google.com
+DOMAIN,appsgenaiserver-pa.clients6.google.com
+DOMAIN,appsgenaiserver-pa.googleapis.com
+
+# NotebookLM, Jules, Flow, Opal, Stitch and Google Labs
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN,notebooklm-pa.googleapis.com
+DOMAIN,notebooklm.googleapis.com
+DOMAIN-SUFFIX,notebook.google
+DOMAIN-SUFFIX,notebook.google.com
+DOMAIN-SUFFIX,jules.google
+DOMAIN-SUFFIX,jules.google.com
+DOMAIN-SUFFIX,flow.google
+DOMAIN-SUFFIX,flow.google.com
+DOMAIN-SUFFIX,opal.google
+DOMAIN-SUFFIX,opal.google.com
+DOMAIN-SUFFIX,labs.google
+DOMAIN-SUFFIX,labs.google.com
+DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
+DOMAIN-SUFFIX,stitch.withgoogle.com
 
 # Antigravity app, IDE, Remote Agents and official client update manifests
 # https://antigravity.google/docs/mcp
@@ -27,7 +62,6 @@ DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN,antigravity.googleapis.com
 DOMAIN,antigravity-pa.googleapis.com
-DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,cloudcode-pa.sandbox.googleapis.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
@@ -35,7 +69,7 @@ DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
 DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
 DOMAIN,antigravity-ide-auto-updater-974169037036.us-central1.run.app
 
-# Antigravity Enterprise and Gemini Enterprise API endpoints
+# Antigravity Enterprise, Gemini Enterprise, Vertex AI, Discovery Engine and Dialogflow endpoints
 # https://antigravity.google/docs/enterprise/#network-allowlists-and-mtls-endpoints
 # Vertex AI and Discovery Engine also serve other Google Cloud workloads.
 DOMAIN,businessaicode.googleapis.com
@@ -43,15 +77,20 @@ DOMAIN,businessaicode.us.rep.googleapis.com
 DOMAIN,businessaicode.eu.rep.googleapis.com
 DOMAIN,businessaicode.mtls.googleapis.com
 DOMAIN,aiplatform.googleapis.com
+DOMAIN-WILDCARD,*-aiplatform.googleapis.com
 DOMAIN,aiplatform.us.rep.googleapis.com
 DOMAIN,aiplatform.eu.rep.googleapis.com
 DOMAIN,aiplatform.mtls.googleapis.com
+DOMAIN,vertexai.googleapis.com
 DOMAIN,discoveryengine.googleapis.com
 DOMAIN,us-discoveryengine.googleapis.com
 DOMAIN,eu-discoveryengine.googleapis.com
 DOMAIN,discoveryengine.mtls.googleapis.com
 DOMAIN,us-discoveryengine.mtls.googleapis.com
 DOMAIN,eu-discoveryengine.mtls.googleapis.com
+DOMAIN,dialogflow.googleapis.com
+DOMAIN-WILDCARD,*-dialogflow.googleapis.com
+DOMAIN-SUFFIX,dialogflow.com
 
 # Shared hosts follow the existing Google rules, including accounts.google.com,
 # oauth2.googleapis.com and storage.googleapis.com.

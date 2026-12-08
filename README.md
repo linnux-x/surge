@@ -52,7 +52,7 @@ https://raw.githubusercontent.com/linnux-x/surge/main/Conf/Linnux.conf
 |---------|---------|------|
 | 🚫 AdBlock.list | 手工维护 | 实测到的纯广告投放域名小名单；`REJECT,pre-matching`，不收录归因、风控、跳转、崩溃上报 |
 | 🤖 Claude.list | 手工维护 | Claude / Anthropic 服务以及客户端下载与更新 |
-| 📱 AI.list | 3 源 | 海外 AI 服务与模型 API；排除国内产品与国内区域端点 |
+| 📱 AI.list | 2 源 | 海外 AI 服务与模型 API；排除国内产品与国内区域端点 |
 | 🎙️ AI_Voice_IP.list | 1 源 | OpenAI ChatGPT Voice UDP 3478 专用纯 IP 段，配合 `AND+RULE-SET` 短路匹配 |
 | 🍎 Apple.list | 手工维护 | Apple 核心服务域名与自有 IP 段（精简版，剔除千余条长尾商标保护域） |
 | 🍎 Apple_AI.list | 1 源 | Apple Intelligence、Siri 与 Private Relay |
@@ -185,7 +185,6 @@ ERROR 阻断流程，WARN 不直接改变脚本退出码但需要审阅，INFO �
 | Loyalsoldier | [surge-rules](https://github.com/Loyalsoldier/surge-rules) |
 | SukkaW / SukkaLab | [Surge](https://github.com/SukkaW/Surge)、[测速服务器采集](https://github.com/SukkaW/speedtest-net-servers)、[官方数据分发](https://github.com/SukkaLab/speedtest-net-servers-dist) |
 | Rabbit-Spec | [Surge](https://github.com/Rabbit-Spec/Surge)，同时参考其工作流设计 |
-| ConnersHua | [RuleGo](https://github.com/ConnersHua/RuleGo) |
 | RocM301 | [Apple-Rule](https://github.com/RocM301/Apple-Rule) |
 | spiritLHLS | [speedtest.cn-CN-ID](https://github.com/spiritLHLS/speedtest.cn-CN-ID) |
 | Telegram | [官方 CIDR](https://core.telegram.org/resources/cidr.txt) |

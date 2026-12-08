@@ -227,6 +227,35 @@ class SourceTransformTests(unittest.TestCase):
                     if kind == 'domain-suffix':
                         self.assertTrue(match_domain('coverage-check.' + host, aggregate))
 
+    def test_gemini_subscription_covers_google_ai_entries_in_aggregate_ai(self):
+        directory = Path(__file__).resolve().parents[1] / 'Rule'
+        gemini = load_ruleset(directory / 'Custom/Gemini.list')
+        google_ai_substrings = (
+            'gemini', 'antigravity', 'notebooklm', 'aistudio', 'makersuite',
+            'deepmind', 'generativeai', 'aiplatform', 'vertexai', 'cloudcode-pa',
+            'geminicloudassist', 'dialogflow', 'aisandbox-pa', 'appsgenaiserver-pa',
+            'alkalicore-pa', 'bard.google.com', 'labs.google', 'jules.google',
+            'flow.google', 'opal.google', 'notebook.google', 'stitch.withgoogle.com',
+            'firebasevertexai', 'labstailwind', 'ai.google.dev', 'businessaicode',
+            'discoveryengine', 'cloudaicompanion', 'robinfrontend-pa',
+        )
+        google_ai_exact_or_suffix = ('g.ai', 'ai.studio', 'aida.googleapis.com', 'aicode.googleapis.com')
+        for rule in sorted(load_ruleset(directory / 'AI.list')):
+            parts = rule.split(',')
+            if len(parts) < 2:
+                continue
+            kind, host = parts[0], parts[1]
+            if kind not in {'domain', 'domain-suffix', 'domain-wildcard'}:
+                continue
+            is_google_ai = any(s in host for s in google_ai_substrings) or any(
+                host == d or host.endswith('.' + d) for d in google_ai_exact_or_suffix
+            )
+            if is_google_ai:
+                with self.subTest(rule=rule):
+                    self.assertTrue(match_domain(host, gemini))
+                    if kind == 'domain-suffix':
+                        self.assertTrue(match_domain('coverage-check.' + host, gemini))
+
     def test_netflix_does_not_inherit_shared_ip_ranges(self):
         unverified = ['IP-CIDR,108.128.160.0/23,no-resolve', 'IP-ASN,16509,no-resolve']
         verified = ['IP-ASN,2906,no-resolve', 'IP-ASN,40027,no-resolve']

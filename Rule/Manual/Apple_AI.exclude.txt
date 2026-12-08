@@ -28,3 +28,7 @@ DOMAIN-SUFFIX,mask.icloud.com
 # 停用的 Private Relay 别名，当前 mask-api.icloud.com 使用 fe2。
 DOMAIN,mask-api.fe.apple-dns.net
 DOMAIN-SUFFIX,mask-api.fe.apple-dns.net
+
+# Google 与 Cloudflare DNS 双重返回 SERVFAIL，其父委托 t.apple-dns.net 为 NXDOMAIN。
+DOMAIN,mask-t.apple-dns.net
+DOMAIN-SUFFIX,mask-t.apple-dns.net
