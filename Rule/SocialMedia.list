@@ -1,9 +1,9 @@
 # NAME: SocialMedia
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-11-23 10:13:55 +0800
+# UPDATED: 2026-12-08 16:05:11 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 662
+# TOTAL: 603
 
 # ======= Manual Rules ========
 # WhatsApp official messaging and short links.
@@ -88,9 +88,7 @@ DOMAIN-SUFFIX,pinimg.com
 DOMAIN-SUFFIX,snapkit.com
 
 # ======= blackmatrix7 Discord ========
-DOMAIN-SUFFIX,airhorn.solutions
 DOMAIN-SUFFIX,airhornbot.com
-DOMAIN-SUFFIX,bigbeans.solutions
 DOMAIN-SUFFIX,dis.gd
 DOMAIN-SUFFIX,discord-activities.com
 DOMAIN-SUFFIX,discord-attachments-uploads-prd.storage.googleapis.com
@@ -116,7 +114,6 @@ DOMAIN-SUFFIX,discordpartygames.com
 DOMAIN-SUFFIX,discordsays.com
 DOMAIN-SUFFIX,discordstatus.com
 DOMAIN-SUFFIX,hammerandchisel.ssl.zendesk.com
-DOMAIN-SUFFIX,watchanimeattheoffice.com
 
 # ======= blackmatrix7 Facebook ========
 DOMAIN-SUFFIX,aboutfacebook.com
@@ -131,15 +128,10 @@ DOMAIN-SUFFIX,acheterfollowersinstagram.com
 DOMAIN-SUFFIX,advancediddetection.com
 DOMAIN-SUFFIX,askfacebook.net
 DOMAIN-SUFFIX,askfacebook.org
-DOMAIN-SUFFIX,atdmt2.com
 DOMAIN-SUFFIX,atlasdmt.com
 DOMAIN-SUFFIX,atlasonepoint.com
-DOMAIN-SUFFIX,atscaleconference.com
 DOMAIN-SUFFIX,binoculus.com
 DOMAIN-SUFFIX,bookstagram.com
-DOMAIN-SUFFIX,botorch.org
-DOMAIN-SUFFIX,buck.build
-DOMAIN-SUFFIX,buckbuild.com
 DOMAIN-SUFFIX,buyingfacebooklikes.com
 DOMAIN-SUFFIX,buyoculus.com
 DOMAIN-SUFFIX,careersatfb.com
@@ -148,16 +140,12 @@ DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,celebgramme.com
 DOMAIN-SUFFIX,chickstagram.com
 DOMAIN-SUFFIX,china-facebook.com
-DOMAIN-SUFFIX,click-url.com
 DOMAIN-SUFFIX,como-hackearfacebook.com
-DOMAIN-SUFFIX,componentkit.org
 DOMAIN-SUFFIX,crowdtangle.com
 DOMAIN-SUFFIX,dacebook.com
 DOMAIN-SUFFIX,dlfacebook.com
 DOMAIN-SUFFIX,dotfacebook.com
 DOMAIN-SUFFIX,dotfacebook.net
-DOMAIN-SUFFIX,draftjs.org
-DOMAIN-SUFFIX,expresswifi.com
 DOMAIN-SUFFIX,f8.com
 DOMAIN-SUFFIX,faacebok.com
 DOMAIN-SUFFIX,faacebook.com
@@ -408,7 +396,6 @@ DOMAIN-SUFFIX,faicbooc.com
 DOMAIN-SUFFIX,fasebokk.com
 DOMAIN-SUFFIX,fasebook.com
 DOMAIN-SUFFIX,faseboox.com
-DOMAIN-SUFFIX,fasttext.cc
 DOMAIN-SUFFIX,favebook.com
 DOMAIN-SUFFIX,faycbok.com
 DOMAIN-SUFFIX,fb.careers
@@ -467,9 +454,6 @@ DOMAIN-SUFFIX,fesebook.com
 DOMAIN-SUFFIX,ffacebook.com
 DOMAIN-SUFFIX,fgacebook.com
 DOMAIN-SUFFIX,ficeboock.com
-DOMAIN-SUFFIX,flow.dev
-DOMAIN-SUFFIX,flow.org
-DOMAIN-SUFFIX,flowtype.org
 DOMAIN-SUFFIX,fmcebook.com
 DOMAIN-SUFFIX,fnacebook.com
 DOMAIN-SUFFIX,fosebook.com
@@ -477,21 +461,14 @@ DOMAIN-SUFFIX,fpacebook.com
 DOMAIN-SUFFIX,fqcebook.com
 DOMAIN-SUFFIX,fracebook.com
 DOMAIN-SUFFIX,freeb.com
-DOMAIN-SUFFIX,freebasics.com
-DOMAIN-SUFFIX,freebasics.net
 DOMAIN-SUFFIX,freebs.com
 DOMAIN-SUFFIX,freefacebook.com
 DOMAIN-SUFFIX,freefacebook.net
 DOMAIN-SUFFIX,freefacebookads.net
 DOMAIN-SUFFIX,freefblikes.com
 DOMAIN-SUFFIX,freindfeed.com
-DOMAIN-SUFFIX,frescolib.org
 DOMAIN-SUFFIX,friendbook.info
 DOMAIN-SUFFIX,friendfed.com
-DOMAIN-SUFFIX,friendfeed-api.com
-DOMAIN-SUFFIX,friendfeed-media.com
-DOMAIN-SUFFIX,friendfeed.com
-DOMAIN-SUFFIX,friendfeedmedia.com
 DOMAIN-SUFFIX,fsacebok.com
 DOMAIN-SUFFIX,fscebook.com
 DOMAIN-SUFFIX,fundraisingwithfacebook.com
@@ -500,19 +477,15 @@ DOMAIN-SUFFIX,futureofbusinesssurvey.org
 DOMAIN-SUFFIX,gacebook.com
 DOMAIN-SUFFIX,gameroom.com
 DOMAIN-SUFFIX,gfacecbook.com
-DOMAIN-SUFFIX,groups.com
 DOMAIN-SUFFIX,hackerfacebook.com
 DOMAIN-SUFFIX,hackfacebook.com
 DOMAIN-SUFFIX,hackfacebookid.com
-DOMAIN-SUFFIX,hacklang.org
-DOMAIN-SUFFIX,hhvm.com
 DOMAIN-SUFFIX,hifacebook.info
 DOMAIN-SUFFIX,howtohackfacebook-account.com
 DOMAIN-SUFFIX,hsfacebook.com
 DOMAIN-SUFFIX,httpfacebook.com
 DOMAIN-SUFFIX,httpsfacebook.com
 DOMAIN-SUFFIX,httpwwwfacebook.com
-DOMAIN-SUFFIX,i.org
 DOMAIN-SUFFIX,ig.me
 DOMAIN-SUFFIX,igcdn.com
 DOMAIN-SUFFIX,igsonar.com
@@ -569,20 +542,13 @@ DOMAIN-SUFFIX,instastyle.tv
 DOMAIN-SUFFIX,instgram.com
 DOMAIN-SUFFIX,intagram.com
 DOMAIN-SUFFIX,intagrm.com
-DOMAIN-SUFFIX,internet.org
 DOMAIN-SUFFIX,intgram.com
-DOMAIN-SUFFIX,ip6.static.sl-reverse.com
 DOMAIN-SUFFIX,kingstagram.com
 DOMAIN-SUFFIX,klik.me
-DOMAIN-SUFFIX,liverail.com
-DOMAIN-SUFFIX,liverail.tv
 DOMAIN-SUFFIX,lnstagram-help.com
 DOMAIN-SUFFIX,login-account.net
 DOMAIN-SUFFIX,m.me
-DOMAIN-SUFFIX,makeitopen.com
 DOMAIN-SUFFIX,markzuckerberg.com
-DOMAIN-SUFFIX,mcrouter.net
-DOMAIN-SUFFIX,mcrouter.org
 DOMAIN-SUFFIX,messenger.com
 DOMAIN-SUFFIX,messengerdevelopers.com
 DOMAIN-SUFFIX,meta.com
@@ -591,8 +557,6 @@ DOMAIN-SUFFIX,mobilefacebook.com
 DOMAIN-SUFFIX,moneywithfacebook.com
 DOMAIN-SUFFIX,myfbfans.com
 DOMAIN-SUFFIX,nbabot.net
-DOMAIN-SUFFIX,newsfeed.com
-DOMAIN-SUFFIX,nextstop.com
 DOMAIN-SUFFIX,ocul.us
 DOMAIN-SUFFIX,oculus-china.com
 DOMAIN-SUFFIX,oculus.com
@@ -607,34 +571,19 @@ DOMAIN-SUFFIX,oculusdiving.com
 DOMAIN-SUFFIX,oculusforbusiness.com
 DOMAIN-SUFFIX,oculusrift.com
 DOMAIN-SUFFIX,oculusvr.com
-DOMAIN-SUFFIX,ogp.me
 DOMAIN-SUFFIX,oninstagram.com
 DOMAIN-SUFFIX,online-deals.net
 DOMAIN-SUFFIX,online-instagram.com
 DOMAIN-SUFFIX,onlineinstagram.com
-DOMAIN-SUFFIX,opencreate.org
-DOMAIN-SUFFIX,opengraphprotocol.com
-DOMAIN-SUFFIX,opengraphprotocol.org
-DOMAIN-SUFFIX,parse.com
 DOMAIN-SUFFIX,powersunitedvr.com
-DOMAIN-SUFFIX,pyrobot.org
 DOMAIN-SUFFIX,reachtheworldonfacebook.com
 DOMAIN-SUFFIX,react.com
-DOMAIN-SUFFIX,reactjs.com
-DOMAIN-SUFFIX,reactjs.org
-DOMAIN-SUFFIX,recoiljs.org
 DOMAIN-SUFFIX,redkix.com
-DOMAIN-SUFFIX,rocksdb.com
-DOMAIN-SUFFIX,rocksdb.net
-DOMAIN-SUFFIX,rocksdb.org
 DOMAIN-SUFFIX,shopfacebook.com
 DOMAIN-SUFFIX,sportsfacebook.com
-DOMAIN-SUFFIX,sportstream.com
 DOMAIN-SUFFIX,supportfacebook.com
-DOMAIN-SUFFIX,terragraph.com
 DOMAIN-SUFFIX,thefacebook.com
 DOMAIN-SUFFIX,thefacebook.net
-DOMAIN-SUFFIX,thefind.com
 DOMAIN-SUFFIX,theinstagramhack.com
 DOMAIN-SUFFIX,toplayerserver.com
 DOMAIN-SUFFIX,viewpointsfromfacebook.com
@@ -660,18 +609,11 @@ DOMAIN-SUFFIX,wwwmfacebook.com
 DOMAIN-SUFFIX,yogalayout.com
 DOMAIN-SUFFIX,zuckerberg.com
 DOMAIN-SUFFIX,zuckerberg.net
-IP-CIDR,108.168.176.192/26,no-resolve
-IP-CIDR,108.168.177.0/27,no-resolve
-IP-CIDR,108.168.180.96/27,no-resolve
-IP-CIDR,108.168.254.65/32,no-resolve
-IP-CIDR,108.168.255.224/32,no-resolve
-IP-CIDR,108.168.255.227/32,no-resolve
 IP-CIDR,119.235.224.0/24,no-resolve
 IP-CIDR,119.235.232.0/24,no-resolve
 IP-CIDR,119.235.236.0/23,no-resolve
 IP-CIDR,129.134.0.0/17,no-resolve
 IP-CIDR,157.240.0.0/17,no-resolve
-IP-CIDR,169.45.248.118/32,no-resolve
 IP-CIDR,173.252.64.0/18,no-resolve
 IP-CIDR,31.13.64.0/18,no-resolve
 IP-ASN,32934,no-resolve
@@ -709,4 +651,3 @@ IP-CIDR,199.59.148.0/22,no-resolve
 IP-CIDR,199.96.56.0/21,no-resolve
 IP-CIDR,202.160.128.0/22,no-resolve
 IP-CIDR,209.237.192.0/19,no-resolve
-IP-CIDR,69.195.160.0/19,no-resolve

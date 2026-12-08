@@ -1,9 +1,9 @@
 # NAME: GlobalMedia
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-08 13:14:36 +0800
+# UPDATED: 2026-12-08 16:05:11 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 1244
+# TOTAL: 1227
 
 # ======= Manual Rules ========
 # Keep the FAST.com front end, API and data on the same policy where Netflix.list is disabled.
@@ -65,7 +65,6 @@ DOMAIN,apm-misaka.biliapi.net
 DOMAIN,bcbolt446c5271-a.akamaihd.net
 DOMAIN,chuangcachecdnoversea-tw.inter.ptqy.gitv.tv
 DOMAIN,cs428.wpc.edgecastcdn.net
-DOMAIN,dashasiafox.akamaized.netflix
 DOMAIN,daznfeeds.com.edgekey.net
 DOMAIN,dca-lm-livedazn.secure.footprint.net
 DOMAIN,edge.cwtv-vod-ext.top.comcast.net
@@ -90,18 +89,14 @@ DOMAIN-SUFFIX,abc.com
 DOMAIN-SUFFIX,abema-tv.com
 DOMAIN-SUFFIX,abema.io
 DOMAIN-SUFFIX,abema.tv
-DOMAIN-SUFFIX,adx.promo
 DOMAIN-SUFFIX,afewmomentswith.com
 DOMAIN-SUFFIX,afp.com
-DOMAIN-SUFFIX,afpforum.com
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aiv-delivery.net
-DOMAIN-SUFFIX,amazon.jobs
 DOMAIN-SUFFIX,amazonaws.co.uk
 DOMAIN-SUFFIX,amazonprimevideos.com
 DOMAIN-SUFFIX,amazontools.com
 DOMAIN-SUFFIX,amazontours.com
-DOMAIN-SUFFIX,amazonuniversity.jobs
 DOMAIN-SUFFIX,amazonvideo.cc
 DOMAIN-SUFFIX,amazonvideo.com
 DOMAIN-SUFFIX,amazonvideodirect.cc
@@ -130,7 +125,6 @@ DOMAIN-SUFFIX,avodmp4s3ww-a.akamaihd.net
 DOMAIN-SUFFIX,babble.com
 DOMAIN-SUFFIX,babyzone.com
 DOMAIN-SUFFIX,bahamut.com.tw
-DOMAIN-SUFFIX,bam.nr-data.net
 DOMAIN-SUFFIX,bam.nr-date.net
 DOMAIN-SUFFIX,bamgrid.com
 DOMAIN-SUFFIX,bbc.co
@@ -184,7 +178,6 @@ DOMAIN-SUFFIX,cbsradio.com
 DOMAIN-SUFFIX,cbsservice.aws.syncbak.com
 DOMAIN-SUFFIX,cbssports.com
 DOMAIN-SUFFIX,cbsstatic.com
-DOMAIN-SUFFIX,cbsstore.com
 DOMAIN-SUFFIX,cbssvideo.com
 DOMAIN-SUFFIX,cbstelevisioncity.com
 DOMAIN-SUFFIX,cdn.optimizely.com
@@ -208,7 +201,6 @@ DOMAIN-SUFFIX,content.jwplatform.com
 DOMAIN-SUFFIX,control.kochava.com
 DOMAIN-SUFFIX,coronavirusnow.com
 DOMAIN-SUFFIX,cstatic.net
-DOMAIN-SUFFIX,curbed.com
 DOMAIN-SUFFIX,curiositystream.com
 DOMAIN-SUFFIX,cwseed.com
 DOMAIN-SUFFIX,cwtv.com
@@ -308,10 +300,7 @@ DOMAIN-SUFFIX,disneymagicmoments.it
 DOMAIN-SUFFIX,disneymagicmoments.pl
 DOMAIN-SUFFIX,disneymagicmomentsme.com
 DOMAIN-SUFFIX,disneyme.com
-DOMAIN-SUFFIX,disneymeetingsandevents.com
 DOMAIN-SUFFIX,disneymovieinsiders.com
-DOMAIN-SUFFIX,disneymusicpromotion.com
-DOMAIN-SUFFIX,disneynewseries.com
 DOMAIN-SUFFIX,disneynow.com
 DOMAIN-SUFFIX,disneypeoplesurveys.com
 DOMAIN-SUFFIX,disneyplus.bn5x.net
@@ -337,7 +326,6 @@ DOMAIN-SUFFIX,dtci.technology
 DOMAIN-SUFFIX,dtvce.com
 DOMAIN-SUFFIX,dzcdn.net
 DOMAIN-SUFFIX,e-hentai.org
-DOMAIN-SUFFIX,eater.com
 DOMAIN-SUFFIX,edge.api.brightcove.com
 DOMAIN-SUFFIX,edgedatg.com
 DOMAIN-SUFFIX,ehgt.org
@@ -413,7 +401,6 @@ DOMAIN-SUFFIX,foxcanvasroom.com
 DOMAIN-SUFFIX,foxcareers.com
 DOMAIN-SUFFIX,foxcharlotte.com
 DOMAIN-SUFFIX,foxcincy.com
-DOMAIN-SUFFIX,foxcincy.jobs
 DOMAIN-SUFFIX,foxcincy.net
 DOMAIN-SUFFIX,foxcollegesports.com
 DOMAIN-SUFFIX,foxcorporation.com
@@ -487,7 +474,6 @@ DOMAIN-SUFFIX,foxsoccermatchpass.com
 DOMAIN-SUFFIX,foxsoccerplus.com
 DOMAIN-SUFFIX,foxsoccerplus.net
 DOMAIN-SUFFIX,foxsoccerplus.tv
-DOMAIN-SUFFIX,foxsoccershop.com
 DOMAIN-SUFFIX,foxsports-chicago.com
 DOMAIN-SUFFIX,foxsports-newyork.com
 DOMAIN-SUFFIX,foxsports-world.com
@@ -687,7 +673,6 @@ DOMAIN-SUFFIX,linetv.tw
 DOMAIN-SUFFIX,litix.io
 DOMAIN-SUFFIX,litv.tv
 DOMAIN-SUFFIX,livestream.com
-DOMAIN-SUFFIX,llnwd.net
 DOMAIN-SUFFIX,logx.optimizely.com
 DOMAIN-SUFFIX,londonreal.tv
 DOMAIN-SUFFIX,m-content-viki.s.llnwi.net
@@ -706,7 +691,6 @@ DOMAIN-SUFFIX,maxgo.com
 DOMAIN-SUFFIX,meridian.net
 DOMAIN-SUFFIX,mewatch.sg
 DOMAIN-SUFFIX,mickey.tv
-DOMAIN-SUFFIX,mobile-collector.newrelic.com
 DOMAIN-SUFFIX,moov.hk
 DOMAIN-SUFFIX,moviesanywhere.com
 DOMAIN-SUFFIX,msnbc.com
@@ -908,7 +892,6 @@ DOMAIN-SUFFIX,scdn.co
 DOMAIN-SUFFIX,screens-lab.jp
 DOMAIN-SUFFIX,seattlespheres.com
 DOMAIN-SUFFIX,sho.com
-DOMAIN-SUFFIX,shopspeedtv.com
 DOMAIN-SUFFIX,showtime.com
 DOMAIN-SUFFIX,simg.jp
 DOMAIN-SUFFIX,sky.com

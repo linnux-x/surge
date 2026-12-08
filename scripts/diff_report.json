@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T13:14:36.867454",
-  "total_added": 0,
-  "total_removed": 28,
+  "generated_at": "2026-12-08T16:05:11.967530",
+  "total_added": 69,
+  "total_removed": 94,
   "total_source_changed": 0,
   "diffs": [
     {
@@ -106,49 +106,39 @@
     {
       "file": "China.list",
       "prev_total": 112479,
-      "curr_total": 112479,
-      "added_count": 0,
+      "curr_total": 112482,
+      "added_count": 3,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [],
+      "added_sample": [
+        {
+          "id": "619c125a1c12",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,playfabcn.com"
+        },
+        {
+          "id": "6fe70c19f7fa",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,biying.com"
+        },
+        {
+          "id": "7eb077336d72",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,renlifang.com"
+        }
+      ],
       "removed_sample": [],
       "source_changed_sample": []
     },
     {
       "file": "ChinaMedia.list",
-      "prev_total": 343,
+      "prev_total": 338,
       "curr_total": 338,
       "added_count": 0,
-      "removed_count": 5,
+      "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "1317f5fe6bd5",
-          "source": "blackmatrix7 ChinaMedia",
-          "rule": "PROCESS-NAME,com.bilibili.comic"
-        },
-        {
-          "id": "2519b791c3fa",
-          "source": "blackmatrix7 ChinaMedia",
-          "rule": "PROCESS-NAME,com.bilibili.app.in"
-        },
-        {
-          "id": "ab04056c358a",
-          "source": "blackmatrix7 ChinaMedia",
-          "rule": "PROCESS-NAME,tv.danmaku.bili"
-        },
-        {
-          "id": "e76f15d0e38c",
-          "source": "blackmatrix7 ChinaMedia",
-          "rule": "PROCESS-NAME,com.bilibili.app.blue"
-        },
-        {
-          "id": "f22a9a8e8086",
-          "source": "blackmatrix7 ChinaMedia",
-          "rule": "PROCESS-NAME,tv.danmaku.bilibilihd"
-        }
-      ],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
@@ -175,22 +165,27 @@
     },
     {
       "file": "Disney.list",
-      "prev_total": 142,
-      "curr_total": 140,
+      "prev_total": 140,
+      "curr_total": 137,
       "added_count": 0,
-      "removed_count": 2,
+      "removed_count": 3,
       "source_changed_count": 0,
       "added_sample": [],
       "removed_sample": [
         {
-          "id": "0f8ab3cb58f3",
+          "id": "34f66e25b2da",
           "source": "blackmatrix7 Disney",
-          "rule": "PROCESS-NAME,com.disney.datg.videoplatforms.android.abc"
+          "rule": "DOMAIN-SUFFIX,disneynewseries.com"
         },
         {
-          "id": "f107dc1fd676",
+          "id": "3982317dc833",
           "source": "blackmatrix7 Disney",
-          "rule": "PROCESS-NAME,com.disney.disneyplus"
+          "rule": "DOMAIN-SUFFIX,disneymusicpromotion.com"
+        },
+        {
+          "id": "f1597ba029aa",
+          "source": "blackmatrix7 Disney",
+          "rule": "DOMAIN-SUFFIX,disneymeetingsandevents.com"
         }
       ],
       "source_changed_sample": []
@@ -209,93 +204,475 @@
     {
       "file": "Game.list",
       "prev_total": 549,
-      "curr_total": 549,
+      "curr_total": 544,
       "added_count": 0,
-      "removed_count": 0,
+      "removed_count": 5,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [],
+      "removed_sample": [
+        {
+          "id": "1902a29381f4",
+          "source": "blackmatrix7 Game",
+          "rule": "DOMAIN,xz.pphimalayanrt.com"
+        },
+        {
+          "id": "323106dc91ac",
+          "source": "blackmatrix7 Game",
+          "rule": "DOMAIN-SUFFIX,eastore.com"
+        },
+        {
+          "id": "6fe65df7c5b5",
+          "source": "blackmatrix7 Game",
+          "rule": "DOMAIN-SUFFIX,dkr.com"
+        },
+        {
+          "id": "9fdc8f643fac",
+          "source": "blackmatrix7 Game",
+          "rule": "DOMAIN-SUFFIX,blizzardgearstore.com"
+        },
+        {
+          "id": "cea80208634d",
+          "source": "blackmatrix7 Game",
+          "rule": "DOMAIN-SUFFIX,biowarestore.com"
+        }
+      ],
       "source_changed_sample": []
     },
     {
       "file": "Global.list",
       "prev_total": 25948,
-      "curr_total": 25948,
-      "added_count": 0,
+      "curr_total": 26014,
+      "added_count": 66,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [],
+      "added_sample": [
+        {
+          "id": "05b46bf2200e",
+          "source": "blackmatrix7 Global",
+          "rule": "IP-CIDR,169.45.248.118/32,no-resolve"
+        },
+        {
+          "id": "05eef2f7077b",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,atdmt2.com"
+        },
+        {
+          "id": "0a9c69c83baa",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,shopspeedtv.com"
+        },
+        {
+          "id": "0fb6ac36b937",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,friendfeedmedia.com"
+        },
+        {
+          "id": "16003be85f52",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,bigbeans.solutions"
+        },
+        {
+          "id": "1f41509b553a",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,frescolib.org"
+        },
+        {
+          "id": "228e15a7446f",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,watchanimeattheoffice.com"
+        },
+        {
+          "id": "26d7ca25fd14",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,rocksdb.net"
+        },
+        {
+          "id": "323106dc91ac",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,eastore.com"
+        },
+        {
+          "id": "32fc8c940870",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,rocksdb.org"
+        },
+        {
+          "id": "3384551f17d1",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,draftjs.org"
+        },
+        {
+          "id": "34f66e25b2da",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,disneynewseries.com"
+        },
+        {
+          "id": "357fbb012c15",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,afpforum.com"
+        },
+        {
+          "id": "3982317dc833",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,disneymusicpromotion.com"
+        },
+        {
+          "id": "39a4b26a2f59",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,adx.promo"
+        },
+        {
+          "id": "3a2d419baffc",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,expresswifi.com"
+        },
+        {
+          "id": "3cf57caef2d5",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,liverail.com"
+        },
+        {
+          "id": "40254ec20183",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,opengraphprotocol.org"
+        },
+        {
+          "id": "40ee483f0013",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,parse.com"
+        },
+        {
+          "id": "43a0588d7746",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,componentkit.org"
+        },
+        {
+          "id": "4602ecc54527",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,friendfeed-media.com"
+        },
+        {
+          "id": "5260969aaa8b",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,mcrouter.org"
+        },
+        {
+          "id": "5913e92240f7",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,opencreate.org"
+        },
+        {
+          "id": "5d39b577a09e",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,freebasics.com"
+        },
+        {
+          "id": "5e228b628725",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,click-url.com"
+        },
+        {
+          "id": "6034ae19d7e7",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,atscaleconference.com"
+        },
+        {
+          "id": "639ad0dd576a",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,buck.build"
+        },
+        {
+          "id": "65a4eb6e7526",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,ogp.me"
+        },
+        {
+          "id": "6df7347db2d0",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,opengraphprotocol.com"
+        },
+        {
+          "id": "6fe65df7c5b5",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,dkr.com"
+        },
+        {
+          "id": "71344c97846b",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,recoiljs.org"
+        },
+        {
+          "id": "724d537a35c3",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,flow.dev"
+        },
+        {
+          "id": "728c3237fd10",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,freebasics.net"
+        },
+        {
+          "id": "7ab39ede754a",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,buckbuild.com"
+        },
+        {
+          "id": "7bb051f0b483",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,thefind.com"
+        },
+        {
+          "id": "7dc1ffaae097",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,friendfeed-api.com"
+        },
+        {
+          "id": "7e348573d9b9",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,curbed.com"
+        },
+        {
+          "id": "7f3ad5c2ecc8",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,hacklang.org"
+        },
+        {
+          "id": "83057d3aac22",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,hhvm.com"
+        },
+        {
+          "id": "922ebcd6c71d",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,makeitopen.com"
+        },
+        {
+          "id": "92b8a78e1893",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,airhorn.solutions"
+        },
+        {
+          "id": "963dabcb26c1",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,foxsoccershop.com"
+        },
+        {
+          "id": "99a46dce0044",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,here.com"
+        },
+        {
+          "id": "9c1e2a6fd954",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,amazon.jobs"
+        },
+        {
+          "id": "9f20db402510",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,reactjs.com"
+        },
+        {
+          "id": "9fdc8f643fac",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,blizzardgearstore.com"
+        },
+        {
+          "id": "a436375f1ed9",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,nextstop.com"
+        },
+        {
+          "id": "a5866e031327",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,mcrouter.net"
+        },
+        {
+          "id": "ac369eb9d070",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,i.org"
+        },
+        {
+          "id": "ae71939f829c",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,eater.com"
+        },
+        {
+          "id": "b56371fd0fd4",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,rocksdb.com"
+        },
+        {
+          "id": "b72b63722f18",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,flow.org"
+        },
+        {
+          "id": "bd96ef113ba1",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,flowtype.org"
+        },
+        {
+          "id": "c46731a3344c",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,internet.org"
+        },
+        {
+          "id": "c923b34a6ed6",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,terragraph.com"
+        },
+        {
+          "id": "cea80208634d",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,biowarestore.com"
+        },
+        {
+          "id": "cfc70a7e7510",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,pyrobot.org"
+        },
+        {
+          "id": "d7dd65658a4a",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,liverail.tv"
+        },
+        {
+          "id": "da20b4e6fbbe",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,groups.com"
+        },
+        {
+          "id": "dc686eb00ad8",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,friendfeed.com"
+        },
+        {
+          "id": "e0503ee6d72a",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,sportstream.com"
+        },
+        {
+          "id": "ec00790da4ff",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,botorch.org"
+        },
+        {
+          "id": "f1597ba029aa",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,disneymeetingsandevents.com"
+        },
+        {
+          "id": "f1e96940da6c",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,fasttext.cc"
+        },
+        {
+          "id": "f4ed0f4bec33",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,newsfeed.com"
+        },
+        {
+          "id": "fb3bdf823b2b",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,foxcincy.jobs"
+        }
+      ],
       "removed_sample": [],
       "source_changed_sample": []
     },
     {
       "file": "GlobalMedia.list",
-      "prev_total": 1256,
-      "curr_total": 1244,
+      "prev_total": 1244,
+      "curr_total": 1227,
       "added_count": 0,
-      "removed_count": 12,
+      "removed_count": 17,
       "source_changed_count": 0,
       "added_sample": [],
       "removed_sample": [
         {
-          "id": "164d6caaf9da",
-          "source": "SukkaW Stream",
-          "rule": "PROCESS-NAME,com.hktve.viutv"
-        },
-        {
-          "id": "330b25e0b1ae",
+          "id": "0a9c69c83baa",
           "source": "blackmatrix7 GlobalMedia",
-          "rule": "PROCESS-NAME,com.vuclip.viu"
+          "rule": "DOMAIN-SUFFIX,shopspeedtv.com"
         },
         {
-          "id": "4b79d93a30ad",
-          "source": "SukkaW Stream",
-          "rule": "PROCESS-NAME,com.tencent.ibg.joox"
-        },
-        {
-          "id": "62fa4d62ca24",
+          "id": "34f66e25b2da",
           "source": "blackmatrix7 GlobalMedia",
-          "rule": "PROCESS-NAME,com.viu.pad"
+          "rule": "DOMAIN-SUFFIX,disneynewseries.com"
         },
         {
-          "id": "74e63db43f57",
-          "source": "SukkaW Stream",
-          "rule": "PROCESS-NAME,com.hulu.plus"
-        },
-        {
-          "id": "7ddbccefbd67",
-          "source": "SukkaW Stream",
-          "rule": "PROCESS-NAME,tv.twitch.android.app"
-        },
-        {
-          "id": "839b197a5047",
-          "source": "SukkaW Stream",
-          "rule": "PROCESS-NAME,com.amazon.avod.thirdpartyclient"
-        },
-        {
-          "id": "83f2d78aaf5c",
-          "source": "SukkaW Stream",
-          "rule": "PROCESS-NAME,com.netflix.mediaclient"
-        },
-        {
-          "id": "8d7a9c71c1a8",
-          "source": "SukkaW Stream",
-          "rule": "PROCESS-NAME,com.twgood.android"
-        },
-        {
-          "id": "b097cf554dec",
+          "id": "357fbb012c15",
           "source": "blackmatrix7 GlobalMedia",
-          "rule": "PROCESS-NAME,com.viu.phone"
+          "rule": "DOMAIN-SUFFIX,afpforum.com"
         },
         {
-          "id": "b21fa1a4dc84",
-          "source": "Manual Rules",
-          "rule": "PROCESS-NAME,com.bilibili.comic.intl"
+          "id": "3982317dc833",
+          "source": "blackmatrix7 GlobalMedia",
+          "rule": "DOMAIN-SUFFIX,disneymusicpromotion.com"
         },
         {
-          "id": "c7ea69824750",
-          "source": "SukkaW Stream",
-          "rule": "PROCESS-NAME,com.linecorp.linetv"
+          "id": "39a4b26a2f59",
+          "source": "blackmatrix7 GlobalMedia",
+          "rule": "DOMAIN-SUFFIX,adx.promo"
+        },
+        {
+          "id": "3d2a7f62d0c2",
+          "source": "blackmatrix7 GlobalMedia",
+          "rule": "DOMAIN-SUFFIX,llnwd.net"
+        },
+        {
+          "id": "725abab0e49c",
+          "source": "blackmatrix7 GlobalMedia",
+          "rule": "DOMAIN-SUFFIX,cbsstore.com"
+        },
+        {
+          "id": "75cc92a52a93",
+          "source": "blackmatrix7 GlobalMedia",
+          "rule": "DOMAIN-SUFFIX,amazonuniversity.jobs"
+        },
+        {
+          "id": "7e348573d9b9",
+          "source": "blackmatrix7 GlobalMedia",
+          "rule": "DOMAIN-SUFFIX,curbed.com"
+        },
+        {
+          "id": "8063710871f2",
+          "source": "blackmatrix7 GlobalMedia",
+          "rule": "DOMAIN-SUFFIX,bam.nr-data.net"
+        },
+        {
+          "id": "8d05d6987b98",
+          "source": "blackmatrix7 GlobalMedia",
+          "rule": "DOMAIN,dashasiafox.akamaized.netflix"
+        },
+        {
+          "id": "963dabcb26c1",
+          "source": "blackmatrix7 GlobalMedia",
+          "rule": "DOMAIN-SUFFIX,foxsoccershop.com"
+        },
+        {
+          "id": "9c1e2a6fd954",
+          "source": "blackmatrix7 GlobalMedia",
+          "rule": "DOMAIN-SUFFIX,amazon.jobs"
+        },
+        {
+          "id": "ae71939f829c",
+          "source": "blackmatrix7 GlobalMedia",
+          "rule": "DOMAIN-SUFFIX,eater.com"
+        },
+        {
+          "id": "b9769fbda45f",
+          "source": "blackmatrix7 GlobalMedia",
+          "rule": "DOMAIN-SUFFIX,mobile-collector.newrelic.com"
+        },
+        {
+          "id": "f1597ba029aa",
+          "source": "blackmatrix7 GlobalMedia",
+          "rule": "DOMAIN-SUFFIX,disneymeetingsandevents.com"
+        },
+        {
+          "id": "fb3bdf823b2b",
+          "source": "blackmatrix7 GlobalMedia",
+          "rule": "DOMAIN-SUFFIX,foxcincy.jobs"
         }
       ],
       "source_changed_sample": []
@@ -313,34 +690,13 @@
     },
     {
       "file": "HKMedia.list",
-      "prev_total": 27,
+      "prev_total": 23,
       "curr_total": 23,
       "added_count": 0,
-      "removed_count": 4,
+      "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "164d6caaf9da",
-          "source": "SukkaW Stream HK",
-          "rule": "PROCESS-NAME,com.hktve.viutv"
-        },
-        {
-          "id": "330b25e0b1ae",
-          "source": "SukkaW Stream HK",
-          "rule": "PROCESS-NAME,com.vuclip.viu"
-        },
-        {
-          "id": "62fa4d62ca24",
-          "source": "SukkaW Stream HK",
-          "rule": "PROCESS-NAME,com.viu.pad"
-        },
-        {
-          "id": "b097cf554dec",
-          "source": "SukkaW Stream HK",
-          "rule": "PROCESS-NAME,com.viu.phone"
-        }
-      ],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
@@ -368,12 +724,63 @@
     {
       "file": "Microsoft.list",
       "prev_total": 474,
-      "curr_total": 474,
+      "curr_total": 464,
       "added_count": 0,
-      "removed_count": 0,
+      "removed_count": 10,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [],
+      "removed_sample": [
+        {
+          "id": "2b439e8a5a84",
+          "source": "blackmatrix7 Microsoft",
+          "rule": "DOMAIN-SUFFIX,here.net"
+        },
+        {
+          "id": "619c125a1c12",
+          "source": "blackmatrix7 Microsoft",
+          "rule": "DOMAIN-SUFFIX,playfabcn.com"
+        },
+        {
+          "id": "6fe70c19f7fa",
+          "source": "blackmatrix7 Microsoft",
+          "rule": "DOMAIN-SUFFIX,biying.com"
+        },
+        {
+          "id": "7c59d2c08340",
+          "source": "blackmatrix7 Microsoft",
+          "rule": "DOMAIN-SUFFIX,heremaps.cn"
+        },
+        {
+          "id": "7cc5c36ae594",
+          "source": "blackmatrix7 Microsoft",
+          "rule": "DOMAIN-SUFFIX,cegid-cloud.cn"
+        },
+        {
+          "id": "7eb077336d72",
+          "source": "blackmatrix7 Microsoft",
+          "rule": "DOMAIN-SUFFIX,renlifang.com"
+        },
+        {
+          "id": "99a46dce0044",
+          "source": "blackmatrix7 Microsoft",
+          "rule": "DOMAIN-SUFFIX,here.com"
+        },
+        {
+          "id": "acbf8a38035f",
+          "source": "blackmatrix7 Microsoft",
+          "rule": "DOMAIN-SUFFIX,ovi.com.cn"
+        },
+        {
+          "id": "b67d014206c6",
+          "source": "blackmatrix7 Microsoft",
+          "rule": "DOMAIN-SUFFIX,unity3dcloud.cn"
+        },
+        {
+          "id": "ea0f8e2bbb58",
+          "source": "blackmatrix7 Microsoft",
+          "rule": "DOMAIN,vsmarketplacebadge.apphb.com"
+        }
+      ],
       "source_changed_sample": []
     },
     {
@@ -389,19 +796,13 @@
     },
     {
       "file": "Netflix.list",
-      "prev_total": 28,
+      "prev_total": 27,
       "curr_total": 27,
       "added_count": 0,
-      "removed_count": 1,
+      "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "83f2d78aaf5c",
-          "source": "blackmatrix7 Netflix",
-          "rule": "PROCESS-NAME,com.netflix.mediaclient"
-        }
-      ],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
@@ -418,12 +819,308 @@
     {
       "file": "SocialMedia.list",
       "prev_total": 662,
-      "curr_total": 662,
+      "curr_total": 603,
       "added_count": 0,
-      "removed_count": 0,
+      "removed_count": 59,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [],
+      "removed_sample": [
+        {
+          "id": "05b46bf2200e",
+          "source": "blackmatrix7 Facebook",
+          "rule": "IP-CIDR,169.45.248.118/32,no-resolve"
+        },
+        {
+          "id": "05eef2f7077b",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,atdmt2.com"
+        },
+        {
+          "id": "0fb6ac36b937",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,friendfeedmedia.com"
+        },
+        {
+          "id": "111ee841e943",
+          "source": "blackmatrix7 Facebook",
+          "rule": "IP-CIDR,108.168.176.192/26,no-resolve"
+        },
+        {
+          "id": "16003be85f52",
+          "source": "blackmatrix7 Discord",
+          "rule": "DOMAIN-SUFFIX,bigbeans.solutions"
+        },
+        {
+          "id": "1f41509b553a",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,frescolib.org"
+        },
+        {
+          "id": "228e15a7446f",
+          "source": "blackmatrix7 Discord",
+          "rule": "DOMAIN-SUFFIX,watchanimeattheoffice.com"
+        },
+        {
+          "id": "26d7ca25fd14",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,rocksdb.net"
+        },
+        {
+          "id": "32fc8c940870",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,rocksdb.org"
+        },
+        {
+          "id": "3384551f17d1",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,draftjs.org"
+        },
+        {
+          "id": "3a2d419baffc",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,expresswifi.com"
+        },
+        {
+          "id": "3cf57caef2d5",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,liverail.com"
+        },
+        {
+          "id": "3eefb23b1917",
+          "source": "blackmatrix7 Facebook",
+          "rule": "IP-CIDR,108.168.254.65/32,no-resolve"
+        },
+        {
+          "id": "40254ec20183",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,opengraphprotocol.org"
+        },
+        {
+          "id": "40ee483f0013",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,parse.com"
+        },
+        {
+          "id": "43a0588d7746",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,componentkit.org"
+        },
+        {
+          "id": "4602ecc54527",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,friendfeed-media.com"
+        },
+        {
+          "id": "499c87b9a6bd",
+          "source": "blackmatrix7 Facebook",
+          "rule": "IP-CIDR,108.168.180.96/27,no-resolve"
+        },
+        {
+          "id": "510fed3acbef",
+          "source": "blackmatrix7 Facebook",
+          "rule": "IP-CIDR,108.168.255.227/32,no-resolve"
+        },
+        {
+          "id": "5260969aaa8b",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,mcrouter.org"
+        },
+        {
+          "id": "5284f37881ab",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,ip6.static.sl-reverse.com"
+        },
+        {
+          "id": "5913e92240f7",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,opencreate.org"
+        },
+        {
+          "id": "5d39b577a09e",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,freebasics.com"
+        },
+        {
+          "id": "5e228b628725",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,click-url.com"
+        },
+        {
+          "id": "6034ae19d7e7",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,atscaleconference.com"
+        },
+        {
+          "id": "639ad0dd576a",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,buck.build"
+        },
+        {
+          "id": "65a4eb6e7526",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,ogp.me"
+        },
+        {
+          "id": "6df7347db2d0",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,opengraphprotocol.com"
+        },
+        {
+          "id": "71344c97846b",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,recoiljs.org"
+        },
+        {
+          "id": "724d537a35c3",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,flow.dev"
+        },
+        {
+          "id": "728c3237fd10",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,freebasics.net"
+        },
+        {
+          "id": "7ab39ede754a",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,buckbuild.com"
+        },
+        {
+          "id": "7bb051f0b483",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,thefind.com"
+        },
+        {
+          "id": "7dc1ffaae097",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,friendfeed-api.com"
+        },
+        {
+          "id": "7f3ad5c2ecc8",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,hacklang.org"
+        },
+        {
+          "id": "83057d3aac22",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,hhvm.com"
+        },
+        {
+          "id": "922ebcd6c71d",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,makeitopen.com"
+        },
+        {
+          "id": "92b8a78e1893",
+          "source": "blackmatrix7 Discord",
+          "rule": "DOMAIN-SUFFIX,airhorn.solutions"
+        },
+        {
+          "id": "9f20db402510",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,reactjs.com"
+        },
+        {
+          "id": "a436375f1ed9",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,nextstop.com"
+        },
+        {
+          "id": "a5866e031327",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,mcrouter.net"
+        },
+        {
+          "id": "ac369eb9d070",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,i.org"
+        },
+        {
+          "id": "b56371fd0fd4",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,rocksdb.com"
+        },
+        {
+          "id": "b72b63722f18",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,flow.org"
+        },
+        {
+          "id": "bd96ef113ba1",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,flowtype.org"
+        },
+        {
+          "id": "c46731a3344c",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,internet.org"
+        },
+        {
+          "id": "c48be9a11f69",
+          "source": "blackmatrix7 Facebook",
+          "rule": "IP-CIDR,108.168.255.224/32,no-resolve"
+        },
+        {
+          "id": "c923b34a6ed6",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,terragraph.com"
+        },
+        {
+          "id": "cfc70a7e7510",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,pyrobot.org"
+        },
+        {
+          "id": "d7dd65658a4a",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,liverail.tv"
+        },
+        {
+          "id": "da20b4e6fbbe",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,groups.com"
+        },
+        {
+          "id": "dc686eb00ad8",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,friendfeed.com"
+        },
+        {
+          "id": "e011a546d5e7",
+          "source": "blackmatrix7 Facebook",
+          "rule": "IP-CIDR,108.168.177.0/27,no-resolve"
+        },
+        {
+          "id": "e0503ee6d72a",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,sportstream.com"
+        },
+        {
+          "id": "ec00790da4ff",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,botorch.org"
+        },
+        {
+          "id": "f1e96940da6c",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,fasttext.cc"
+        },
+        {
+          "id": "f38e4c1748f3",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,reactjs.org"
+        },
+        {
+          "id": "f473b05583b1",
+          "source": "blackmatrix7 Twitter",
+          "rule": "IP-CIDR,69.195.160.0/19,no-resolve"
+        },
+        {
+          "id": "f4ed0f4bec33",
+          "source": "blackmatrix7 Facebook",
+          "rule": "DOMAIN-SUFFIX,newsfeed.com"
+        }
+      ],
       "source_changed_sample": []
     },
     {
@@ -450,53 +1147,35 @@
     },
     {
       "file": "Spotify.list",
-      "prev_total": 29,
+      "prev_total": 28,
       "curr_total": 28,
       "added_count": 0,
-      "removed_count": 1,
+      "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "8c19017d2809",
-          "source": "blackmatrix7 Spotify",
-          "rule": "PROCESS-NAME,com.spotify.music"
-        }
-      ],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
       "file": "TWMedia.list",
-      "prev_total": 21,
+      "prev_total": 20,
       "curr_total": 20,
       "added_count": 0,
-      "removed_count": 1,
+      "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "c7ea69824750",
-          "source": "SukkaW Stream TW",
-          "rule": "PROCESS-NAME,com.linecorp.linetv"
-        }
-      ],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
       "file": "Telegram.list",
-      "prev_total": 39,
+      "prev_total": 38,
       "curr_total": 38,
       "added_count": 0,
-      "removed_count": 1,
+      "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "b00bf63e31ac",
-          "source": "Manual Rules",
-          "rule": "AND,((PROCESS-NAME,telegram-desktop),(NOT,((OR,((DOMAIN,dns.google),(DOMAIN,dns.google.com),(IP-CIDR,8.8.8.8/32,no-resolve),(IP-CIDR,8.8.4.4/32,no-resolve),(IP-CIDR6,2001:4860:4860::8888/128,no-resolve),(IP-CIDR6,2001:4860:4860::8844/128,no-resolve))))))"
-        }
-      ],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
@@ -512,19 +1191,13 @@
     },
     {
       "file": "USMedia.list",
-      "prev_total": 33,
+      "prev_total": 32,
       "curr_total": 32,
       "added_count": 0,
-      "removed_count": 1,
+      "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "74e63db43f57",
-          "source": "SukkaW Stream US",
-          "rule": "PROCESS-NAME,com.hulu.plus"
-        }
-      ],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {

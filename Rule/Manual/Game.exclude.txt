@@ -102,3 +102,12 @@ IP-CIDR,52.13.42.120/32,no-resolve
 IP-CIDR,52.50.131.212/32,no-resolve
 IP-CIDR,54.207.168.84/32,no-resolve
 IP-CIDR,54.248.64.192/32,no-resolve
+
+# Mainland China AliKunlun CDN host belongs to China/DIRECT.
+DOMAIN,xz.pphimalayanrt.com
+
+# Over-broad generic 3-letter domain and merch stores belong to Global.
+DOMAIN-SUFFIX,dkr.com
+DOMAIN-SUFFIX,blizzardgearstore.com
+DOMAIN-SUFFIX,eastore.com
+DOMAIN-SUFFIX,biowarestore.com

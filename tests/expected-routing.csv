@@ -1556,3 +1556,21 @@ ipfinal.com,Global.list,Global,IPFinal 检测站点显式走 Global
 o207216.ingest.sentry.io,Global.list,Global,共享 Sentry 遥测入口排除出 AI
 o207216.ingest.us.sentry.io,Global.list,Global,共享 Sentry 遥测入口排除出 AI
 geminiweb-pa.clients.example,FINAL,Global,排除宽泛关键词 geminiweb-pa.clients 防误伤
+cdn.llnwd.net,FINAL,Global,Limelight/Edgio 共享 CDN 父域排除出 GlobalMedia 与 Global
+bam.nr-data.net,FINAL,Global,New Relic 共享遥测数据域排除出 GlobalMedia
+mobile-collector.newrelic.com,FINAL,Global,New Relic 共享移动端遥测入口排除出 GlobalMedia
+test.ip6.static.sl-reverse.com,Global.list,Global,SoftLayer IPv6 反向解析父域排除出 SocialMedia（由 Global.list sl-reverse.com 承接）
+69.195.160.1,FINAL,Global,Cloudflare 当前广播网段排除出 SocialMedia
+108.168.176.193,FINAL,Global,IBM SoftLayer 共享机房网段排除出 SocialMedia
+reactjs.org,FINAL,Global,开源文档站点排除出 SocialMedia（Global.exclude 已过滤）改走 FINAL Global
+amazon.jobs,Global.list,Global,招聘站点排除出 GlobalMedia 改走 Global
+eater.com,Global.list,Global,非流媒体美食博客排除出 GlobalMedia 改走 Global
+blizzardgearstore.com,Global.list,Global,周边网店排除出 Game 改走 Global
+here.com,Global.list,Global,HERE 地图非微软资产排除出 Microsoft 改走 Global
+dkr.com,Global.list,Global,通用三字母商业域排除出 Game 改走 Global
+biying.com,China.list,DIRECT,中国内地必应域名由 Microsoft 移回直连
+renlifang.com,China.list,DIRECT,人立方中国直连域名由 Microsoft 移回直连
+unity3dcloud.cn,China.list,DIRECT,Azure China 上海区域名由 Microsoft 移回直连
+cegid-cloud.cn,China.list,DIRECT,Azure China .cn 域名由 Microsoft 移回直连
+playfabcn.com,China.list,DIRECT,PlayFab 中国区域名由 Microsoft 移回直连
+xz.pphimalayanrt.com,China.list,DIRECT,国内阿里云 CDN 下载主机由 Game 移回直连
