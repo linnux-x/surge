@@ -9,3 +9,37 @@ DOMAIN-SUFFIX,mirror.nforce.com
 # Keep ordinary websites and the WiFiman Desktop installer out of Speedtest.
 DOMAIN,stealth.net
 DOMAIN-SUFFIX,wifiman.com
+
+# Mainland China ISP speedtest domain handled in Speedtest_China.list.
+DOMAIN,speedtest.jsinfo.net
+DOMAIN-SUFFIX,speedtest.jsinfo.net
+
+# WiFiman legacy endpoints resolving to TEST-NET-1 / NXDOMAIN.
+DOMAIN,wifiman.ubncloud.com
+DOMAIN-SUFFIX,wifiman.ubncloud.com
+DOMAIN,wifiman-stability-test.ubncloud.com
+DOMAIN-SUFFIX,wifiman-stability-test.ubncloud.com
+
+# Dead upstream speedtest domains (NXDOMAIN).
+DOMAIN,speed.misaka.one
+DOMAIN-SUFFIX,speed.misaka.one
+DOMAIN,speed.pfm.gg
+DOMAIN-SUFFIX,speed.pfm.gg
+DOMAIN,speedtest.exetel.com.au
+DOMAIN-SUFFIX,speedtest.exetel.com.au
+DOMAIN,speedtest.seattle.wa.limewave.net
+DOMAIN-SUFFIX,speedtest.seattle.wa.limewave.net
+DOMAIN,speedtest.comnet.com.tr
+DOMAIN-SUFFIX,speedtest.comnet.com.tr
+DOMAIN,ookla.rcp.net
+DOMAIN-SUFFIX,ookla.rcp.net
+DOMAIN,ookla.ddnsgeek.com
+DOMAIN-SUFFIX,ookla.ddnsgeek.com
+DOMAIN,speedtest.mire.sfr.net
+DOMAIN-SUFFIX,speedtest.mire.sfr.net
+DOMAIN,speedtest.fiberfirst.com
+DOMAIN-SUFFIX,speedtest.fiberfirst.com
+DOMAIN,speedtest.bug.pw
+DOMAIN-SUFFIX,speedtest.bug.pw
+DOMAIN,ookla.enventis.net
+DOMAIN-SUFFIX,ookla.enventis.net

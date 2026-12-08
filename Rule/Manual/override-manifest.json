@@ -212,9 +212,14 @@
       "reason": "FAST.com 与 Netflix 共享数据节点",
       "destination": "Netflix.list → Netflix"
     },
+    "Speedtest_China.exclude.txt": {
+      "action": "exclude",
+      "reason": "清理上游失效、SERVFAIL 与内网不可达大陆测速节点",
+      "destination": "China.list、Speedtest.list 或 FINAL"
+    },
     "Speedtest_China.txt": {
       "action": "include",
-      "reason": "补充实测的大陆测速 API",
+      "reason": "补充大陆测速主域与本地运营商测速节点",
       "destination": "Speedtest_China.list → DIRECT"
     },
     "PayPal.txt": {
@@ -5715,11 +5720,12 @@
     },
     {
       "source_file": "Speedtest.txt",
-      "rule": "DOMAIN,speedtest.ubncloud.com",
-      "reason": "WiFiman 官方前端调用的测速节点服务",
+      "rule": "DOMAIN-SUFFIX,librespeed.org",
+      "reason": "LibreSpeed 官方前端与测速后端统一归入 Speedtest（并收敛上游 backend.librespeed.org）",
       "destination": "Speedtest.list → Speedtest",
       "route_tests": [
-        "speedtest.ubncloud.com"
+        "librespeed.org",
+        "backend.librespeed.org"
       ]
     },
     {
@@ -5773,11 +5779,23 @@
     },
     {
       "source_file": "Speedtest_China.txt",
-      "rule": "DOMAIN,api-v3.speedtest.cn",
-      "reason": "iPhone Ponte 实测的大陆测速 API",
+      "rule": "DOMAIN-SUFFIX,speedtest.cn",
+      "reason": "SpeedTest.cn 网页、API 及区域测速节点统一直连（并收敛上游 node-*.speedtest.cn）",
       "destination": "Speedtest_China.list → DIRECT",
       "route_tests": [
-        "api-v3.speedtest.cn"
+        "api-v3.speedtest.cn",
+        "www.speedtest.cn",
+        "speedtest.cn"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.txt",
+      "rule": "DOMAIN-SUFFIX,speedtest.jsinfo.net",
+      "reason": "将误落入海外测速组的江苏电信测速域划归大陆直连测速",
+      "destination": "Speedtest_China.list → DIRECT",
+      "route_tests": [
+        "speedtest.jsinfo.net",
+        "wuxi.speedtest.jsinfo.net"
       ]
     },
     {
@@ -14201,6 +14219,529 @@
       "destination": "FINAL → Global",
       "route_tests": [
         "oystermercury.top"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN,speedtest.jsinfo.net",
+      "reason": "江苏电信测速域不应留在海外测速组，移交 Speedtest_China.list",
+      "destination": "Speedtest_China.list → DIRECT",
+      "route_tests": [
+        "speedtest.jsinfo.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,speedtest.jsinfo.net",
+      "reason": "江苏电信测速域及其地市节点移交 Speedtest_China.list",
+      "destination": "Speedtest_China.list → DIRECT",
+      "route_tests": [
+        "speedtest.jsinfo.net",
+        "wuxi.speedtest.jsinfo.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN,wifiman.ubncloud.com",
+      "reason": "解析至 TEST-NET-1 保留段的已失效 WiFiman 测速域移出 Speedtest",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "wifiman.ubncloud.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,wifiman.ubncloud.com",
+      "reason": "解析至 TEST-NET-1 保留段的已失效 WiFiman 测速域移出 Speedtest",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "wifiman.ubncloud.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN,wifiman-stability-test.ubncloud.com",
+      "reason": "NXDOMAIN 已失效 WiFiman 稳定性测试域移出 Speedtest",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "wifiman-stability-test.ubncloud.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,wifiman-stability-test.ubncloud.com",
+      "reason": "NXDOMAIN 已失效 WiFiman 稳定性测试域移出 Speedtest",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "wifiman-stability-test.ubncloud.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN,speed.misaka.one",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "speed.misaka.one"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,speed.misaka.one",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "speed.misaka.one"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN,speed.pfm.gg",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "speed.pfm.gg"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,speed.pfm.gg",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "speed.pfm.gg"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN,speedtest.exetel.com.au",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "speedtest.exetel.com.au"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,speedtest.exetel.com.au",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "speedtest.exetel.com.au"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN,speedtest.seattle.wa.limewave.net",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "speedtest.seattle.wa.limewave.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,speedtest.seattle.wa.limewave.net",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "speedtest.seattle.wa.limewave.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN,speedtest.comnet.com.tr",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "speedtest.comnet.com.tr"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,speedtest.comnet.com.tr",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "speedtest.comnet.com.tr"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN,ookla.rcp.net",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "ookla.rcp.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,ookla.rcp.net",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "ookla.rcp.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN,ookla.ddnsgeek.com",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "ookla.ddnsgeek.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,ookla.ddnsgeek.com",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "ookla.ddnsgeek.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN,speedtest.mire.sfr.net",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "speedtest.mire.sfr.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,speedtest.mire.sfr.net",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "speedtest.mire.sfr.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN,speedtest.fiberfirst.com",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "speedtest.fiberfirst.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,speedtest.fiberfirst.com",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "speedtest.fiberfirst.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN,speedtest.bug.pw",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "speedtest.bug.pw"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,speedtest.bug.pw",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "speedtest.bug.pw"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN,ookla.enventis.net",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "ookla.enventis.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,ookla.enventis.net",
+      "reason": "NXDOMAIN 已失效上游测速域名清理出 Speedtest",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "ookla.enventis.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN,5g.shunicomtest.com",
+      "reason": "NXDOMAIN 已失效大陆测速节点清理出 Speedtest_China",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "5g.shunicomtest.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,5g.shunicomtest.com",
+      "reason": "NXDOMAIN 已失效大陆测速节点清理出 Speedtest_China",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "5g.shunicomtest.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN,5g.shunicomtest.com.prod.hosts.ooklaserver.net",
+      "reason": "已失效大陆 Ookla 别名移出直连列表（回落 Speedtest ooklaserver.net）",
+      "destination": "Speedtest.list → Speedtest",
+      "route_tests": [
+        "5g.shunicomtest.com.prod.hosts.ooklaserver.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,5g.shunicomtest.com.prod.hosts.ooklaserver.net",
+      "reason": "已失效大陆 Ookla 别名移出直连列表（回落 Speedtest ooklaserver.net）",
+      "destination": "Speedtest.list → Speedtest",
+      "route_tests": [
+        "5g.shunicomtest.com.prod.hosts.ooklaserver.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN,mobile.shunicomtest.com",
+      "reason": "NXDOMAIN 已失效大陆测速节点清理出 Speedtest_China",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "mobile.shunicomtest.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,mobile.shunicomtest.com",
+      "reason": "NXDOMAIN 已失效大陆测速节点清理出 Speedtest_China",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "mobile.shunicomtest.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN,mobile.shunicomtest.com.prod.hosts.ooklaserver.net",
+      "reason": "已失效大陆 Ookla 别名移出直连列表（回落 Speedtest ooklaserver.net）",
+      "destination": "Speedtest.list → Speedtest",
+      "route_tests": [
+        "mobile.shunicomtest.com.prod.hosts.ooklaserver.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,mobile.shunicomtest.com.prod.hosts.ooklaserver.net",
+      "reason": "已失效大陆 Ookla 别名移出直连列表（回落 Speedtest ooklaserver.net）",
+      "destination": "Speedtest.list → Speedtest",
+      "route_tests": [
+        "mobile.shunicomtest.com.prod.hosts.ooklaserver.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN,cuscspeed.169ol.com",
+      "reason": "仅解析 30.250.* 内网段的大陆测速节点移出专属列表，交回 China.list",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "cuscspeed.169ol.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,cuscspeed.169ol.com",
+      "reason": "仅解析 30.250.* 内网段的大陆测速节点移出专属列表，交回 China.list",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "cuscspeed.169ol.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN,cuscspeed.169ol.com.prod.hosts.ooklaserver.net",
+      "reason": "内网不可达大陆 Ookla 别名移出直连列表（回落 Speedtest ooklaserver.net）",
+      "destination": "Speedtest.list → Speedtest",
+      "route_tests": [
+        "cuscspeed.169ol.com.prod.hosts.ooklaserver.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,cuscspeed.169ol.com.prod.hosts.ooklaserver.net",
+      "reason": "内网不可达大陆 Ookla 别名移出直连列表（回落 Speedtest ooklaserver.net）",
+      "destination": "Speedtest.list → Speedtest",
+      "route_tests": [
+        "cuscspeed.169ol.com.prod.hosts.ooklaserver.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN,mycuspeed.169ol.com",
+      "reason": "SERVFAIL/失效大陆测速节点移出专属列表，交回 China.list",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "mycuspeed.169ol.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,mycuspeed.169ol.com",
+      "reason": "SERVFAIL/失效大陆测速节点移出专属列表，交回 China.list",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "mycuspeed.169ol.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN,mycuspeed.169ol.com.prod.hosts.ooklaserver.net",
+      "reason": "失效大陆 Ookla 别名移出直连列表（回落 Speedtest ooklaserver.net）",
+      "destination": "Speedtest.list → Speedtest",
+      "route_tests": [
+        "mycuspeed.169ol.com.prod.hosts.ooklaserver.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,mycuspeed.169ol.com.prod.hosts.ooklaserver.net",
+      "reason": "失效大陆 Ookla 别名移出直连列表（回落 Speedtest ooklaserver.net）",
+      "destination": "Speedtest.list → Speedtest",
+      "route_tests": [
+        "mycuspeed.169ol.com.prod.hosts.ooklaserver.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN,hntelecom5g.cn",
+      "reason": "NXDOMAIN 已失效大陆测速节点移出专属列表，交回 China.list",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "hntelecom5g.cn"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,hntelecom5g.cn",
+      "reason": "NXDOMAIN 已失效大陆测速节点移出专属列表，交回 China.list",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "hntelecom5g.cn"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN,server-24447.prod.hosts.ooklaserver.net",
+      "reason": "失效大陆 Ookla 别名移出直连列表（回落 Speedtest ooklaserver.net）",
+      "destination": "Speedtest.list → Speedtest",
+      "route_tests": [
+        "server-24447.prod.hosts.ooklaserver.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,server-24447.prod.hosts.ooklaserver.net",
+      "reason": "失效大陆 Ookla 别名移出直连列表（回落 Speedtest ooklaserver.net）",
+      "destination": "Speedtest.list → Speedtest",
+      "route_tests": [
+        "server-24447.prod.hosts.ooklaserver.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN,speedtest.139play.com",
+      "reason": "NXDOMAIN 已失效大陆测速节点移出专属列表，交回 China.list",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "speedtest.139play.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,speedtest.139play.com",
+      "reason": "NXDOMAIN 已失效大陆测速节点移出专属列表，交回 China.list",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "speedtest.139play.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN,speedtest.139play.com.prod.hosts.ooklaserver.net",
+      "reason": "失效大陆 Ookla 别名移出直连列表（回落 Speedtest ooklaserver.net）",
+      "destination": "Speedtest.list → Speedtest",
+      "route_tests": [
+        "speedtest.139play.com.prod.hosts.ooklaserver.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,speedtest.139play.com.prod.hosts.ooklaserver.net",
+      "reason": "失效大陆 Ookla 别名移出直连列表（回落 Speedtest ooklaserver.net）",
+      "destination": "Speedtest.list → Speedtest",
+      "route_tests": [
+        "speedtest.139play.com.prod.hosts.ooklaserver.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN,speedtest1.sc.chinamobile.com",
+      "reason": "SERVFAIL 失效四川移动测速节点移出专属列表，交回 China.list",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "speedtest1.sc.chinamobile.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,speedtest1.sc.chinamobile.com",
+      "reason": "SERVFAIL 失效四川移动测速节点移出专属列表，交回 China.list",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "speedtest1.sc.chinamobile.com"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN,speedtest.wasu.cn",
+      "reason": "NXDOMAIN 已失效华数测速节点移出专属列表，交回 China.list",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "speedtest.wasu.cn"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,speedtest.wasu.cn",
+      "reason": "NXDOMAIN 已失效华数测速节点移出专属列表，交回 China.list",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "speedtest.wasu.cn"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN,speedtest.wasu.cn.prod.hosts.ooklaserver.net",
+      "reason": "失效大陆 Ookla 别名移出直连列表（回落 Speedtest ooklaserver.net）",
+      "destination": "Speedtest.list → Speedtest",
+      "route_tests": [
+        "speedtest.wasu.cn.prod.hosts.ooklaserver.net"
+      ]
+    },
+    {
+      "source_file": "Speedtest_China.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,speedtest.wasu.cn.prod.hosts.ooklaserver.net",
+      "reason": "失效大陆 Ookla 别名移出直连列表（回落 Speedtest ooklaserver.net）",
+      "destination": "Speedtest.list → Speedtest",
+      "route_tests": [
+        "speedtest.wasu.cn.prod.hosts.ooklaserver.net"
       ]
     }
   ]

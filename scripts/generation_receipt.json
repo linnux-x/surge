@@ -267,22 +267,23 @@
     },
     {
       "file": "Speedtest.list",
-      "rules": 126,
+      "rules": 111,
       "types": {
         "AND": 2,
-        "DOMAIN": 13,
-        "DOMAIN-SUFFIX": 111
+        "DOMAIN": 12,
+        "DOMAIN-SUFFIX": 97
       },
-      "sha256": "a12defb1b0e661c48dfb87c8042ba689c0f045cc71cda1c82b901d18258d4bf2"
+      "sha256": "e5cddab4a50bcaf8ce931eec9ab625adba4bc7e4c1912e317c5c281a03419cc6"
     },
     {
       "file": "Speedtest_China.list",
-      "rules": 54,
+      "rules": 23,
       "types": {
-        "DOMAIN": 53,
+        "DOMAIN": 20,
+        "DOMAIN-SUFFIX": 2,
         "IP-CIDR": 1
       },
-      "sha256": "68ba5ce3f295326164910d71ce500e1afd85f2137e39df7b12a20ab9ddb4e5ce"
+      "sha256": "b17222632ea8791c612af735105044c0d871b5f9066b1ef72da1246c47a60b7b"
     },
     {
       "file": "Spotify.list",
@@ -355,12 +356,12 @@
       "sha256": "978ca938676b434955d6775ac43d0cf055b2ba30b87f55b4eec4f229b2d8511b"
     }
   ],
-  "total_rules": 150059,
+  "total_rules": 150013,
   "rule_types": {
     "AND": 10,
-    "DOMAIN": 1088,
+    "DOMAIN": 1054,
     "DOMAIN-KEYWORD": 1,
-    "DOMAIN-SUFFIX": 142438,
+    "DOMAIN-SUFFIX": 142426,
     "DOMAIN-WILDCARD": 20,
     "IP-ASN": 6,
     "IP-CIDR": 5199,
@@ -369,7 +370,7 @@
   },
   "source_attribution": {
     "Loyalsoldier China CIDR": 5402,
-    "Manual Rules": 870,
+    "Manual Rules": 871,
     "OpenAI ChatGPT Voice": 843,
     "Rabbit-Spec AIGC": 224,
     "Rabbit-Spec China": 2447,
@@ -381,7 +382,7 @@
     "SukkaW Domestic": 693,
     "SukkaW Game Download": 46,
     "SukkaW Microsoft CDN": 51,
-    "SukkaW Speedtest": 120,
+    "SukkaW Speedtest": 105,
     "SukkaW Speedtest Servers China": 1,
     "SukkaW Stream": 40,
     "SukkaW Stream HK": 20,
@@ -407,7 +408,7 @@
     "blackmatrix7 Twitter": 26,
     "blackmatrix7 WeChat": 24,
     "blackmatrix7 YouTube": 174,
-    "spiritLHLS Speedtest.cn China": 52
+    "spiritLHLS Speedtest.cn China": 20
   },
   "manifest_files": 36,
   "manifests_sha256": {
@@ -438,8 +439,8 @@
     "Netflix.manifest": "9a09609ec615a6e9c8c259ddd93447eba58011e7bd95b8748905e455ba26959c",
     "PayPal.manifest": "95f1f07b215811a3f5591caf6eade7864a70f4b0ba5dbd5c0df21c6280084fa5",
     "SocialMedia.manifest": "00443f68d67b859289f70a50924f594551885dcba9f47c0ca6a6580bcd40e2f3",
-    "Speedtest.manifest": "401bf4fa9e80f74be46e3b8363726652ef6b4012515601d187cadcbe672e7df2",
-    "Speedtest_China.manifest": "26bf7708baef377ca19673c95f5f07b8854de196273d1c2ae37c81dd10107bfe",
+    "Speedtest.manifest": "752ce6ae9986bc9d1f177f29e15517cd2995391cdaf7a130e4344b9031720a57",
+    "Speedtest_China.manifest": "ba7aa9dd60cb11a2defba5fe34bfe041e51575f47de4381caf0ae1c8292b30d3",
     "Spotify.manifest": "862bc9387b6205cb62d16ac211a14120fa0cbd953aca7fb764de20aa3b41a6ec",
     "TWMedia.manifest": "2461b8433c67ae17845e24cbd4b1ba8581642fb5f9478f21e56611f3782e6bd9",
     "Telegram.manifest": "183a33cf8e1148efc126086ffa45ba6b0f9c16686138339d5dfeef64d0e6706d",
@@ -449,10 +450,10 @@
     "YouTube.manifest": "5693c5ad6b9a17c96419bd4630fa244295c15b35671d24269279db1b01ae74bc"
   },
   "sources_sha256": "da0e4d945b7fa08c7bf90dbf8ef8c23506b433a70971db482229f8cc630125cc",
-  "override_manifest_sha256": "204724a1428299706dcece021926d62463716eb433d28bd8af854452a6407189",
+  "override_manifest_sha256": "915aa8570647e419d1d3e3d36423fc2dca5bb615701403459edfd2fbf2830690",
   "diff_summary": {
-    "total_added": 15,
-    "total_removed": 14,
+    "total_added": 3,
+    "total_removed": 49,
     "total_source_changed": 0
   }
 }

@@ -1,49 +1,18 @@
 {
-  "generated_at": "2026-12-08T21:15:01.351950",
-  "total_added": 15,
-  "total_removed": 14,
+  "generated_at": "2026-12-08T21:37:17.197209",
+  "total_added": 3,
+  "total_removed": 49,
   "total_source_changed": 0,
   "diffs": [
     {
       "file": "AI.list",
-      "prev_total": 423,
+      "prev_total": 417,
       "curr_total": 417,
       "added_count": 0,
-      "removed_count": 6,
+      "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "10a5cafc7cf6",
-          "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN-SUFFIX,starling.zijieapi.com"
-        },
-        {
-          "id": "3eba7e5ecf3d",
-          "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN,gateway.bingviz.microsoftapp.net"
-        },
-        {
-          "id": "58b7a5b7d6fe",
-          "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN-SUFFIX,edgeservices.bing.com"
-        },
-        {
-          "id": "659d472b6743",
-          "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN-SUFFIX,abtestvm-sg.bytedance.com"
-        },
-        {
-          "id": "95aef813a956",
-          "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN-SUFFIX,oystermercury.top"
-        },
-        {
-          "id": "ae5c52a2a441",
-          "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io"
-        }
-      ],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
@@ -92,19 +61,13 @@
     },
     {
       "file": "Apple_AI.list",
-      "prev_total": 19,
+      "prev_total": 18,
       "curr_total": 18,
       "added_count": 0,
-      "removed_count": 1,
+      "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "447c143ab992",
-          "source": "RocM301 Apple-AI",
-          "rule": "DOMAIN,mask-t.apple-dns.net"
-        }
-      ],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
@@ -175,125 +138,13 @@
     },
     {
       "file": "Claude.list",
-      "prev_total": 20,
+      "prev_total": 28,
       "curr_total": 28,
-      "added_count": 15,
-      "removed_count": 7,
+      "added_count": 0,
+      "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [
-        {
-          "id": "0f160f7335e0",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,claude.dev"
-        },
-        {
-          "id": "4b3491a1725d",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,ant.dev"
-        },
-        {
-          "id": "6f1edbdba9e4",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,mcpservertest.online"
-        },
-        {
-          "id": "7490702e4d65",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,muthos.com"
-        },
-        {
-          "id": "9464ee13b59d",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,chatbotclaude.com"
-        },
-        {
-          "id": "9e49db6e06dc",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,anthropic.team"
-        },
-        {
-          "id": "9e938dc5c9c2",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,antspace.dev"
-        },
-        {
-          "id": "b849525a4e78",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,claudeacademy.com"
-        },
-        {
-          "id": "b85332a07b99",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,lcicollections.org"
-        },
-        {
-          "id": "bde927d4d8f4",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,claude.site"
-        },
-        {
-          "id": "d37d92eaaf15",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,claudepages.dev"
-        },
-        {
-          "id": "e5a203127750",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,claude.new"
-        },
-        {
-          "id": "ec8dcbe65712",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,claudestudio.com"
-        },
-        {
-          "id": "f08b16d6a05b",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,lcicat.org"
-        },
-        {
-          "id": "ff617e0c086a",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,sillylittleguy.org"
-        }
-      ],
-      "removed_sample": [
-        {
-          "id": "17ed196cec02",
-          "source": "Manual Rules",
-          "rule": "DOMAIN,claude.new"
-        },
-        {
-          "id": "391d402853fb",
-          "source": "Manual Rules",
-          "rule": "DOMAIN,claude.site"
-        },
-        {
-          "id": "68aa8ae76307",
-          "source": "Manual Rules",
-          "rule": "DOMAIN,www.claude.new"
-        },
-        {
-          "id": "783c8c8ed09b",
-          "source": "Manual Rules",
-          "rule": "DOMAIN,www.claudeacademy.com"
-        },
-        {
-          "id": "aad2bbc989a4",
-          "source": "Manual Rules",
-          "rule": "DOMAIN,claudeacademy.com"
-        },
-        {
-          "id": "d11c097d9e3a",
-          "source": "Manual Rules",
-          "rule": "DOMAIN,www.claude.dev"
-        },
-        {
-          "id": "e6680e1bca06",
-          "source": "Manual Rules",
-          "rule": "DOMAIN,claude.dev"
-        }
-      ],
+      "added_sample": [],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
@@ -453,23 +304,287 @@
     {
       "file": "Speedtest.list",
       "prev_total": 126,
-      "curr_total": 126,
-      "added_count": 0,
-      "removed_count": 0,
+      "curr_total": 111,
+      "added_count": 1,
+      "removed_count": 16,
       "source_changed_count": 0,
-      "added_sample": [],
-      "removed_sample": [],
+      "added_sample": [
+        {
+          "id": "239537921e03",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,librespeed.org"
+        }
+      ],
+      "removed_sample": [
+        {
+          "id": "153aea64829f",
+          "source": "SukkaW Speedtest",
+          "rule": "DOMAIN-SUFFIX,speedtest.seattle.wa.limewave.net"
+        },
+        {
+          "id": "189c00cb5725",
+          "source": "SukkaW Speedtest",
+          "rule": "DOMAIN-SUFFIX,speedtest.exetel.com.au"
+        },
+        {
+          "id": "25dd8a8caa8c",
+          "source": "SukkaW Speedtest",
+          "rule": "DOMAIN-SUFFIX,ookla.rcp.net"
+        },
+        {
+          "id": "2f59b7b8b0f8",
+          "source": "SukkaW Speedtest",
+          "rule": "DOMAIN-SUFFIX,speed.pfm.gg"
+        },
+        {
+          "id": "50169da84edb",
+          "source": "SukkaW Speedtest",
+          "rule": "DOMAIN-SUFFIX,ookla.enventis.net"
+        },
+        {
+          "id": "53967d54c020",
+          "source": "SukkaW Speedtest",
+          "rule": "DOMAIN-SUFFIX,ookla.ddnsgeek.com"
+        },
+        {
+          "id": "6bfde86bde1c",
+          "source": "SukkaW Speedtest",
+          "rule": "DOMAIN-SUFFIX,speedtest.fiberfirst.com"
+        },
+        {
+          "id": "6d917a7f2a5a",
+          "source": "SukkaW Speedtest",
+          "rule": "DOMAIN-SUFFIX,speedtest.mire.sfr.net"
+        },
+        {
+          "id": "6eb044404072",
+          "source": "SukkaW Speedtest",
+          "rule": "DOMAIN-SUFFIX,wifiman.ubncloud.com"
+        },
+        {
+          "id": "7be4e01c3ede",
+          "source": "SukkaW Speedtest",
+          "rule": "DOMAIN-SUFFIX,speedtest.comnet.com.tr"
+        },
+        {
+          "id": "98a638095635",
+          "source": "SukkaW Speedtest",
+          "rule": "DOMAIN-SUFFIX,speedtest.jsinfo.net"
+        },
+        {
+          "id": "a176c7a874aa",
+          "source": "SukkaW Speedtest",
+          "rule": "DOMAIN-SUFFIX,speed.misaka.one"
+        },
+        {
+          "id": "a80e7d0edd8d",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,speedtest.ubncloud.com"
+        },
+        {
+          "id": "c938f8f0397b",
+          "source": "SukkaW Speedtest",
+          "rule": "DOMAIN-SUFFIX,speedtest.bug.pw"
+        },
+        {
+          "id": "cc0fd7d1ffd0",
+          "source": "SukkaW Speedtest",
+          "rule": "DOMAIN-SUFFIX,backend.librespeed.org"
+        },
+        {
+          "id": "f13cddc7e6f4",
+          "source": "SukkaW Speedtest",
+          "rule": "DOMAIN-SUFFIX,wifiman-stability-test.ubncloud.com"
+        }
+      ],
       "source_changed_sample": []
     },
     {
       "file": "Speedtest_China.list",
       "prev_total": 54,
-      "curr_total": 54,
-      "added_count": 0,
-      "removed_count": 0,
+      "curr_total": 23,
+      "added_count": 2,
+      "removed_count": 33,
       "source_changed_count": 0,
-      "added_sample": [],
-      "removed_sample": [],
+      "added_sample": [
+        {
+          "id": "6f1aa2d2feca",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,speedtest.cn"
+        },
+        {
+          "id": "98a638095635",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,speedtest.jsinfo.net"
+        }
+      ],
+      "removed_sample": [
+        {
+          "id": "03c332ea912e",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,hntelecom5g.cn"
+        },
+        {
+          "id": "086cc36aa9f2",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,node-111-42-93-105.speedtest.cn"
+        },
+        {
+          "id": "092a4af8228a",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,node-36-250-1-90.speedtest.cn"
+        },
+        {
+          "id": "0e7c354d31d4",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,5gzhenjiang.speedtest.jsinfo.net"
+        },
+        {
+          "id": "1c4875cd4531",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,node-117-91-186-195.speedtest.cn"
+        },
+        {
+          "id": "2169382ac82b",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,5gnanjing.speedtest.jsinfo.net"
+        },
+        {
+          "id": "2e68fbbe8e64",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,node-59-175-206-86.speedtest.cn"
+        },
+        {
+          "id": "3630d979c1da",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,5g.shunicomtest.com"
+        },
+        {
+          "id": "5eca432e04e5",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,node-124-93-198-18.speedtest.cn"
+        },
+        {
+          "id": "6499e515c1ef",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,mycuspeed.169ol.com.prod.hosts.ooklaserver.net"
+        },
+        {
+          "id": "64c1b816ac71",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,cuscspeed.169ol.com.prod.hosts.ooklaserver.net"
+        },
+        {
+          "id": "696287a8d603",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,api-v3.speedtest.cn"
+        },
+        {
+          "id": "6f832cf23eea",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,node-124-160-78-98.speedtest.cn"
+        },
+        {
+          "id": "710a5bc9b638",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,node-218-25-6-190.speedtest.cn"
+        },
+        {
+          "id": "746e23e8e38b",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,speedtest1.sc.chinamobile.com"
+        },
+        {
+          "id": "7f3b7ad95b44",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,node-219-150-218-123.speedtest.cn"
+        },
+        {
+          "id": "85cf4365bb31",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,speedtest.139play.com.prod.hosts.ooklaserver.net"
+        },
+        {
+          "id": "9e2851881166",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,5g.shunicomtest.com.prod.hosts.ooklaserver.net"
+        },
+        {
+          "id": "9ea5ef1c36ad",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,cuscspeed.169ol.com"
+        },
+        {
+          "id": "a0e566f5b772",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,node-221-10-136-162.speedtest.cn"
+        },
+        {
+          "id": "a43cdecdb1d7",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,node-218-26-162-114.speedtest.cn"
+        },
+        {
+          "id": "a49ce3061f6a",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,node-58-49-35-34.speedtest.cn"
+        },
+        {
+          "id": "a56abd2818dd",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,server-24447.prod.hosts.ooklaserver.net"
+        },
+        {
+          "id": "b9cdd91e91f9",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,4gsuzhou1.speedtest.jsinfo.net"
+        },
+        {
+          "id": "d127b9b40bd5",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,node-111-42-93-106.speedtest.cn"
+        },
+        {
+          "id": "db29e140a9c7",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,node-125-76-88-10.speedtest.cn"
+        },
+        {
+          "id": "dd34e8933156",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,node-112-45-112-83.speedtest.cn"
+        },
+        {
+          "id": "e259bbb7c5b5",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,mycuspeed.169ol.com"
+        },
+        {
+          "id": "ee1420ab9d32",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,speedtest.wasu.cn.prod.hosts.ooklaserver.net"
+        },
+        {
+          "id": "f153e08b4850",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,mobile.shunicomtest.com"
+        },
+        {
+          "id": "f5a2ed9ad227",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,mobile.shunicomtest.com.prod.hosts.ooklaserver.net"
+        },
+        {
+          "id": "f8b1912c43ab",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,speedtest.139play.com"
+        },
+        {
+          "id": "fd2ff637de13",
+          "source": "spiritLHLS Speedtest.cn China",
+          "rule": "DOMAIN,speedtest.wasu.cn"
+        }
+      ],
       "source_changed_sample": []
     },
     {
