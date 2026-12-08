@@ -3779,92 +3779,10 @@
     {
       "source_file": "Download.exclude.txt",
       "rule": "DOMAIN,release-assets.githubusercontent.com",
-      "reason": "GitHub release 下载按仓库策略归 CDN；Download.list 排在 CDN.list 之前会抢先命中。Download 组默认 DIRECT，该主机直连实测仅数十 KB/s 或被重置，移出后交给代理规则承接",
+      "reason": "GitHub release 下载按仓库策略归 CDN；Download.list 排在 CDN.list 之前会抢先命中，移出后交由 CDN 承接",
       "destination": "CDN.list → CDN",
       "route_tests": [
         "release-assets.githubusercontent.com"
-      ]
-    },
-    {
-      "source_file": "Download.exclude.txt",
-      "rule": "DOMAIN,objects.githubusercontent.com",
-      "reason": "Download 组默认 DIRECT，该主机直连实测仅数十 KB/s 或被重置，移出后交给代理规则承接",
-      "destination": "Global.list → Global",
-      "route_tests": [
-        "objects.githubusercontent.com"
-      ]
-    },
-    {
-      "source_file": "Download.exclude.txt",
-      "rule": "DOMAIN,pkg-containers.githubusercontent.com",
-      "reason": "Download 组默认 DIRECT，该主机直连实测仅数十 KB/s 或被重置，移出后交给代理规则承接",
-      "destination": "Global.list → Global",
-      "route_tests": [
-        "pkg-containers.githubusercontent.com"
-      ]
-    },
-    {
-      "source_file": "Download.exclude.txt",
-      "rule": "DOMAIN,codeload.github.com",
-      "reason": "Download 组默认 DIRECT，该主机直连实测仅数十 KB/s 或被重置，移出后交给代理规则承接",
-      "destination": "Global.list → Global",
-      "route_tests": [
-        "codeload.github.com"
-      ]
-    },
-    {
-      "source_file": "Download.exclude.txt",
-      "rule": "DOMAIN-SUFFIX,ghcr.io",
-      "reason": "Download 组默认 DIRECT，该主机直连实测仅数十 KB/s 或被重置，移出后交给代理规则承接",
-      "destination": "Global.list → Global",
-      "route_tests": [
-        "ghcr.io",
-        "pkg.ghcr.io"
-      ]
-    },
-    {
-      "source_file": "Download.exclude.txt",
-      "rule": "DOMAIN,registry-1.docker.io",
-      "reason": "Download 组默认 DIRECT，该主机直连实测仅数十 KB/s 或被重置，移出后交给代理规则承接",
-      "destination": "FINAL → Global",
-      "route_tests": [
-        "registry-1.docker.io"
-      ]
-    },
-    {
-      "source_file": "Download.exclude.txt",
-      "rule": "DOMAIN-SUFFIX,cloudflare.docker.com",
-      "reason": "Download 组默认 DIRECT，该主机直连实测仅数十 KB/s 或被重置，移出后交给代理规则承接",
-      "destination": "Global.list → Global",
-      "route_tests": [
-        "production.cloudflare.docker.com"
-      ]
-    },
-    {
-      "source_file": "Download.exclude.txt",
-      "rule": "DOMAIN-SUFFIX,fastly.docker.com",
-      "reason": "Download 组默认 DIRECT，该主机直连实测仅数十 KB/s 或被重置，移出后交给代理规则承接",
-      "destination": "Global.list → Global",
-      "route_tests": [
-        "fastly.docker.com"
-      ]
-    },
-    {
-      "source_file": "Download.exclude.txt",
-      "rule": "DOMAIN-SUFFIX,pypi.org",
-      "reason": "Download 组默认 DIRECT，HA 虚拟机（经 Surge 网关）安装集成依赖时直连下载停在 0 B/s；移出后回到 Global.list",
-      "destination": "Global.list → Global",
-      "route_tests": [
-        "pypi.org"
-      ]
-    },
-    {
-      "source_file": "Download.exclude.txt",
-      "rule": "DOMAIN-SUFFIX,pythonhosted.org",
-      "reason": "Download 组默认 DIRECT，HA 虚拟机（经 Surge 网关）安装集成依赖时直连下载停在 0 B/s；移出后回到 Global.list",
-      "destination": "Global.list → Global",
-      "route_tests": [
-        "files.pythonhosted.org"
       ]
     },
     {
@@ -5752,7 +5670,7 @@
       "source_file": "Speedtest.exclude.txt",
       "rule": "DOMAIN,mirror.nforce.com",
       "reason": "NFOrce 软件镜像和测速使用不同出口",
-      "destination": "Global.list → Global",
+      "destination": "Download.list → Download",
       "route_tests": [
         "mirror.nforce.com",
         "https://mirror.nforce.com/pub/"
@@ -5762,30 +5680,10 @@
       "source_file": "Speedtest.exclude.txt",
       "rule": "DOMAIN-SUFFIX,mirror.nforce.com",
       "reason": "NFOrce 软件镜像和测速使用不同出口",
-      "destination": "Global.list → Global",
+      "destination": "Download.list → Download",
       "route_tests": [
         "mirror.nforce.com",
         "https://mirror.nforce.com/pub/"
-      ]
-    },
-    {
-      "source_file": "Download.exclude.txt",
-      "rule": "DOMAIN,mirror.nforce.com",
-      "reason": "Mac 实测 Download 直连超时，经 Global 返回 200",
-      "destination": "Global.list → Global",
-      "route_tests": [
-        "mirror.nforce.com",
-        "https://mirror.nforce.com/pub/"
-      ]
-    },
-    {
-      "source_file": "Global.txt",
-      "rule": "DOMAIN,mirror.nforce.com",
-      "reason": "保持 NFOrce 软件镜像可达，Ookla 8080 仍由 Speedtest 先命中",
-      "destination": "Global.list → Global",
-      "route_tests": [
-        "https://mirror.nforce.com/pub/",
-        "http://mirror.nforce.com:8080/speedtest/upload.php"
       ]
     },
     {
@@ -8595,39 +8493,19 @@
       ]
     },
     {
-      "source_file": "Download.txt",
-      "rule": "DOMAIN-SUFFIX,ps4.update.playstation.net",
-      "reason": "PlayStation 官方固件下载和地区更新端点",
-      "destination": "Download.list → Download",
-      "route_tests": [
-        "pc.ps4.update.playstation.net",
-        "dcn01.ps4.update.playstation.net"
-      ]
-    },
-    {
       "source_file": "China.exclude.txt",
       "rule": "DOMAIN-SUFFIX,dcn01.ps4.update.playstation.net",
-      "reason": "固件更新端点统一受 Download 策略控制",
-      "destination": "Download.list → Download",
+      "reason": "PlayStation 固件域移出 Download 后，公开模板由 Game 承接（设备端由 Custom/Direct.list 直连）",
+      "destination": "Game.list → Game",
       "route_tests": [
         "dcn01.ps4.update.playstation.net"
-      ]
-    },
-    {
-      "source_file": "Download.txt",
-      "rule": "DOMAIN-SUFFIX,ps5.update.playstation.net",
-      "reason": "PlayStation 官方固件下载和地区更新端点",
-      "destination": "Download.list → Download",
-      "route_tests": [
-        "pc.ps5.update.playstation.net",
-        "dcn01.ps5.update.playstation.net"
       ]
     },
     {
       "source_file": "China.exclude.txt",
       "rule": "DOMAIN-SUFFIX,dcn01.ps5.update.playstation.net",
-      "reason": "固件更新端点统一受 Download 策略控制",
-      "destination": "Download.list → Download",
+      "reason": "PlayStation 固件域移出 Download 后，公开模板由 Game 承接（设备端由 Custom/Direct.list 直连）",
+      "destination": "Game.list → Game",
       "route_tests": [
         "dcn01.ps5.update.playstation.net"
       ]
@@ -13731,6 +13609,60 @@
       "destination": "China.list → DIRECT",
       "route_tests": [
         "longbridge.cn"
+      ]
+    },
+    {
+      "source_file": "Download.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,steamcontent.com",
+      "reason": "适合国内直连的 Steam 内容 CDN 移出代理下载清单 Download.list（公开模板由 China.list 直连，设备端由 Custom/Direct.list 直连）",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "steamcontent.com"
+      ]
+    },
+    {
+      "source_file": "Download.exclude.txt",
+      "rule": "DOMAIN,steam.ru.qtlglb.com",
+      "reason": "网宿/Quantil 国内 CDN 移出代理下载清单 Download.list（公开模板由 China.list 直连，设备端由 Custom/Direct.list 直连）",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "steam.ru.qtlglb.com"
+      ]
+    },
+    {
+      "source_file": "Download.exclude.txt",
+      "rule": "DOMAIN,steam.eca.qtlglb.com",
+      "reason": "网宿/Quantil 国内 CDN 移出代理下载清单 Download.list（公开模板由 China.list 直连，设备端由 Custom/Direct.list 直连）",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "steam.eca.qtlglb.com"
+      ]
+    },
+    {
+      "source_file": "Download.exclude.txt",
+      "rule": "DOMAIN,steam.apac.qtlglb.com",
+      "reason": "网宿/Quantil 国内 CDN 移出代理下载清单 Download.list（公开模板由 China.list 直连，设备端由 Custom/Direct.list 直连）",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "steam.apac.qtlglb.com"
+      ]
+    },
+    {
+      "source_file": "Download.exclude.txt",
+      "rule": "DOMAIN,steam.naeu.qtlglb.com",
+      "reason": "网宿/Quantil 国内 CDN 移出代理下载清单 Download.list（公开模板由 China.list 直连，设备端由 Custom/Direct.list 直连）",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "steam.naeu.qtlglb.com"
+      ]
+    },
+    {
+      "source_file": "Download.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,dl.playstation.net",
+      "reason": "实测 AliDNS 解析至中国电信安徽节点，移出代理下载清单 Download.list（公开模板由 Game.list 承接，设备端由 Custom/Direct.list 直连）",
+      "destination": "Game.list → Game",
+      "route_tests": [
+        "gs2.ww.prod.dl.playstation.net"
       ]
     }
   ]

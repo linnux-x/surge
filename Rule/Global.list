@@ -1,9 +1,9 @@
 # NAME: Global
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-08 16:48:34 +0800
+# UPDATED: 2026-12-08 18:28:38 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 26007
+# TOTAL: 26002
 
 # ======= Manual Rules ========
 # VPS providers and hosting recommendations requiring proxy access
@@ -37,8 +37,6 @@ DOMAIN,u.expo.dev
 # Snipaste website and redirects; dedicated download hosts match Download earlier.
 # https://www.snipaste.com/download.html
 DOMAIN-SUFFIX,snipaste.com
-# NFOrce's public mirror needs a proxy. Ookla on port 8080 matches Speedtest first.
-DOMAIN,mirror.nforce.com
 # Stealth Communications website. Its Ookla port matches Speedtest earlier.
 DOMAIN,stealth.net
 # Overseas game community sites (builds, stats, esports news, completion trackers)
@@ -148,9 +146,8 @@ DOMAIN-SUFFIX,cookielaw.org
 DOMAIN-SUFFIX,onetrust.com
 DOMAIN-SUFFIX,hinet.net
 
-# Docker Hub authentication and registry stay on the general proxy.
+# Docker Hub authentication stays on the general proxy; registry-1 uses Download.
 DOMAIN,auth.docker.io
-DOMAIN,registry-1.docker.io
 
 # AWS EC2 addresses removed from the media fallback.
 IP-CIDR,52.211.1.180/32,no-resolve
@@ -14253,7 +14250,6 @@ DOMAIN-SUFFIX,pycon.org
 DOMAIN-SUFFIX,pyhapp.com
 DOMAIN-SUFFIX,pypa.io
 DOMAIN-SUFFIX,pypi.io
-DOMAIN-SUFFIX,pypi.org
 DOMAIN-SUFFIX,pyrobot.org
 DOMAIN-SUFFIX,python.org
 DOMAIN-SUFFIX,pyup.io
@@ -21758,7 +21754,6 @@ DOMAIN-SUFFIX,gfwatch.org
 DOMAIN-SUFFIX,gfwbao.com
 DOMAIN-SUFFIX,ggssl.com
 DOMAIN-SUFFIX,ghanely.me
-DOMAIN-SUFFIX,ghcr.io
 DOMAIN-SUFFIX,ghidra-sre.org
 DOMAIN-SUFFIX,ghostnoteapp.com
 DOMAIN-SUFFIX,ghostpath.com
@@ -23910,7 +23905,6 @@ DOMAIN-SUFFIX,pwned.com
 DOMAIN-SUFFIX,python.com
 DOMAIN-SUFFIX,python.com.tw
 DOMAIN-SUFFIX,pythonhackers.com
-DOMAIN-SUFFIX,pythonhosted.org
 DOMAIN-SUFFIX,pythonic.life
 DOMAIN-SUFFIX,pytorch.org
 DOMAIN-SUFFIX,qanote.com

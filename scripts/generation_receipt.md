@@ -1,21 +1,21 @@
 # Surge 规则生成收据
 
 - 规则文件：36
-- 规则总数：150537
+- 规则总数：150531
 - manifest 文件：36
 
 ## 差异摘要
 
-- 新增：0
-- 删除：0
+- 新增：10
+- 删除：16
 - 来源迁移：0
 
 ## 规则类型
 
 - AND: 10
-- DOMAIN: 1105
+- DOMAIN: 1102
 - DOMAIN-KEYWORD: 1
-- DOMAIN-SUFFIX: 142895
+- DOMAIN-SUFFIX: 142892
 - DOMAIN-WILDCARD: 20
 - IP-ASN: 6
 - IP-CIDR: 5203
@@ -26,7 +26,7 @@
 
 - ConnersHua AI: 3
 - Loyalsoldier China CIDR: 5402
-- Manual Rules: 857
+- Manual Rules: 860
 - OpenAI ChatGPT Voice: 843
 - Rabbit-Spec AIGC: 241
 - Rabbit-Spec China: 2447
@@ -36,7 +36,7 @@
 - SukkaW Apple CN: 5
 - SukkaW CDN: 5
 - SukkaW Domestic: 693
-- SukkaW Game Download: 52
+- SukkaW Game Download: 46
 - SukkaW Microsoft CDN: 51
 - SukkaW Speedtest: 120
 - SukkaW Speedtest Servers China: 1
@@ -52,7 +52,7 @@
 - blackmatrix7 Disney: 134
 - blackmatrix7 Facebook: 501
 - blackmatrix7 Game: 515
-- blackmatrix7 Global: 25843
+- blackmatrix7 Global: 25840
 - blackmatrix7 GlobalMedia: 1159
 - blackmatrix7 Google: 639
 - blackmatrix7 Microsoft: 428

@@ -472,21 +472,21 @@ manifest.prod.boltdns.net,GlobalMedia.list,GlobalMedia,Brightcove 共享视频�
 edge.api.brightcove.com,GlobalMedia.list,GlobalMedia,Brightcove 共享 API，不固定到单一地区
 www.youtube.com,YouTube.list,YouTube,全球通用流媒体不进入地区规则
 release-assets.githubusercontent.com,CDN.list,CDN,GitHub release 下载按仓库策略走 CDN，不被直连的 Download 抢先命中
-objects.githubusercontent.com,Global.list,Global,GitHub 对象下载直连限速，移出 Download
-pkg-containers.githubusercontent.com,Global.list,Global,GHCR 镜像层直连限速，移出 Download
-codeload.github.com,Global.list,Global,GitHub 源码归档直连限速，移出 Download
-ghcr.io,Global.list,Global,GHCR 镜像仓库直连限速，移出 Download
-pkg.ghcr.io,Global.list,Global,GHCR 子域名随后缀一并移出 Download
-registry-1.docker.io,Global.list,Global,Docker Hub 镜像拉取与推送使用显式通用代理
-production.cloudflare.docker.com,Global.list,Global,Docker Hub 镜像层 CDN 直连限速，移出 Download
-fastly.docker.com,Global.list,Global,Docker Hub 镜像层 CDN 直连限速，移出 Download
+objects.githubusercontent.com,Download.list,Download,Download 改为代理专用后 GitHub 对象下载回归 Download 加速
+pkg-containers.githubusercontent.com,Download.list,Download,Download 改为代理专用后 GHCR 镜像层回归 Download 加速
+codeload.github.com,Download.list,Download,Download 改为代理专用后 GitHub 源码归档回归 Download 加速
+ghcr.io,Download.list,Download,Download 改为代理专用后 GHCR 仓库回归 Download 加速
+pkg.ghcr.io,Download.list,Download,Download 改为代理专用后 GHCR 子域随父规则回归 Download
+registry-1.docker.io,Download.list,Download,Download 改为代理专用后 Docker Hub 镜像拉取回归 Download
+production.cloudflare.docker.com,Download.list,Download,Download 改为代理专用后 Docker Hub CDN 回归 Download
+fastly.docker.com,Download.list,Download,Download 改为代理专用后 Docker Hub Fastly CDN 回归 Download
 cdn.mobalytics.gg,Global.list,Global,英雄联盟出装/数据站（此前落到 FINAL）
 www.mobafire.com,Global.list,Global,英雄联盟攻略站
 media.dotesports.com,Global.list,Global,电竞资讯站
 challenges.darkintaqt.com,Global.list,Global,英雄联盟挑战统计站
 howlongtobeat.com,Global.list,Global,游戏通关时长站
-pypi.org,Global.list,Global,PyPI 索引移出 Download，HA 虚拟机直连下载停滞
-files.pythonhosted.org,Global.list,Global,PyPI 包文件移出 Download，HA 虚拟机直连下载停滞
+pypi.org,Download.list,Download,Download 改为代理专用后 PyPI 索引回归 Download 加速
+files.pythonhosted.org,Download.list,Download,Download 改为代理专用后 PyPI 包文件回归 Download 加速
 i.redd.it,SocialMedia.list,SocialMedia,Reddit图片
 www.threads.net,SocialMedia.list,SocialMedia,Threads（与Instagram同组）
 media.licdn.com,SocialMedia.list,SocialMedia,LinkedIn资源（原落FINAL）
@@ -607,7 +607,7 @@ us-central1-aiplatform.googleapis.com.example,FINAL,Global,共享主机和未证
 eu-dialogflow.googleapis.com.example,FINAL,Global,共享主机和未证实的云地址走兜底
 sample.host.livekit.cloud,Global,Global,LiveKit 通用主机归 Global
 sample.turn.livekit.cloud,Global,Global,LiveKit 通用主机归 Global
-downloads.cursor.com,Download.list,Download,Cursor 安装包下载继续走 Download
+downloads.cursor.com,AI.list,AI,Cursor 安装包下载移出代理专用 Download（设备端 Custom/Direct.list 直连，公开模板回落 AI.list）
 biliintl.com,InternationalMedia.list,GlobalMedia,国际版 BiliBili 或爱奇艺采用统一的全球媒体策略
 p-bstarstatic.akamaized.net,InternationalMedia.list,GlobalMedia,国际版 BiliBili 或爱奇艺采用统一的全球媒体策略
 upos-bstar-mirrorakam.akamaized.net,InternationalMedia.list,GlobalMedia,国际版 BiliBili 或爱奇艺采用统一的全球媒体策略
@@ -737,13 +737,13 @@ officecdn-microsoft-com.akamaized.net,Microsoft_CDN.list,DIRECT,微软软件分�
 ctldl.windowsupdate.com,Microsoft_CDN.list,DIRECT,微软软件分发已由更早的 Microsoft_CDN 直连
 http://mirror.nforce.com:8080/speedtest/upload.php,Speedtest.list,Speedtest,NFOrce 官方测速端口
 http://mirror.nforce.com:8080/,Speedtest.list,Speedtest,NFOrce 测速端口可独立于 URL 路径匹配
-http://mirror.nforce.com:8081/speedtest/upload.php,Global.list,Global,NFOrce 的其他端口沿软件镜像策略
+http://mirror.nforce.com:8081/speedtest/upload.php,Download.list,Download,NFOrce 的其他端口沿软件镜像策略
 mirror.nforce.com.prod.hosts.ooklaserver.net,Speedtest.list,Speedtest,NFOrce 官方测速路径与普通软件镜像分流
 server-3386.prod.hosts.ooklaserver.net,Speedtest.list,Speedtest,NFOrce 官方测速路径与普通软件镜像分流
-mirror.nforce.com,Global.list,Global,NFOrce 软件镜像直连超时后使用 Global
-https://mirror.nforce.com/pub/,Global.list,Global,NFOrce 软件镜像直连超时后使用 Global
-deb.debian.org,Download.list,Download,Debian 公共包镜像继续走 Download
-persistent.oaistatic.com,Download.list,Download,OpenAI 客户端安装包继续走 Download
+mirror.nforce.com,Download.list,Download,Download 改为代理专用后 NFOrce 软件镜像回归 Download 加速
+https://mirror.nforce.com/pub/,Download.list,Download,Download 改为代理专用后 NFOrce 软件镜像回归 Download 加速
+deb.debian.org,Global.list,Global,Debian 公共包镜像移出代理专用 Download（设备端 Custom/Direct.list 直连，公开模板回落 Global.list）
+persistent.oaistatic.com,AI.list,AI,OpenAI 客户端静态资源移出代理专用 Download（设备端 Custom/Direct.list 直连，公开模板回落 AI.list）
 stats.s3.us.archive.org,Global.list,Global,Internet Archive 对象 API 支持上传和读取
 wifiman.com,Speedtest.list,Speedtest,WiFiman 网页测速入口
 www.wifiman.com,Speedtest.list,Speedtest,WiFiman 网页测速入口
@@ -932,10 +932,10 @@ game.boombeachgame.com,Game.list,Game,Supercell 游戏连接主机随 DNS 使用
 game.clashofclans.com,Game.list,Game,Supercell 游戏连接主机随 DNS 使用当前服务地址
 game.clashroyaleapp.com,Game.list,Game,Supercell 游戏连接主机随 DNS 使用当前服务地址
 game.haydaygame.com,Game.list,Game,Supercell 游戏连接主机随 DNS 使用当前服务地址
-pc.ps4.update.playstation.net,Download.list,Download,PlayStation 官方固件下载和地区更新端点
-dcn01.ps4.update.playstation.net,Download.list,Download,PlayStation 官方固件下载和地区更新端点
-pc.ps5.update.playstation.net,Download.list,Download,PlayStation 官方固件下载和地区更新端点
-dcn01.ps5.update.playstation.net,Download.list,Download,PlayStation 官方固件下载和地区更新端点
+pc.ps4.update.playstation.net,Game.list,Game,PlayStation 固件更新移出代理专用 Download（设备端 Custom/Direct.list 直连，公开模板回落 Game.list）
+dcn01.ps4.update.playstation.net,Game.list,Game,PlayStation 固件更新移出代理专用 Download（设备端 Custom/Direct.list 直连，公开模板回落 Game.list）
+pc.ps5.update.playstation.net,Game.list,Game,PlayStation 固件更新移出代理专用 Download（设备端 Custom/Direct.list 直连，公开模板回落 Game.list）
+dcn01.ps5.update.playstation.net,Game.list,Game,PlayStation 固件更新移出代理专用 Download（设备端 Custom/Direct.list 直连，公开模板回落 Game.list）
 www.wowchina.com,China.list,DIRECT,网易运营的魔兽世界国服
 www.sony.com,China.list,DIRECT,索尼集团消费电子网站回归通用分流
 electronics.sony.com,China.list,DIRECT,索尼集团消费电子网站回归通用分流
@@ -984,8 +984,12 @@ f3b7q2p3.ssl.hwcdn.net,Global.list,Global,Google Public DNS 与 Cloudflare 均�
 54.248.64.192,FINAL,Global,EC2 仅返回通用反解，缺少当前游戏归属证据
 www.worldofwarcraft.com,Game.list,Game,国际服魔兽世界仍走 Game
 api.playstation.com,Game.list,Game,PlayStation 游戏服务继续走 Game
-gs2.ww.prod.dl.playstation.net,Download.list,Download,PlayStation 游戏内容下载继续走 Download
-steamcontent.com,Download.list,Download,Steam 内容仍可由 Download 单独选出口
+gs2.ww.prod.dl.playstation.net,Game.list,Game,PlayStation 游戏下载移出代理专用 Download（设备端 Custom/Direct.list 直连，公开模板回落 Game.list）
+steamcontent.com,China.list,DIRECT,Steam 内容主 CDN 移出代理专用 Download 并交由国内直连（设备端由 Custom/Direct.list 直连）
+steam.ru.qtlglb.com,China.list,DIRECT,Steam 网宿国内 CDN 移出代理专用 Download 并交由国内直连（设备端由 Custom/Direct.list 直连）
+steam.eca.qtlglb.com,China.list,DIRECT,Steam 网宿国内 CDN 移出代理专用 Download 并交由国内直连（设备端由 Custom/Direct.list 直连）
+steam.apac.qtlglb.com,China.list,DIRECT,Steam 网宿国内 CDN 移出代理专用 Download 并交由国内直连（设备端由 Custom/Direct.list 直连）
+steam.naeu.qtlglb.com,China.list,DIRECT,Steam 网宿国内 CDN 移出代理专用 Download 并交由国内直连（设备端由 Custom/Direct.list 直连）
 cmp3-hkg1.steamserver.net.example,FINAL,Global,Steam 连接规则严格按域名边界
 2404:3fc0:4::1,FINAL,Global,Valve 当前公告集合外的 IPv6 不进入 Game
 103.28.54.102,Game.list,Game,Steam 香港连接节点对应的裸 IPv4 仍走 Game

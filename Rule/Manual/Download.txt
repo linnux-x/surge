@@ -29,20 +29,25 @@ DOMAIN,update.windsurf.com
 # ASUS Armoury Crate / Live Update packages (CloudFront, GB-sized); 2026-11-08 monitoring saw 1.47GB via Global
 DOMAIN,liveupdate01s.asus.com
 
-# PlayStation console firmware distribution and update checks.
-DOMAIN-SUFFIX,ps4.update.playstation.net
-DOMAIN-SUFFIX,ps5.update.playstation.net
+# Proxy-accelerated developer package registries, container/GitHub/PyPI blobs & installers (moved back from Global/FINAL now that Download is proxy-only).
+DOMAIN,objects.githubusercontent.com
+DOMAIN,pkg-containers.githubusercontent.com
+DOMAIN,codeload.github.com
+DOMAIN-SUFFIX,ghcr.io
+DOMAIN,registry-1.docker.io
+DOMAIN-SUFFIX,cloudflare.docker.com
+DOMAIN-SUFFIX,fastly.docker.com
+DOMAIN-SUFFIX,pypi.org
+DOMAIN-SUFFIX,pythonhosted.org
+DOMAIN,mirror.nforce.com
 
-# Core developer package registries & official installer downloads (curated lightweight set).
+# Core developer package registries & official installer downloads requiring proxy acceleration.
 DOMAIN,registry.npmjs.org
 DOMAIN,packages.microsoft.com
 DOMAIN,mcr.microsoft.com
 DOMAIN,dl.snipaste.com
 DOMAIN,download.snipaste.com
-DOMAIN,downloads.cursor.com
-DOMAIN,persistent.oaistatic.com
 DOMAIN,cas-bridge.xethub.hf.co
 DOMAIN,download.jetbrains.com
-DOMAIN-SUFFIX,deb.debian.org
 DOMAIN-SUFFIX,gcr.io
 DOMAIN-SUFFIX,download.minecraft.net

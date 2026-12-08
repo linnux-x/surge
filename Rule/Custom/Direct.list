@@ -1,2 +1,15 @@
 AND,((PROTOCOL,UDP), (DEST-PORT,123))
 DOMAIN-KEYWORD,duckb1rd
+
+# Direct-friendly game and software download CDNs (split out from proxy-only Download.list)
+DOMAIN-SUFFIX,steamcontent.com
+DOMAIN,steam.ru.qtlglb.com
+DOMAIN,steam.eca.qtlglb.com
+DOMAIN,steam.apac.qtlglb.com
+DOMAIN,steam.naeu.qtlglb.com
+DOMAIN-SUFFIX,dl.playstation.net
+DOMAIN-SUFFIX,ps4.update.playstation.net
+DOMAIN-SUFFIX,ps5.update.playstation.net
+DOMAIN,persistent.oaistatic.com
+DOMAIN-SUFFIX,deb.debian.org
+DOMAIN,downloads.cursor.com
