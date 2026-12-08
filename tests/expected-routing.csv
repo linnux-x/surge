@@ -1595,3 +1595,37 @@ thaicn.com,China.list,DIRECT,非 GFW 中国域排除出 Global 回落 China 直�
 longbridge.cn,China.list,DIRECT,阿里云上海直连域名排除出 Global 并显式纳入 China 直连
 111.30.160.1,China_IP.list,DIRECT,WeChat 剥离运营商/腾讯云 IDC 网段后由 China_IP 承接
 240e:e1:a800::1,China_IP.list,DIRECT,WeChat 剥离运营商宽大 IPv6 段后由 China_IP 承接
+cici.com,AI.list,AI,保留字节海外 Cici 入口并统一无重复选项写法
+ciciai.com,AI.list,AI,保留字节海外 Cici AI 入口并统一无重复选项写法
+dola.com,AI.list,AI,保留字节海外 Dola 入口并统一无重复选项写法
+gateway.bingviz.microsoft.net,Microsoft.list,Microsoft,NXDOMAIN 历史入口排除出 AI 后由 Microsoft.list microsoft.net 承接
+comfyci.org,FINAL,Global,NXDOMAIN 失效域排除出 AI 与 Global
+windsurf.build,FINAL,Global,NXDOMAIN 失效域排除出 AI 与 Global
+anthropic.com.cn,China.list,DIRECT,未解析且 HTTP 503 的 .cn 域名排除出 AI 落回 China 直连
+interface.feedback,FINAL,Global,MarkMonitor 停放页排除出 AI
+talkai.info,FINAL,Global,第三方免费镜像排除出 AI 与 Global
+coderabbit.gallery.vsassets.io,Microsoft_CDN.list,DIRECT,已被 Microsoft_CDN vsassets.io 遮蔽从 AI 去重
+100classicbooks.com,FINAL,Global,SERVFAIL 失效任天堂站点排除出 Game 与 Global
+gloryofheracles.com,FINAL,Global,已劫持跳转火腿 SEO 垃圾站排除出 Game 与 Global
+162.62.33.45,FINAL,Global,未广播 Tencent/Aceville /32 排除出 Game
+steamunlocked.net,FINAL,Global,第三方盗版破解站排除出 Game
+leaguesharp.info,FINAL,Global,已失效外挂脚本站排除出 Game 与 Global
+ea.tt.omtrdc.net,FINAL,Global,Adobe Target 通用遥测排除出 Game 与 Global
+gog.qtlglb.com,China.list,DIRECT,Quantil 国内 CDN 排除出 Game 与 Global 落回 China 直连
+nintendoswitch.cn,China.list,DIRECT,国行 Switch .cn 域名排除出 Game 落回 China 直连
+lpl.com.cn,China.list,DIRECT,国内 .cn 域名排除出 Game 落回 China 直连
+steam.cdn.webra.ru,FINAL,Global,已下线区域 ISP Steam 缓存排除出 Game
+discordpartygames.com,FINAL,Global,NXDOMAIN 失效域排除出 SocialMedia 与 Global
+discordapp.io,FINAL,Global,指向 127.0.0.1 已关停站点排除出 SocialMedia 与 Global
+crowdtangle.com,FINAL,Global,已关停且 SERVFAIL 平台排除出 SocialMedia 与 Global
+tellapart.com,FINAL,Global,已易主为第三方站点的域名排除出 SocialMedia
+twimg.org,FINAL,Global,Namecheap 停放超时域排除出 SocialMedia 与 Global
+react.com,Global.list,Global,React 开源文档排除出 SocialMedia 回流 Global
+yogalayout.com,Global.list,Global,Yoga 开源文档排除出 SocialMedia 回流 Global
+fbinfer.com,Global.list,Global,Meta 开源文档 Infer 排除出 SocialMedia 回流 Global
+fblitho.com,Global.list,Global,Meta 开源文档 Litho 排除出 SocialMedia 回流 Global
+fbredex.com,Global.list,Global,Meta 开源文档 Redex 排除出 SocialMedia 回流 Global
+fbidb.io,Global.list,Global,Meta 开源文档 idb 排除出 SocialMedia 回流 Global
+209.237.192.1,FINAL,Global,未在 BGP 广播的 Twitter 地址段排除出 SocialMedia
+acebooik.com,FINAL,Global,MarkMonitor 品牌保护拼写变体排除出 SocialMedia 与 Global
+broadbandreports.com,FINAL,Global,已失效 SERVFAIL 论坛域从 SocialMedia 与 Global 清理

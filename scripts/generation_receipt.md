@@ -1,34 +1,33 @@
 # Surge 规则生成收据
 
 - 规则文件：36
-- 规则总数：150531
+- 规则总数：150058
 - manifest 文件：36
 
 ## 差异摘要
 
-- 新增：10
-- 删除：16
-- 来源迁移：0
+- 新增：6
+- 删除：479
+- 来源迁移：3
 
 ## 规则类型
 
 - AND: 10
-- DOMAIN: 1102
+- DOMAIN: 1097
 - DOMAIN-KEYWORD: 1
-- DOMAIN-SUFFIX: 142892
+- DOMAIN-SUFFIX: 142428
 - DOMAIN-WILDCARD: 20
 - IP-ASN: 6
-- IP-CIDR: 5203
+- IP-CIDR: 5199
 - IP-CIDR6: 1295
 - URL-REGEX: 2
 
 ## 来源归属
 
-- ConnersHua AI: 3
 - Loyalsoldier China CIDR: 5402
-- Manual Rules: 860
+- Manual Rules: 862
 - OpenAI ChatGPT Voice: 843
-- Rabbit-Spec AIGC: 241
+- Rabbit-Spec AIGC: 230
 - Rabbit-Spec China: 2447
 - RocM301 Apple-AI: 6
 - SukkaW AI: 19
@@ -48,11 +47,11 @@
 - Telegram Official CIDR: 11
 - blackmatrix7 ChinaMaxNoIP Domain: 109321
 - blackmatrix7 ChinaMedia: 334
-- blackmatrix7 Discord: 26
+- blackmatrix7 Discord: 24
 - blackmatrix7 Disney: 134
-- blackmatrix7 Facebook: 501
-- blackmatrix7 Game: 515
-- blackmatrix7 Global: 25840
+- blackmatrix7 Facebook: 100
+- blackmatrix7 Game: 457
+- blackmatrix7 Global: 25844
 - blackmatrix7 GlobalMedia: 1159
 - blackmatrix7 Google: 639
 - blackmatrix7 Microsoft: 428
@@ -61,7 +60,7 @@
 - blackmatrix7 Spotify: 26
 - blackmatrix7 Telegram: 25
 - blackmatrix7 TikTok: 20
-- blackmatrix7 Twitter: 30
+- blackmatrix7 Twitter: 26
 - blackmatrix7 WeChat: 24
 - blackmatrix7 YouTube: 174
 - spiritLHLS Speedtest.cn China: 52

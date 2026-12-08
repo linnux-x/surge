@@ -1,9 +1,9 @@
 # NAME: AI
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-08 12:54:27 +0800
+# UPDATED: 2026-12-08 18:53:22 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 434
+# TOTAL: 423
 
 # ======= Manual Rules ========
 
@@ -241,6 +241,11 @@ DOMAIN-SUFFIX,mem.ai
 DOMAIN-SUFFIX,tldv.io
 DOMAIN-SUFFIX,viggle.ai
 
+# ByteDance overseas AI assistants (override ConnersHua inline extended-matching duplicates).
+DOMAIN-SUFFIX,cici.com
+DOMAIN-SUFFIX,ciciai.com
+DOMAIN-SUFFIX,dola.com
+
 # ======= SukkaW AI ========
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,ai.com
@@ -276,7 +281,6 @@ DOMAIN,codewhisperer.us-east-1.amazonaws.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
-DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
 DOMAIN,geminiweb-pa.clients.google.com
 DOMAIN,geminiweb-pa.clients6.google.com
@@ -288,7 +292,6 @@ DOMAIN,openai-api.arkoselabs.com
 DOMAIN,openai.qualtrics.com
 DOMAIN,openaiassets.blob.core.windows.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
-DOMAIN,openaicomproductionae4b.blob.core.windows.net
 DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN,pplx-res.cloudinary.com
 DOMAIN,production-openaicom-storage.azureedge.net
@@ -308,7 +311,6 @@ DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,ampcode.com
 DOMAIN-SUFFIX,ampworkers.com
 DOMAIN-SUFFIX,ant.dev
-DOMAIN-SUFFIX,anthropic.com.cn
 DOMAIN-SUFFIX,anthropic.team
 DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN-SUFFIX,antigravity.google
@@ -327,8 +329,6 @@ DOMAIN-SUFFIX,character.ai
 DOMAIN-SUFFIX,chatbotclaude.com
 DOMAIN-SUFFIX,chatgpt.livekit.cloud
 DOMAIN-SUFFIX,chutes.ai
-DOMAIN-SUFFIX,cici.com
-DOMAIN-SUFFIX,ciciai.com
 DOMAIN-SUFFIX,ciciaicdn.com
 DOMAIN-SUFFIX,civitai.com
 DOMAIN-SUFFIX,claude.dev
@@ -340,12 +340,10 @@ DOMAIN-SUFFIX,claudestudio.com
 DOMAIN-SUFFIX,clawhub.ai
 DOMAIN-SUFFIX,cline.bot
 DOMAIN-SUFFIX,coderabbit.ai
-DOMAIN-SUFFIX,coderabbit.gallery.vsassets.io
 DOMAIN-SUFFIX,cody.dev
 DOMAIN-SUFFIX,cohere.ai
 DOMAIN-SUFFIX,cohere.com
 DOMAIN-SUFFIX,comfy.org
-DOMAIN-SUFFIX,comfyci.org
 DOMAIN-SUFFIX,comfyregistry.org
 DOMAIN-SUFFIX,commandcode.ai
 DOMAIN-SUFFIX,console.aws.a2z.com
@@ -365,7 +363,6 @@ DOMAIN-SUFFIX,descript.com
 DOMAIN-SUFFIX,devin.ai
 DOMAIN-SUFFIX,diabrowser.com
 DOMAIN-SUFFIX,diabrowser.engineering
-DOMAIN-SUFFIX,dola.com
 DOMAIN-SUFFIX,dreamgen.com
 DOMAIN-SUFFIX,duck.ai
 DOMAIN-SUFFIX,edgeservices.bing.com
@@ -396,7 +393,6 @@ DOMAIN-SUFFIX,hf.space
 DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,ideogram.ai
 DOMAIN-SUFFIX,inflection.ai
-DOMAIN-SUFFIX,interface.feedback
 DOMAIN-SUFFIX,jetbrains.ai
 DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,jules.google.com
@@ -485,7 +481,6 @@ DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,synthesia.io
 DOMAIN-SUFFIX,syntx.ai
 DOMAIN-SUFFIX,tabnine.com
-DOMAIN-SUFFIX,talkai.info
 DOMAIN-SUFFIX,tapnow.ai
 DOMAIN-SUFFIX,together.ai
 DOMAIN-SUFFIX,together.xyz
@@ -498,7 +493,6 @@ DOMAIN-SUFFIX,udio.com
 DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
-DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,you.com
 DOMAIN-SUFFIX,youmind.ai
 DOMAIN-SUFFIX,youmind.com
@@ -506,6 +500,3 @@ DOMAIN-SUFFIX,youmind.site
 IP-ASN,399358,no-resolve
 
 # ======= ConnersHua AI ========
-DOMAIN-SUFFIX,cici.com,extended-matching
-DOMAIN-SUFFIX,ciciai.com,extended-matching
-DOMAIN-SUFFIX,dola.com,extended-matching

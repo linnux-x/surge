@@ -1,9 +1,9 @@
 # NAME: Game
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-08 16:05:11 +0800
+# UPDATED: 2026-12-08 18:53:22 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 544
+# TOTAL: 486
 
 # ======= Manual Rules ========
 DOMAIN-SUFFIX,activision.com
@@ -46,7 +46,6 @@ DOMAIN,game.clashroyaleapp.com
 DOMAIN,game.haydaygame.com
 
 # ======= blackmatrix7 Game ========
-DOMAIN,gog.salesmanago.com
 DOMAIN-SUFFIX,battle.net
 DOMAIN-SUFFIX,blizzard.com
 DOMAIN-SUFFIX,battlenet.com
@@ -77,13 +76,11 @@ DOMAIN-SUFFIX,battlefield3.com
 DOMAIN-SUFFIX,battlefield4.com
 DOMAIN-SUFFIX,battlefield5.com
 DOMAIN-SUFFIX,battlefieldbadcompany2.com
-DOMAIN-SUFFIX,battlefieldheroes.com
 DOMAIN-SUFFIX,battlefieldv.com
 DOMAIN-SUFFIX,battlefront2.com
 DOMAIN-SUFFIX,battlefrontii.com
 DOMAIN-SUFFIX,battlelog.com
 DOMAIN-SUFFIX,bejeweledstars.com
-DOMAIN-SUFFIX,bejewled-stars.com
 DOMAIN-SUFFIX,bioware.com
 DOMAIN-SUFFIX,blackboxgames.com
 DOMAIN-SUFFIX,camelot-europe.com
@@ -97,7 +94,6 @@ DOMAIN-SUFFIX,conquerwithcharacter.com
 DOMAIN-SUFFIX,crysis.jp
 DOMAIN-SUFFIX,daoc.net
 DOMAIN-SUFFIX,darkageofcamelot.com
-DOMAIN-SUFFIX,darkness-risen.com
 DOMAIN-SUFFIX,dawngate.com
 DOMAIN-SUFFIX,dawngatechronicles.com
 DOMAIN-SUFFIX,deadspacegame.com
@@ -107,17 +103,13 @@ DOMAIN-SUFFIX,dicela.net
 DOMAIN-SUFFIX,dragonage.com
 DOMAIN-SUFFIX,dragonagekeep.com
 DOMAIN-SUFFIX,dragonagemovie.com
-DOMAIN-SUFFIX,dungeonkeeper.cn
 DOMAIN-SUFFIX,dungeonkeeper.com
-DOMAIN-SUFFIX,dungeonkeeper.com.cn
 DOMAIN-SUFFIX,ea-anz-press.com
 DOMAIN-SUFFIX,ea.com
-DOMAIN-SUFFIX,ea.tt.omtrdc.net
 DOMAIN-SUFFIX,eaaccess.com
 DOMAIN-SUFFIX,eaassets-a.akamaihd.net
 DOMAIN-SUFFIX,eablackbox.com
 DOMAIN-SUFFIX,eacashcard.com
-DOMAIN-SUFFIX,eacodigos.com
 DOMAIN-SUFFIX,eafootballworld.com
 DOMAIN-SUFFIX,eakorea.co.kr
 DOMAIN-SUFFIX,eamirrorsedge.com
@@ -140,9 +132,7 @@ DOMAIN-SUFFIX,fifastreet.com
 DOMAIN-SUFFIX,fifastreet3.com
 DOMAIN-SUFFIX,frostbite.com
 DOMAIN-SUFFIX,futpromos.com
-DOMAIN-SUFFIX,futunited.com
 DOMAIN-SUFFIX,ghostgames.com
-DOMAIN-SUFFIX,heroesofdragonage.com
 DOMAIN-SUFFIX,hutpromos.com
 DOMAIN-SUFFIX,industrialtoys.com
 DOMAIN-SUFFIX,lordofultima.com
@@ -217,7 +207,6 @@ DOMAIN-SUFFIX,tiberiumalliances.com
 DOMAIN-SUFFIX,tiburon.com
 DOMAIN-SUFFIX,titanfall.com
 DOMAIN-SUFFIX,tnt-ea.com
-DOMAIN-SUFFIX,ultimaforever.com
 DOMAIN-SUFFIX,ultimaonline.com
 DOMAIN-SUFFIX,unravel2.com
 DOMAIN-SUFFIX,unraveltwo.com
@@ -225,7 +214,6 @@ DOMAIN-SUFFIX,uo.com
 DOMAIN-SUFFIX,uoherald.com
 DOMAIN-SUFFIX,visceralgames.com
 DOMAIN-SUFFIX,xdsummit.com
-DOMAIN-SUFFIX,yogify.com
 DOMAIN-SUFFIX,battlebreakers.com
 DOMAIN-SUFFIX,eac-cdn.com
 DOMAIN-SUFFIX,easy.ac
@@ -251,14 +239,12 @@ DOMAIN-SUFFIX,lb-hw.maj-soul.com
 DOMAIN-SUFFIX,lb-sy.maj-soul.com
 DOMAIN-SUFFIX,lb-v2.maj-soul.com
 DOMAIN-SUFFIX,majsoul-hk-client.cn-hongkong.log.aliyuncs.com
-DOMAIN-SUFFIX,nentindo.net
 DOMAIN-SUFFIX,avatargarenanow-a.akamaihd.net
 DOMAIN-SUFFIX,cdngarenanow-a.akamaihd.net
 DOMAIN-SUFFIX,dlmobilegarena-a.akamaihd.net
 DOMAIN-SUFFIX,garena.co.id
 DOMAIN-SUFFIX,garena.co.th
 DOMAIN-SUFFIX,garena.com
-DOMAIN-SUFFIX,garena.live
 DOMAIN-SUFFIX,garena.my
 DOMAIN-SUFFIX,garena.ph
 DOMAIN-SUFFIX,garena.sg
@@ -268,11 +254,8 @@ DOMAIN-SUFFIX,garena.vn
 DOMAIN-SUFFIX,garenanow.com
 DOMAIN-SUFFIX,gog-statics.com
 DOMAIN-SUFFIX,gog.com
-DOMAIN-SUFFIX,gog.qtlglb.com
-DOMAIN-SUFFIX,100classicbooks.com
 DOMAIN-SUFFIX,ac-pocketcamp.com
 DOMAIN-SUFFIX,amiibo.com
-DOMAIN-SUFFIX,ayudanintendo.com
 DOMAIN-SUFFIX,bowsersinsidestory.com
 DOMAIN-SUFFIX,dialga.com
 DOMAIN-SUFFIX,diddykongracing.com
@@ -281,26 +264,18 @@ DOMAIN-SUFFIX,drmario-world.com
 DOMAIN-SUFFIX,excitebots.com
 DOMAIN-SUFFIX,fire-emblem-heroes.com
 DOMAIN-SUFFIX,fireemblemawakening.com
-DOMAIN-SUFFIX,giratina.com
-DOMAIN-SUFFIX,gloryofheracles.com
 DOMAIN-SUFFIX,hackyourconsole.com
 DOMAIN-SUFFIX,kirbysepicyarn.com
 DOMAIN-SUFFIX,kirbysuperstarultra.com
 DOMAIN-SUFFIX,kyurem.com
-DOMAIN-SUFFIX,legendofzelda.cn
-DOMAIN-SUFFIX,legendofzelda.com.cn
 DOMAIN-SUFFIX,marioandluigidreamteam.com
 DOMAIN-SUFFIX,mariobroswii.com
-DOMAIN-SUFFIX,mariokart.cn
-DOMAIN-SUFFIX,mariokart.com.cn
 DOMAIN-SUFFIX,mariokart7.com
 DOMAIN-SUFFIX,mariokart8.com
 DOMAIN-SUFFIX,mariosupersluggers.com
 DOMAIN-SUFFIX,miitomo.com
-DOMAIN-SUFFIX,miitomo.com.cn
 DOMAIN-SUFFIX,miiverse.com
 DOMAIN-SUFFIX,newsupermariobrosu.com
-DOMAIN-SUFFIX,nintendo-europe-sales.com
 DOMAIN-SUFFIX,nintendo-europe.com
 DOMAIN-SUFFIX,nintendo.at
 DOMAIN-SUFFIX,nintendo.be
@@ -331,20 +306,16 @@ DOMAIN-SUFFIX,nintendo.tw
 DOMAIN-SUFFIX,nintendo3ds.com
 DOMAIN-SUFFIX,nintendodsi.com
 DOMAIN-SUFFIX,nintendoeurope.com
-DOMAIN-SUFFIX,nintendolabo.cn
 DOMAIN-SUFFIX,nintendonetwork.net
 DOMAIN-SUFFIX,nintendonyc.com
 DOMAIN-SUFFIX,nintendostore.com
-DOMAIN-SUFFIX,nintendoswitch.cn
 DOMAIN-SUFFIX,nintendoswitch.com
-DOMAIN-SUFFIX,nintendoswitch.com.cn
 DOMAIN-SUFFIX,nintendoswitch.net
 DOMAIN-SUFFIX,nintendoswitchtogether.com
 DOMAIN-SUFFIX,nintendowifi.net
 DOMAIN-SUFFIX,nintendowii.com
 DOMAIN-SUFFIX,personaltrainermath.com
 DOMAIN-SUFFIX,playnintendo.com
-DOMAIN-SUFFIX,pokedex3d.com
 DOMAIN-SUFFIX,pokemon-moon.com
 DOMAIN-SUFFIX,pokemon-sun.com
 DOMAIN-SUFFIX,pokemon-sunmoon.com
@@ -369,12 +340,9 @@ DOMAIN-SUFFIX,splatoon2tournament.com
 DOMAIN-SUFFIX,starfox.com
 DOMAIN-SUFFIX,supermario.com
 DOMAIN-SUFFIX,supermario3dworld.com
-DOMAIN-SUFFIX,supermariobros.com.cn
 DOMAIN-SUFFIX,supermariogalaxy.com
 DOMAIN-SUFFIX,supermariorun.com
 DOMAIN-SUFFIX,superpapermario.com
-DOMAIN-SUFFIX,supersmashbros.cn
-DOMAIN-SUFFIX,supersmashbros.com.cn
 DOMAIN-SUFFIX,thewonderful101.com
 DOMAIN-SUFFIX,wariolandshakeit.com
 DOMAIN-SUFFIX,wariowarediy.com
@@ -385,7 +353,6 @@ DOMAIN-SUFFIX,wiisportsresort.com
 DOMAIN-SUFFIX,wiiugamepad.com
 DOMAIN-SUFFIX,wiivc.net
 DOMAIN-SUFFIX,xenoblade.com
-DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn
 DOMAIN-SUFFIX,xn--mts47c3w9b1qr.net
 DOMAIN-SUFFIX,yoshisnewisland.com
 DOMAIN-SUFFIX,op.gg
@@ -403,34 +370,21 @@ DOMAIN-SUFFIX,historyofdota.net
 DOMAIN-SUFFIX,historyofdota.org
 DOMAIN-SUFFIX,instituteofwar.org
 DOMAIN-SUFFIX,lcsmerch.com
-DOMAIN-SUFFIX,leaguehighschool.com
 DOMAIN-SUFFIX,leagueoflegends.ca
-DOMAIN-SUFFIX,leagueoflegends.cn
 DOMAIN-SUFFIX,leagueoflegends.co.kr
 DOMAIN-SUFFIX,leagueoflegends.com
 DOMAIN-SUFFIX,leagueoflegends.info
 DOMAIN-SUFFIX,leagueoflegends.kr
 DOMAIN-SUFFIX,leagueoflegends.net
 DOMAIN-SUFFIX,leagueoflegends.org
-DOMAIN-SUFFIX,leagueoflegendsscripts.com
-DOMAIN-SUFFIX,leaguesharp.info
-DOMAIN-SUFFIX,leaguoflegends.com
-DOMAIN-SUFFIX,learnwithleague.com
-DOMAIN-SUFFIX,lol-europe.com
-DOMAIN-SUFFIX,lolclub.org
-DOMAIN-SUFFIX,lolespor.com
 DOMAIN-SUFFIX,lolesports.com
-DOMAIN-SUFFIX,lolfanart.net
 DOMAIN-SUFFIX,lolpcs.com
 DOMAIN-SUFFIX,lolshop.co.kr
 DOMAIN-SUFFIX,lolstatic-a.akamaihd.net
 DOMAIN-SUFFIX,lolstatic.com
 DOMAIN-SUFFIX,lolusercontent.com
-DOMAIN-SUFFIX,lpl.com.cn
-DOMAIN-SUFFIX,molesports.com
 DOMAIN-SUFFIX,playvalorant.com
 DOMAIN-SUFFIX,pvp.net
-DOMAIN-SUFFIX,pvp.tv
 DOMAIN-SUFFIX,rgpub.io
 DOMAIN-SUFFIX,riot-games.com
 DOMAIN-SUFFIX,riot.com
@@ -443,12 +397,8 @@ DOMAIN-SUFFIX,riotgames.info
 DOMAIN-SUFFIX,riotgames.jp
 DOMAIN-SUFFIX,riotgames.net
 DOMAIN-SUFFIX,riotgames.zendesk.com
-DOMAIN-SUFFIX,riotpin.com
-DOMAIN-SUFFIX,riotpoints.com
 DOMAIN-SUFFIX,rstatic.net
 DOMAIN-SUFFIX,ruinedking.com
-DOMAIN-SUFFIX,supremacy.com
-DOMAIN-SUFFIX,supremacy.net
 DOMAIN-SUFFIX,media-rockstargames-com.akamaized.net
 DOMAIN-SUFFIX,rockstargames.com
 DOMAIN-SUFFIX,rsg.sc
@@ -460,10 +410,6 @@ DOMAIN-SUFFIX,playartifact.com
 DOMAIN-SUFFIX,s.team
 DOMAIN-SUFFIX,steam-api.com
 DOMAIN-SUFFIX,steam-chat.com
-DOMAIN-SUFFIX,steam.cdn.on.net
-DOMAIN-SUFFIX,steam.cdn.orcon.net.nz
-DOMAIN-SUFFIX,steam.cdn.slingshot.co.nz
-DOMAIN-SUFFIX,steam.cdn.webra.ru
 DOMAIN-SUFFIX,steam.tv
 DOMAIN-SUFFIX,steambroadcast.akamaized.net
 DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
@@ -477,7 +423,6 @@ DOMAIN-SUFFIX,steampowered.com
 DOMAIN-SUFFIX,steamstat.us
 DOMAIN-SUFFIX,steamstatic.com
 DOMAIN-SUFFIX,steamstore-a.akamaihd.net
-DOMAIN-SUFFIX,steamunlocked.net
 DOMAIN-SUFFIX,steamusercontent-a.akamaihd.net
 DOMAIN-SUFFIX,steamuserimages-a.akamaihd.net
 DOMAIN-SUFFIX,steamvideo-a.akamaihd.net
@@ -555,9 +500,6 @@ IP-CIDR,205.196.6.0/24,no-resolve
 IP-CIDR,208.64.200.0/22,no-resolve
 IP-CIDR,208.78.164.0/22,no-resolve
 IP-CIDR,45.121.184.0/24,no-resolve
-IP-CIDR,162.62.33.45/32,no-resolve
-IP-CIDR,162.62.33.70/32,no-resolve
-IP-CIDR,162.62.34.10/32,no-resolve
 IP-CIDR,137.221.105.2/32,no-resolve
 IP-CIDR,210.71.148.11/32,no-resolve
 IP-CIDR,211.115.104.1/32,no-resolve
