@@ -68,8 +68,8 @@ _SOURCES: list[tuple[str, str, str, str | None]] = [
     # China.list
     ("SukkaW Domestic", f"{SUKKA}/non_ip/domestic.conf", "China.list", None),
     ("blackmatrix7 ChinaMaxNoIP Domain", f"{BM7}/ChinaMaxNoIP/ChinaMaxNoIP_Domain.list", "China.list", "domainset"),
-    # Rabbit-Spec switched China.list to bare domain-set lines on 2026-11-01.
-    ("Rabbit-Spec China", f"{RABBIT}/China.list", "China.list", "domainset"),
+    # Rabbit-Spec China switched back to typed Surge rules (keeping uppercase rule types for Surge core).
+    ("Rabbit-Spec China", f"{RABBIT}/China.list", "China.list", None),
     # China_IP.list
     # Single source since 2026-11-02: Rabbit-Spec ChinaCIDR was identical to it,
     # and blackmatrix7 ChinaIPs only added ~13M addresses (mostly 43.0.0.0/10 and
