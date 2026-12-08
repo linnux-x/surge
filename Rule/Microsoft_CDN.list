@@ -1,9 +1,9 @@
 # NAME: Microsoft_CDN
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-08 10:44:23 +0800
+# UPDATED: 2026-12-08 16:46:37 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 81
+# TOTAL: 82
 
 # ======= Manual Rules ========
 DOMAIN-SUFFIX,aspnetcdn.com
@@ -35,6 +35,7 @@ DOMAIN-SUFFIX,yammerusercontent.com
 
 # Microsoft 365 static assets and documented Office CDNs.
 DOMAIN-SUFFIX,static.microsoft
+DOMAIN,download.microsoft.com
 DOMAIN,otelrules.azureedge.net
 DOMAIN,cdn.odc.officeapps.live.com
 DOMAIN,cdn.uci.officeapps.live.com

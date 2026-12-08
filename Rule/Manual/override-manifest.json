@@ -13597,6 +13597,141 @@
       "route_tests": [
         "xz.pphimalayanrt.com"
       ]
+    },
+    {
+      "source_file": "Apple_CN.txt",
+      "rule": "DOMAIN,sh-pod1-smp-device.apple.com",
+      "reason": "上海 Apple 中国专属 SMP 节点纳入 Apple_CN 直连（避免被 Apple.list 遮蔽）",
+      "destination": "Apple_CN.list → DIRECT",
+      "route_tests": [
+        "sh-pod1-smp-device.apple.com"
+      ]
+    },
+    {
+      "source_file": "Apple_CN.txt",
+      "rule": "DOMAIN,gspe85-cn-ssl.ls.apple.com",
+      "reason": "中国区 Apple 定位与地图 CDN 节点纳入 Apple_CN 直连",
+      "destination": "Apple_CN.list → DIRECT",
+      "route_tests": [
+        "gspe85-cn-ssl.ls.apple.com"
+      ]
+    },
+    {
+      "source_file": "Apple_CN.txt",
+      "rule": "DOMAIN-SUFFIX,captive.apple.com",
+      "reason": "Apple 门户探测域纳入 Apple_CN 直连并与 China.list 对齐",
+      "destination": "Apple_CN.list → DIRECT",
+      "route_tests": [
+        "captive.apple.com"
+      ]
+    },
+    {
+      "source_file": "Apple_CN.txt",
+      "rule": "DOMAIN,amp-api.apps.apple.com",
+      "reason": "App Store 中国区边缘节点纳入 Apple_CN 直连",
+      "destination": "Apple_CN.list → DIRECT",
+      "route_tests": [
+        "amp-api.apps.apple.com"
+      ]
+    },
+    {
+      "source_file": "Microsoft_CDN.txt",
+      "rule": "DOMAIN,download.microsoft.com",
+      "reason": "微软官方下载边缘节点实测直连国内 CDN，纳入 Microsoft_CDN 直连",
+      "destination": "Microsoft_CDN.list → DIRECT",
+      "route_tests": [
+        "download.microsoft.com"
+      ]
+    },
+    {
+      "source_file": "Microsoft.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,uservoice.com",
+      "reason": "UserVoice 属于独立第三方反馈 SaaS，排除出 Microsoft",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "uservoice.com"
+      ]
+    },
+    {
+      "source_file": "Microsoft.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,fabric.io",
+      "reason": "Fabric 已并入 Google Firebase，排除出 Microsoft 后回流通用分流",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "fabric.io"
+      ]
+    },
+    {
+      "source_file": "Microsoft.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,microsoftuwp.com",
+      "reason": "实测由百度云解析至华为云中国节点，排除出 Microsoft（同步排除出 Global）",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "microsoftuwp.com"
+      ]
+    },
+    {
+      "source_file": "Google.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,gvt1-cn.com",
+      "reason": "非 GFW 谷歌中国 CDN 域名由 China.list 直连承接（同步排除出 Global）",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "gvt1-cn.com"
+      ]
+    },
+    {
+      "source_file": "Google.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,265.com",
+      "reason": "谷歌中国导航域名非 GFW 阻断目标，由 China.list 直连承接",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "265.com"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "IP-CIDR,203.208.39.0/24,no-resolve",
+      "reason": "Google 北京谷翔中国大陆 IP 段（AS24424）已在 China_IP.list 范围内，排除出 Global 改直连",
+      "destination": "China_IP.list → DIRECT",
+      "route_tests": [
+        "203.208.39.1"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "IP-CIDR,203.208.40.0/23,no-resolve",
+      "reason": "Google 北京谷翔中国大陆 IP 段（AS24424）已在 China_IP.list 范围内，排除出 Global 改直连",
+      "destination": "China_IP.list → DIRECT",
+      "route_tests": [
+        "203.208.40.1"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "IP-CIDR,203.208.43.0/24,no-resolve",
+      "reason": "Google 北京谷翔中国大陆 IP 段（AS24424）已在 China_IP.list 范围内，排除出 Global 改直连",
+      "destination": "China_IP.list → DIRECT",
+      "route_tests": [
+        "203.208.43.1"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "IP-CIDR,203.208.50.0/24,no-resolve",
+      "reason": "Google 北京谷翔中国大陆 IP 段（AS24424）已在 China_IP.list 范围内，排除出 Global 改直连",
+      "destination": "China_IP.list → DIRECT",
+      "route_tests": [
+        "203.208.50.1"
+      ]
+    },
+    {
+      "source_file": "China.txt",
+      "rule": "DOMAIN-SUFFIX,longbridge.cn",
+      "reason": "长桥中国站点解析至上海阿里云 OSS，从 Global 排除后显式直连",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "longbridge.cn"
+      ]
     }
   ]
 }

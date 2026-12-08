@@ -581,3 +581,50 @@ DOMAIN,roco.qq.com
 
 # ZTE Devices domain resolves strictly to mainland China CDN nodes (Qiniu/China Telecom).
 DOMAIN,ztedevices.com
+
+# Google Beijing China mainland IPs (AS24424 GOOGLECN, already covered by China_IP.list 203.208.32.0/19).
+IP-CIDR,203.208.39.0/24,no-resolve
+IP-CIDR,203.208.40.0/23,no-resolve
+IP-CIDR,203.208.43.0/24,no-resolve
+IP-CIDR,203.208.50.0/24,no-resolve
+
+# Mainland China non-GFW domains and dead NXDOMAIN/SERVFAIL upstream entries.
+DOMAIN-SUFFIX,thaicn.com
+DOMAIN-SUFFIX,longbridge.cn
+DOMAIN-SUFFIX,airport-gov-cn.com
+DOMAIN-SUFFIX,hpcodewarsbcn.com
+DOMAIN-SUFFIX,taoil-cn.sbs
+DOMAIN-SUFFIX,youtubecn.com
+DOMAIN-SUFFIX,typcn.com
+DOMAIN-SUFFIX,cn.windowssearch.com
+DOMAIN-SUFFIX,hockeyapp.net
+DOMAIN-SUFFIX,cs11.wpc.v0cdn.net
+DOMAIN-SUFFIX,cs9.wac.phicdn.net
+DOMAIN-SUFFIX,joinmva.com
+DOMAIN-SUFFIX,msa.akadns6.net
+DOMAIN-SUFFIX,a1158.g.akamai.net
+DOMAIN-SUFFIX,a122.dscg3.akamai.net
+DOMAIN-SUFFIX,a767.dscg3.akamai.net
+
+# Keep Microsoft China-hosted domain and Google China -cn domains out of Global after service-list exclusions.
+DOMAIN-SUFFIX,microsoftuwp.com
+DOMAIN-SUFFIX,gonglchuangl.net
+DOMAIN-SUFFIX,doubleclick-cn.net
+DOMAIN-SUFFIX,google-analytics-cn.com
+DOMAIN-SUFFIX,googleapis-cn.com
+DOMAIN-SUFFIX,gvt1-cn.com
+DOMAIN-SUFFIX,2mdn-cn.net
+DOMAIN-SUFFIX,admob-cn.com
+DOMAIN-SUFFIX,googlesyndication-cn.com
+DOMAIN-SUFFIX,googlevads-cn.com
+DOMAIN-SUFFIX,gongyichuangyi.net
+DOMAIN-SUFFIX,googleoptimize-cn.com
+DOMAIN-SUFFIX,googleapps-cn.com
+DOMAIN-SUFFIX,app-measurement-cn.com
+DOMAIN-SUFFIX,googleflights-cn.net
+DOMAIN-SUFFIX,dartsearch-cn.net
+DOMAIN-SUFFIX,googletagmanager-cn.com
+DOMAIN-SUFFIX,googleadservices-cn.com
+DOMAIN-SUFFIX,googletagservices-cn.com
+DOMAIN-SUFFIX,googletraveladservices-cn.com
+DOMAIN-SUFFIX,gstatic-cn.com

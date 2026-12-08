@@ -119,3 +119,33 @@ PROCESS-NAME,BackupandSync
 # Two public resolvers returned NXDOMAIN for these retired domains.
 DOMAIN-SUFFIX,app-measurement.net
 DOMAIN-SUFFIX,certificate-transparency.dev
+
+# Redundant entries already shadowed by earlier Download.list (Download) or AdBlock.list (REJECT).
+DOMAIN-SUFFIX,gcr.io
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,googlesyndication.com
+DOMAIN-SUFFIX,googlesyndication-cn.com
+
+# Verified China-hosted Google -cn / 265 domains (non-GFW, present in China.list, resolve to CN Google IPs on AliDNS).
+DOMAIN-SUFFIX,265.com
+DOMAIN-SUFFIX,gvt1-cn.com
+DOMAIN-SUFFIX,gvt2-cn.com
+DOMAIN-SUFFIX,2mdn-cn.net
+DOMAIN-SUFFIX,admob-cn.com
+DOMAIN-SUFFIX,app-measurement-cn.com
+DOMAIN-SUFFIX,dartsearch-cn.net
+DOMAIN-SUFFIX,doubleclick-cn.net
+DOMAIN-SUFFIX,google-analytics-cn.com
+DOMAIN-SUFFIX,googleadservices-cn.com
+DOMAIN-SUFFIX,googleapis-cn.com
+DOMAIN-SUFFIX,googleapps-cn.com
+DOMAIN-SUFFIX,googleflights-cn.net
+DOMAIN-SUFFIX,googleoptimize-cn.com
+DOMAIN-SUFFIX,googletagmanager-cn.com
+DOMAIN-SUFFIX,googletagservices-cn.com
+DOMAIN-SUFFIX,googletraveladservices-cn.com
+DOMAIN-SUFFIX,googlevads-cn.com
+DOMAIN-SUFFIX,gstatic-cn.com
+DOMAIN-SUFFIX,qiao-cn.com
+DOMAIN-SUFFIX,gonglchuangl.net
+DOMAIN-SUFFIX,gongyichuangyi.net
