@@ -46,7 +46,7 @@ CHATGPT_VOICE_PREFIXES = "https://openai.com/chatgpt-voice.json"
 
 # ── Canonical source list ─────────────────────────────────────────────────
 # Each entry: (source_label, source_url, target_ruleset, format_or_None)
-# format: "domainset" | "cidr" | "chatgpt-voice-json" | "chatgpt-voice-ip-json" | "speedtest-json-cn" | "speedtest-json-international" | "speedtest-cn-csv" | None
+# format: "domainset" | "cidr" | "strip-ip-cidr" | "chatgpt-voice-json" | "speedtest-json-cn" | "speedtest-json-international" | "speedtest-cn-csv" | None
 
 _SOURCES: list[tuple[str, str, str, str | None]] = [
     # Apple_AI.list
@@ -55,17 +55,14 @@ _SOURCES: list[tuple[str, str, str, str | None]] = [
     ("SukkaW AI", f"{SUKKA}/non_ip/ai.conf", "AI.list", None),
     ("Rabbit-Spec AIGC", f"{RABBIT}/AIGC.list", "AI.list", None),
     ("ConnersHua AI", f"{CHUA}/AI.list", "AI.list", None),
-    # AI_Voice_IP.list（由原 AI.list 中的 UDP:3478 AND 规则拆分，配合 AND+RULE-SET 使用）
-    ("OpenAI ChatGPT Voice", CHATGPT_VOICE_PREFIXES, "AI_Voice_IP.list", "chatgpt-voice-ip-json"),
-    # Apple.list
-    ("blackmatrix7 Apple", f"{BM7}/Apple/Apple_All_No_Resolve.list", "Apple.list", None),
+    ("OpenAI ChatGPT Voice", CHATGPT_VOICE_PREFIXES, "AI.list", "chatgpt-voice-json"),
+    # Apple.list（改为 Manual 核心精简维护，移除 1,353 条上游长尾/商标抢注域名）
     # Apple_CN.list
     ("SukkaW Apple CN", f"{SUKKA}/non_ip/apple_cn.conf", "Apple_CN.list", None),
     ("SukkaW Apple CDN", f"{SUKKA}/domainset/apple_cdn.conf", "Apple_CN.list", "domainset"),
     # CDN.list
     ("SukkaW CDN", f"{SUKKA}/non_ip/cdn.conf", "CDN.list", None),
-    # Download.list: keep the source fragment until expanded S3 coverage is reviewed.
-    ("SukkaW Download", f"{SUKKA_SOURCE}/domainset/download.conf", "Download.list", "domainset"),
+    # Download.list（精简为 Manual 核心包源 + SukkaW Game Download，移除 1,546 条长尾下载站点）
     ("SukkaW Game Download", f"{SUKKA}/domainset/game-download.conf", "Download.list", "domainset"),
     # China.list
     ("SukkaW Domestic", f"{SUKKA}/non_ip/domestic.conf", "China.list", None),
@@ -86,8 +83,8 @@ _SOURCES: list[tuple[str, str, str, str | None]] = [
     ("blackmatrix7 Game", f"{BM7}/Game/Game.list", "Game.list", None),
     # Global.list
     ("blackmatrix7 Global", f"{BM7}/Global/Global_All_No_Resolve.list", "Global.list", None),
-    # GlobalMedia.list
-    ("blackmatrix7 GlobalMedia", f"{BM7}/GlobalMedia/GlobalMedia_All_No_Resolve.list", "GlobalMedia.list", None),
+    # GlobalMedia.list（剔除 blackmatrix7 离散 CDN IP-CIDR，实测可大幅降低匹配耗时）
+    ("blackmatrix7 GlobalMedia", f"{BM7}/GlobalMedia/GlobalMedia_All_No_Resolve.list", "GlobalMedia.list", "strip-ip-cidr"),
     # Sukka's all-region stream.conf makes GlobalMedia the superset of every
     # streaming service; dedicated and regional rulesets match first.
     ("SukkaW Stream", f"{SUKKA}/non_ip/stream.conf", "GlobalMedia.list", None),
@@ -106,9 +103,8 @@ _SOURCES: list[tuple[str, str, str, str | None]] = [
     ("blackmatrix7 Facebook", f"{BM7}/Facebook/Facebook.list", "SocialMedia.list", None),
     ("blackmatrix7 Instagram", f"{BM7}/Instagram/Instagram.list", "SocialMedia.list", None),
     ("blackmatrix7 Twitter", f"{BM7}/Twitter/Twitter.list", "SocialMedia.list", None),
-    # Speedtest.list: keep the source fragment until added mainland endpoints are classified.
+    # Speedtest.list（精简为通用测速域 + Manual，移除 1,594 条境外单个测速服务器列表）
     ("SukkaW Speedtest", f"{SUKKA_SOURCE}/domainset/speedtest.conf", "Speedtest.list", "domainset"),
-    ("SukkaW Speedtest Servers International", SPEEDTEST_SERVERS, "Speedtest.list", "speedtest-json-international"),
     ("SukkaW Speedtest Servers China", SPEEDTEST_SERVERS, "Speedtest_China.list", "speedtest-json-cn"),
     ("spiritLHLS Speedtest.cn China", SPEEDTEST_CN_CSV, "Speedtest_China.list", "speedtest-cn-csv"),
     # HKMedia/TW/JP/US.list: Sukka regional streaming. Services available
@@ -155,6 +151,7 @@ for _label, _url, _rs, _fmt in _SOURCES:
 # broad upstream reject lists were disabled because they broke apps too often.
 MANUAL_ONLY_RULESETS: tuple[str, ...] = (
     "AdBlock.list", "Claude.list", "AppleMedia.list", "InternationalMedia.list", "Binance.list",
+    "Apple.list",
 )
 for _rs in MANUAL_ONLY_RULESETS:
     RULE_SPECS.setdefault(_rs, (_rs.replace(".list", ""), []))
@@ -203,7 +200,6 @@ if _missing:
 SUKKA_ENTRYPOINT_PATHS = {
     "SukkaW AI": "non_ip/ai.conf",
     "SukkaW CDN": "non_ip/cdn.conf",
-    "SukkaW Download": "domainset/download.conf",
     "SukkaW Game Download": "domainset/game-download.conf",
     "SukkaW Speedtest": "domainset/speedtest.conf",
 }

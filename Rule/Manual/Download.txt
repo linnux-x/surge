@@ -32,3 +32,17 @@ DOMAIN,liveupdate01s.asus.com
 # PlayStation console firmware distribution and update checks.
 DOMAIN-SUFFIX,ps4.update.playstation.net
 DOMAIN-SUFFIX,ps5.update.playstation.net
+
+# Core developer package registries & official installer downloads (curated lightweight set).
+DOMAIN,registry.npmjs.org
+DOMAIN,packages.microsoft.com
+DOMAIN,mcr.microsoft.com
+DOMAIN,dl.snipaste.com
+DOMAIN,download.snipaste.com
+DOMAIN,downloads.cursor.com
+DOMAIN,persistent.oaistatic.com
+DOMAIN,cas-bridge.xethub.hf.co
+DOMAIN,download.jetbrains.com
+DOMAIN-SUFFIX,deb.debian.org
+DOMAIN-SUFFIX,gcr.io
+DOMAIN-SUFFIX,download.minecraft.net

@@ -260,6 +260,19 @@ class SourceTransformTests(unittest.TestCase):
             self.assertNotIn('DOMAIN-SUFFIX,segment.io', rules)
             self.assertNotIn('DOMAIN-SUFFIX,sentry.io', rules)
 
+    def test_strip_ip_cidr_removes_ip_cidrs_while_keeping_domains_and_asn(self):
+        lines = [
+            'DOMAIN-SUFFIX,netflix.com',
+            'IP-CIDR,1.2.3.0/24,no-resolve',
+            'IP-CIDR6,2001:db8::/32,no-resolve',
+            'IP-ASN,2906,no-resolve',
+            'PROCESS-NAME,tv.app',
+        ]
+        self.assertEqual(
+            convert_source(lines, 'strip-ip-cidr'),
+            ['DOMAIN-SUFFIX,netflix.com', 'IP-ASN,2906,no-resolve', 'PROCESS-NAME,tv.app'],
+        )
+
     def test_all_target_guardrails_match_pre_refactor_results(self):
         for target, expected in FIXTURE['guardrails'].items():
             with self.subTest(target=target):

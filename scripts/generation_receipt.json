@@ -3,22 +3,15 @@
   "rule_files": [
     {
       "file": "AI.list",
-      "rules": 432,
+      "rules": 876,
       "types": {
+        "AND": 444,
         "DOMAIN": 94,
         "DOMAIN-SUFFIX": 329,
         "DOMAIN-WILDCARD": 8,
         "IP-ASN": 1
       },
-      "sha256": "36358e11c65cd22f0d044a2693f797811964826809e5118169f2a413e6033bc4"
-    },
-    {
-      "file": "AI_Voice_IP.list",
-      "rules": 442,
-      "types": {
-        "IP-CIDR": 442
-      },
-      "sha256": "a7ba59d4bc7213c09984f0144f01e4508b3ec10318697cbf36cc2cd87819abd2"
+      "sha256": "b19e3aaacca9b91ec0478874533d0af4dfa778220e38edc11f00893ce10485d8"
     },
     {
       "file": "AdBlock.list",
@@ -30,15 +23,15 @@
     },
     {
       "file": "Apple.list",
-      "rules": 1363,
+      "rules": 39,
       "types": {
         "AND": 1,
-        "DOMAIN": 10,
-        "DOMAIN-SUFFIX": 1343,
+        "DOMAIN": 5,
+        "DOMAIN-SUFFIX": 24,
         "IP-CIDR": 6,
         "IP-CIDR6": 3
       },
-      "sha256": "8ee7bca4228c0d308cf1d65d69888187bc8980f57bb0bbdf5d2e7299274d65f0"
+      "sha256": "15dfa9c23804fc2135a054260a5dd2fe12ec2c17c332248d4bc079c6cb12b40f"
     },
     {
       "file": "AppleMedia.list",
@@ -135,13 +128,13 @@
     },
     {
       "file": "Download.list",
-      "rules": 1613,
+      "rules": 79,
       "types": {
-        "DOMAIN": 1433,
-        "DOMAIN-SUFFIX": 179,
+        "DOMAIN": 57,
+        "DOMAIN-SUFFIX": 21,
         "URL-REGEX": 1
       },
-      "sha256": "6c5c8fa9b872a2e9d8eacc63c518ab9efbadd6a5918a4288dfc984b4995b288f"
+      "sha256": "e29ababcd9028b720e89ea7409b883eed8072db13556dcfd11a80cc00e91fedc"
     },
     {
       "file": "Game.list",
@@ -156,30 +149,28 @@
     },
     {
       "file": "Global.list",
-      "rules": 24610,
+      "rules": 25948,
       "types": {
         "AND": 1,
-        "DOMAIN": 119,
+        "DOMAIN": 123,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 24379,
-        "IP-CIDR": 110
+        "DOMAIN-SUFFIX": 25699,
+        "IP-CIDR": 124
       },
-      "sha256": "bc3077ea47abe831b669f3b87ff543a3821b84e21222819deeb99e17721db89b"
+      "sha256": "8c6deec8dc20e5e996b7d5312c636b22b82d05fc2ad3ae4db31a94903f1cd000"
     },
     {
       "file": "GlobalMedia.list",
-      "rules": 2138,
+      "rules": 1256,
       "types": {
         "AND": 1,
         "DOMAIN": 51,
         "DOMAIN-SUFFIX": 1188,
         "DOMAIN-WILDCARD": 2,
         "IP-ASN": 2,
-        "IP-CIDR": 876,
-        "IP-CIDR6": 6,
         "PROCESS-NAME": 12
       },
-      "sha256": "7cfa38d0d9c5a6c404664ff4982d0160170569c19565ccf438caeee248c0f1cb"
+      "sha256": "9293ebf3a60444c4461980f89db6455232ca16bf7d189aefdba2cccc7fc9fd62"
     },
     {
       "file": "Google.list",
@@ -274,13 +265,13 @@
     },
     {
       "file": "Speedtest.list",
-      "rules": 1720,
+      "rules": 126,
       "types": {
         "AND": 2,
-        "DOMAIN": 1607,
+        "DOMAIN": 13,
         "DOMAIN-SUFFIX": 111
       },
-      "sha256": "03ce94ea2073d889b1f9de1d63780ae723cc09a68eb66411d655478a434e49bf"
+      "sha256": "a12defb1b0e661c48dfb87c8042ba689c0f045cc71cda1c82b901d18258d4bf2"
     },
     {
       "file": "Speedtest_China.list",
@@ -368,24 +359,24 @@
       "sha256": "978ca938676b434955d6775ac43d0cf055b2ba30b87f55b4eec4f229b2d8511b"
     }
   ],
-  "total_rules": 156728,
+  "total_rules": 152734,
   "rule_types": {
-    "AND": 11,
-    "DOMAIN": 3799,
+    "AND": 455,
+    "DOMAIN": 828,
     "DOMAIN-KEYWORD": 1,
-    "DOMAIN-SUFFIX": 141486,
+    "DOMAIN-SUFFIX": 141329,
     "DOMAIN-WILDCARD": 20,
     "IP-ASN": 6,
-    "IP-CIDR": 7787,
-    "IP-CIDR6": 3589,
+    "IP-CIDR": 6483,
+    "IP-CIDR6": 3583,
     "PROCESS-NAME": 27,
     "URL-REGEX": 2
   },
   "source_attribution": {
     "ConnersHua AI": 3,
     "Loyalsoldier China CIDR": 9735,
-    "Manual Rules": 833,
-    "OpenAI ChatGPT Voice": 442,
+    "Manual Rules": 874,
+    "OpenAI ChatGPT Voice": 444,
     "Rabbit-Spec AIGC": 236,
     "Rabbit-Spec China": 375,
     "RocM301 Apple-AI": 6,
@@ -394,27 +385,24 @@
     "SukkaW Apple CN": 5,
     "SukkaW CDN": 5,
     "SukkaW Domestic": 838,
-    "SukkaW Download": 1546,
     "SukkaW Game Download": 52,
     "SukkaW Microsoft CDN": 51,
     "SukkaW Speedtest": 120,
     "SukkaW Speedtest Servers China": 1,
-    "SukkaW Speedtest Servers International": 1594,
     "SukkaW Stream": 48,
     "SukkaW Stream HK": 24,
     "SukkaW Stream JP": 18,
     "SukkaW Stream TW": 19,
     "SukkaW Stream US": 33,
     "Telegram Official CIDR": 11,
-    "blackmatrix7 Apple": 1353,
     "blackmatrix7 ChinaMaxNoIP Domain": 109328,
     "blackmatrix7 ChinaMedia": 339,
     "blackmatrix7 Discord": 29,
     "blackmatrix7 Disney": 139,
     "blackmatrix7 Facebook": 556,
     "blackmatrix7 Game": 520,
-    "blackmatrix7 Global": 24446,
-    "blackmatrix7 GlobalMedia": 2061,
+    "blackmatrix7 Global": 25784,
+    "blackmatrix7 GlobalMedia": 1179,
     "blackmatrix7 Google": 665,
     "blackmatrix7 Microsoft": 455,
     "blackmatrix7 Netflix": 24,
@@ -427,12 +415,11 @@
     "blackmatrix7 YouTube": 174,
     "spiritLHLS Speedtest.cn China": 52
   },
-  "manifest_files": 36,
+  "manifest_files": 35,
   "manifests_sha256": {
-    "AI.manifest": "4c89a244bb69354f8d3ee42a791913644a22b2f207b2e805de4dbd68a797fd73",
-    "AI_Voice_IP.manifest": "ce49c937ba66499e84586272fbd9642110943ffda1b8b6510d36f8de348b3910",
+    "AI.manifest": "8976ed87a5142292470a5b4a18aa7206ff23097afeb844700f57968559e5338e",
     "AdBlock.manifest": "c7bedbd5e84159b346bc079d882aec3b25d0c9f9d4fd5923a4046d6e47ab065d",
-    "Apple.manifest": "fb2c87f1d6f75b0203065558b53dfd26ea1d39a920b5f0ff4565567d7fe1b896",
+    "Apple.manifest": "e4220dafc53b1969f1f1ae00f716e6f5084ecb82de05bdd931d864ef05183787",
     "AppleMedia.manifest": "d06efaca30249307cc6d5b1fe0df1039d7e6564c270412a944a26509f06ed085",
     "Apple_AI.manifest": "0d5b5a5cd034b2a5de8e12a8dd1291d9b0af74506fd92283d9558be4f85f51ad",
     "Apple_CN.manifest": "8e878cd5ed63f35179e3c92fa238c32e65eb5ed8644572e72b39b1dbd1f1467e",
@@ -443,10 +430,10 @@
     "China_IP.manifest": "e1acf1df98619930add8400ecabc8ce4a2c1ff8907cec02865752ad30daf9623",
     "Claude.manifest": "ed214099124824dbd62de5efa50f27966fb899dba07f23ed128ab168df8d72ac",
     "Disney.manifest": "0dfb935136b1840024f39013340a2b339fba4277db2c272cbc08ae2911b74cf3",
-    "Download.manifest": "464f7437d2985a83cd11ee85a8fffb4163aa58ce5dddc033cb35719651db3e74",
+    "Download.manifest": "567c528fc01fdd9cd14dad9eafe308ca6f602020716d922415a74f9089d97f42",
     "Game.manifest": "68235739686fd79e119d889661ce25a4229f1e61d0a2a1f361053f13902b4380",
-    "Global.manifest": "9baf9b2c6c0d199f06a1f4d798aa66e2e6d5d39b5f2606570e100fab05775f24",
-    "GlobalMedia.manifest": "0dd73c087553ea6421c29834d5786299327a71d0e6942d6472b6a61bb3b8ba24",
+    "Global.manifest": "de93acad0a622df52d5164381122645d03bc9ace6158d29dadcf557450a37c32",
+    "GlobalMedia.manifest": "35ef6cfa09ccbc07f81dddea8a96762613626bcffbc739b980f453bee8f1b172",
     "Google.manifest": "e24322cd62299e7b29a8d47c71b857d4233bb4688058e2b9adc1b83120a9a80e",
     "HKMedia.manifest": "1070f3c963dc171abb35c67b47d5941399e97c1326ca59e8aee8bd5a978039b5",
     "InternationalMedia.manifest": "fe260939400bc5b3dc27eb866708d63a19966f17bb8cf0520c982cfde469d8dd",
@@ -456,7 +443,7 @@
     "Netflix.manifest": "3cc751f71e68964254d739b42238b4eedec5cf652b78895b99c04d1d54724527",
     "PayPal.manifest": "95f1f07b215811a3f5591caf6eade7864a70f4b0ba5dbd5c0df21c6280084fa5",
     "SocialMedia.manifest": "69d8962051664cf4615a9743b54ec0f71774815101fae7fc62fa5d175b8ef148",
-    "Speedtest.manifest": "19faebb0f486446201d437ac4ae6dfa9b59ad920b36ed209a60c6ea2d74bf575",
+    "Speedtest.manifest": "401bf4fa9e80f74be46e3b8363726652ef6b4012515601d187cadcbe672e7df2",
     "Speedtest_China.manifest": "26bf7708baef377ca19673c95f5f07b8854de196273d1c2ae37c81dd10107bfe",
     "Spotify.manifest": "aa535f886a05d60a46c0182d92568a479f7be15c7513c8cdfdccc8c4d5c08b8f",
     "TWMedia.manifest": "9a5dd4be95c1e4d642b1b93601c1ecc8a524904be6740cd41fb45f22ba31e3c9",
@@ -466,11 +453,11 @@
     "WeChat.manifest": "d3084ce7e23c44e8e792dadcf800b2db7c42059ad62b6abf4cb631c4e5305d02",
     "YouTube.manifest": "5693c5ad6b9a17c96419bd4630fa244295c15b35671d24269279db1b01ae74bc"
   },
-  "sources_sha256": "e385d358ddf0c1af9565da59a6dcd0de9c8258e976281ed53190b414514bcc2f",
+  "sources_sha256": "9e6e6ab99a1060c1a2004e5e80ae2d9dc0667dda7cd988fe73d4756c0bcb76f6",
   "override_manifest_sha256": "0e43e29e03481491886bb8c9a3b108e92a0b49afced806816b0331079ca8dd8f",
   "diff_summary": {
-    "total_added": 447,
-    "total_removed": 448,
-    "total_source_changed": 0
+    "total_added": 1782,
+    "total_removed": 5334,
+    "total_source_changed": 41
   }
 }

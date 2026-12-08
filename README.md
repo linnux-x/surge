@@ -52,9 +52,8 @@ https://raw.githubusercontent.com/linnux-x/surge/main/Conf/Linnux.conf
 |---------|---------|------|
 | 🚫 AdBlock.list | 手工维护 | 实测到的纯广告投放域名小名单；`REJECT,pre-matching`，不收录归因、风控、跳转、崩溃上报 |
 | 🤖 Claude.list | 手工维护 | Claude / Anthropic 服务以及客户端下载与更新 |
-| 📱 AI.list | 3 源 | 海外 AI 服务与模型 API；排除国内产品与国内区域端点 |
-| 🎙️ AI_Voice_IP.list | 1 源 | OpenAI ChatGPT Voice UDP 3478 专用纯 IP 段，配合 `AND+RULE-SET` 短路匹配 |
-| 🍎 Apple.list | blackmatrix7 | Apple 全系服务 |
+| 📱 AI.list | 4 源 | 海外 AI 服务、模型 API 与 ChatGPT 语音；排除国内产品与国内区域端点 |
+| 🍎 Apple.list | 手工维护 | Apple 核心服务域名与自有 IP 段（精简版，剔除千余条长尾商标保护域） |
 | 🍎 Apple_AI.list | 1 源 | Apple Intelligence、Siri 与 Private Relay |
 | 🍎 Apple_CN.list | 2 源 | Apple 中国区 CDN 直连 |
 | 🍎 AppleMedia.list | 手工维护 | Apple TV 播放与 Apple News 专属端点 |
@@ -65,10 +64,10 @@ https://raw.githubusercontent.com/linnux-x/surge/main/Conf/Linnux.conf
 | 🌏 InternationalMedia.list | 手工维护 | 国际版 BiliBili 和爱奇艺，优先于地区和大陆规则 |
 | 📺 ChinaMedia.list | blackmatrix7 | 中国媒体服务 |
 | 🏰 Disney.list | blackmatrix7 | Disney+ |
-| ⬇️ Download.list | 2 源 | 下载、软件更新、游戏 CDN |
+| ⬇️ Download.list | 1 源 | 核心软件包与游戏 CDN 下载（精简版） |
 | 🎮 Game.list | blackmatrix7 | 游戏平台与服务 |
 | 🌍 Global.list | blackmatrix7 | 通用海外/代理域名 |
-| 🎬 GlobalMedia.list | 2 源 | 全部流媒体兜底（含 Sukka 全量 stream） |
+| 🎬 GlobalMedia.list | 2 源 | 全部流媒体兜底（含 Sukka 全量 stream；剔除离散 CDN IP 段） |
 | 🔍 Google.list | blackmatrix7 | Google 服务（不含 YouTube） |
 | 🪟 Microsoft.list | blackmatrix7 | Microsoft 服务（不含 GitHub） |
 | 🪟 Microsoft_CDN.list | SukkaW | MS CDN 直连 |
@@ -76,7 +75,7 @@ https://raw.githubusercontent.com/linnux-x/surge/main/Conf/Linnux.conf
 | 💰 PayPal.list | blackmatrix7 | PayPal |
 | 💬 SocialMedia.list | 4 源 | 社交媒体聚合（海外平台） |
 | ⚡ Speedtest_China.list | Sukka 官方服务器数据 · spiritLHLS | 按明确大陆地区字段筛选测速主机并直连 |
-| ⚡ Speedtest.list | SukkaW · 官方服务器数据 | 国际测速节点与专属测速服务 |
+| ⚡ Speedtest.list | 1 源 | 国际测速主域与专属测速服务（精简版，移除千余条单节点列表） |
 | 🎧 Spotify.list | blackmatrix7 | Spotify 音乐服务 |
 | 🇭🇰 HKMedia.list | SukkaW | 香港地区流媒体（Viu、myTV SUPER 等）及原本经香港组的 HBO Asia 旧端点 |
 | 🇨🇳 TWMedia.list | SukkaW | 台湾地区限定流媒体（KKTV、动画疯等） |
@@ -97,7 +96,7 @@ RULE-SET,https://raw.githubusercontent.com/linnux-x/surge/main/Rule/Binance.list
 
 ## 测速来源与覆盖
 
-- `Speedtest.list`：Sukka 的服务域名列表、官方测速服务器数据中的境外主机，以及本地 nperf.com 等规则。
+- `Speedtest.list`：Sukka 的通用测速服务域名列表与本地 nperf.com 等规则。
 - `Speedtest_China.list`：同一 Sukka 数据中 `cc=CN` 且 `country=China` 的主机，再由 spiritLHLS 的大陆省份 CSV 补充。
 - FAST.com 的页面、API 和测速数据统一使用 Netflix 出口。未启用 `Netflix.list` 时由 `GlobalMedia.list` 接管。
 - Sukka 官方 JSON 一次下载、分别生成两份列表；JSON 更新会触发两份规则和 Global 重建，CSV 更新会触发大陆规则和 Global 重建。
