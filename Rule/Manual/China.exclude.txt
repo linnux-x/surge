@@ -229,3 +229,8 @@ DOMAIN,ksn-tcert.geoksn.kaspersky.com
 DOMAIN,ksn-url.geoksn.kaspersky.com
 DOMAIN,ksn-verdict.geoksn.kaspersky.com
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+
+# Confirmed NXDOMAIN on both public resolvers (Google DNS and AliDNS).
+DOMAIN,certs-lb.apple.com.akadns.net
+DOMAIN,crl-lb.apple.com.akadns.net
+DOMAIN,cn.windowssearch.com

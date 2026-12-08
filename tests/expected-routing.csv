@@ -1200,10 +1200,10 @@ res.cloudinary.com.example,FINAL,Global,保留已核实的正式站或通用分�
 www.cloudflare.com,Global.list,Global,保留已核实的正式站或通用分流边界
 oss-cn-hongkong.aliyuncs.com,Global.list,Global,保留已核实的正式站或通用分流边界
 oss-cn-hangzhou.aliyuncs.com,China.list,DIRECT,保留已核实的正式站或通用分流边界
-203.208.39.1,Global.list,Global,保留已核实的正式站或通用分流边界
-203.208.40.1,Global.list,Global,保留已核实的正式站或通用分流边界
-203.208.43.1,Global.list,Global,保留已核实的正式站或通用分流边界
-203.208.50.1,Global.list,Global,保留已核实的正式站或通用分流边界
+203.208.39.1,China_IP.list,DIRECT,Google 北京谷翔中国大陆 IP（AS24424）排除出 Global 回落 China_IP 直连
+203.208.40.1,China_IP.list,DIRECT,Google 北京谷翔中国大陆 IP（AS24424）排除出 Global 回落 China_IP 直连
+203.208.43.1,China_IP.list,DIRECT,Google 北京谷翔中国大陆 IP（AS24424）排除出 Global 回落 China_IP 直连
+203.208.50.1,China_IP.list,DIRECT,Google 北京谷翔中国大陆 IP（AS24424）排除出 Global 回落 China_IP 直连
 www.dropbox.com,Global.list,Global,保留已核实的正式站或通用分流边界
 www.duolingo.com,Global.list,Global,保留已核实的正式站或通用分流边界
 raw.githubusercontent.com,Global.list,Global,保留已核实的正式站或通用分流边界
@@ -1574,3 +1574,20 @@ unity3dcloud.cn,China.list,DIRECT,Azure China 上海区域名由 Microsoft 移�
 cegid-cloud.cn,China.list,DIRECT,Azure China .cn 域名由 Microsoft 移回直连
 playfabcn.com,China.list,DIRECT,PlayFab 中国区域名由 Microsoft 移回直连
 xz.pphimalayanrt.com,China.list,DIRECT,国内阿里云 CDN 下载主机由 Game 移回直连
+sh-pod1-smp-device.apple.com,Apple_CN.list,DIRECT,上海 Apple 中国专属 pod 由 Apple_CN 直连
+gspe85-cn-ssl.ls.apple.com,Apple_CN.list,DIRECT,中国区 Apple 定位/地图节点由 Apple_CN 直连
+captive.apple.com,Apple_CN.list,DIRECT,Apple 门户探测域纳入 Apple_CN 直连
+amp-api.apps.apple.com,Apple_CN.list,DIRECT,App Store 中国区边缘 API 纳入 Apple_CN 直连
+download.microsoft.com,Microsoft_CDN.list,DIRECT,微软中国加速下载边缘纳入 Microsoft_CDN 直连
+uservoice.com,FINAL,Global,第三方反馈 SaaS 排除出 Microsoft
+localytics.com,FINAL,Global,第三方移动分析 SaaS 排除出 Microsoft
+fabric.io,Global.list,Global,已迁移至 Firebase 的原 Fabric 域排除出 Microsoft 回流 Global
+kumo.com,Global.list,Global,已非微软持有的三方站点排除出 Microsoft 回流 Global
+microsoftuwp.com,China.list,DIRECT,已由中国主机持有的域名排除出 Microsoft 与 Global 回落 China 直连
+hockeyapp.net,FINAL,Global,已关停的 SERVFAIL 历史域名排除出 Microsoft 与 Global
+gvt1-cn.com,China.list,DIRECT,非 GFW 谷歌中国 CDN 域排除出 Google 与 Global 回落 China 直连
+265.com,China.list,DIRECT,谷歌中国导航域排除出 Google 回落 China 直连
+thaicn.com,China.list,DIRECT,非 GFW 中国域排除出 Global 回落 China 直连
+longbridge.cn,China.list,DIRECT,阿里云上海直连域名排除出 Global 并显式纳入 China 直连
+111.30.160.1,China_IP.list,DIRECT,WeChat 剥离运营商/腾讯云 IDC 网段后由 China_IP 承接
+240e:e1:a800::1,China_IP.list,DIRECT,WeChat 剥离运营商宽大 IPv6 段后由 China_IP 承接

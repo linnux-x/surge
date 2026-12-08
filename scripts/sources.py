@@ -125,8 +125,8 @@ _SOURCES: list[tuple[str, str, str, str | None]] = [
     # added a failure point.
     # TikTok.list
     ("blackmatrix7 TikTok", f"{BM7}/TikTok/TikTok.list", "TikTok.list", None),
-    # WeChat.list
-    ("blackmatrix7 WeChat", f"{BM7}/WeChat/WeChat.list", "WeChat.list", None),
+    # WeChat.list（仅保留域名规则；剔除 67 条与 China_IP 重叠的运营商机房及腾讯云 CVM IP/IPv6 网段）
+    ("blackmatrix7 WeChat", f"{BM7}/WeChat/WeChat.list", "WeChat.list", "strip-ip-cidr"),
     # YouTube.list
     ("blackmatrix7 YouTube", f"{BM7}/YouTube/YouTube.list", "YouTube.list", None),
 ]

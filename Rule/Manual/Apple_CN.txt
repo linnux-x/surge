@@ -73,3 +73,24 @@ DOMAIN-SUFFIX,apzones.com
 
 # Associated domains: use the same policy as app-site-association.cdn-apple.com.
 DOMAIN,app-site-association.networking.apple
+
+# Verified Mainland China Apple pods, Geo/Maps, Push and App Store CN edges (prevents Apple.list shadowing).
+DOMAIN,sh-pod1-smp-device.apple.com
+DOMAIN,sh-pod3-smp-device.apple.com
+DOMAIN,tj-pod2-smp-device.apple.com
+DOMAIN,tj-pod3-smp-device.apple.com
+DOMAIN,gspe12-cn-ssl.ls.apple.com
+DOMAIN,gspe85-cn-ssl.ls.apple.com
+DOMAIN,cdn-cn.apple-mapkit.com
+DOMAIN-SUFFIX,captive.apple.com
+DOMAIN,configuration.ls.apple.com
+DOMAIN,discussionschinese.apple.com
+DOMAIN,init-p01st.push.apple.com
+DOMAIN,init-s01st.push.apple.com
+DOMAIN,init.gc.apple.com
+DOMAIN,init.gc-lb.apple.com.akadns.net
+DOMAIN,amp-api-edge.apps.apple.com
+DOMAIN,amp-api.apps.apple.com
+DOMAIN,amp-api-search-edge.apps.apple.com
+DOMAIN,amp-api-updates.apps.apple.com
+DOMAIN,api-edge.apps.apple.com

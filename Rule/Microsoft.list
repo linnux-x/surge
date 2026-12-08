@@ -1,9 +1,9 @@
 # NAME: Microsoft
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-08 16:05:11 +0800
+# UPDATED: 2026-12-08 16:46:36 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 464
+# TOTAL: 447
 
 # ======= Manual Rules ========
 # First-party Microsoft applications and isolated Office content.
@@ -36,9 +36,6 @@ AND,((PROTOCOL,UDP),(DEST-PORT,3478-3481),(IP-CIDR6,2603:1063::/38,no-resolve))
 # ======= blackmatrix7 Microsoft ========
 DOMAIN-SUFFIX,1drv.ms
 DOMAIN-SUFFIX,a-msedge.net
-DOMAIN-SUFFIX,a1158.g.akamai.net
-DOMAIN-SUFFIX,a122.dscg3.akamai.net
-DOMAIN-SUFFIX,a767.dscg3.akamai.net
 DOMAIN-SUFFIX,aadrm.com
 DOMAIN-SUFFIX,acompli.com
 DOMAIN-SUFFIX,acompli.net
@@ -138,8 +135,6 @@ DOMAIN-SUFFIX,cosmosdb.net
 DOMAIN-SUFFIX,crmdynint-gcc.com
 DOMAIN-SUFFIX,crmdynint.com
 DOMAIN-SUFFIX,crossborderexpansion.com
-DOMAIN-SUFFIX,cs11.wpc.v0cdn.net
-DOMAIN-SUFFIX,cs9.wac.phicdn.net
 DOMAIN-SUFFIX,devopsassessment.net
 DOMAIN-SUFFIX,devopsms.com
 DOMAIN-SUFFIX,dictate.ms
@@ -152,7 +147,6 @@ DOMAIN-SUFFIX,e-msedge.net
 DOMAIN-SUFFIX,efproject.net
 DOMAIN-SUFFIX,exp-tas.com
 DOMAIN-SUFFIX,explorebing.com
-DOMAIN-SUFFIX,fabric.io
 DOMAIN-SUFFIX,fasttrackreadysupport.com
 DOMAIN-SUFFIX,femalefounderscomp.com
 DOMAIN-SUFFIX,flipwithsurface.com
@@ -169,7 +163,6 @@ DOMAIN-SUFFIX,gigjam.com
 DOMAIN-SUFFIX,gotcosmos.com
 DOMAIN-SUFFIX,graphengine.io
 DOMAIN-SUFFIX,groupme.com
-DOMAIN-SUFFIX,hockeyapp.net
 DOMAIN-SUFFIX,hololens.com
 DOMAIN-SUFFIX,hotmail
 DOMAIN-SUFFIX,hotmail.co
@@ -190,17 +183,14 @@ DOMAIN-SUFFIX,internetexplorer.com
 DOMAIN-SUFFIX,intunewiki.com
 DOMAIN-SUFFIX,iotinactionevents.com
 DOMAIN-SUFFIX,joinms.com
-DOMAIN-SUFFIX,joinmva.com
 DOMAIN-SUFFIX,jwt.ms
 DOMAIN-SUFFIX,kidgrid.tv
-DOMAIN-SUFFIX,kumo.com
 DOMAIN-SUFFIX,latampartneruniversity.com
 DOMAIN-SUFFIX,live.com
 DOMAIN-SUFFIX,live.com.au
 DOMAIN-SUFFIX,live.eu
 DOMAIN-SUFFIX,live.net
 DOMAIN-SUFFIX,livetileedge.dsx.mp.microsoft.com.edgekey.net
-DOMAIN-SUFFIX,localytics.com
 DOMAIN-SUFFIX,lync.com
 DOMAIN-SUFFIX,m12.vc
 DOMAIN-SUFFIX,makecode.org
@@ -317,7 +307,6 @@ DOMAIN-SUFFIX,microsoftstream.com
 DOMAIN-SUFFIX,microsoftteams.com
 DOMAIN-SUFFIX,microsofttradein.com
 DOMAIN-SUFFIX,microsofttranslator.com
-DOMAIN-SUFFIX,microsoftuwp.com
 DOMAIN-SUFFIX,mmdnn.com
 DOMAIN-SUFFIX,momentumms.com
 DOMAIN-SUFFIX,mono-project.com
@@ -325,7 +314,6 @@ DOMAIN-SUFFIX,morphcharts.com
 DOMAIN-SUFFIX,mpnevolution.com
 DOMAIN-SUFFIX,ms-studiosmedia.com
 DOMAIN-SUFFIX,ms365surfaceoffer.com
-DOMAIN-SUFFIX,msa.akadns6.net
 DOMAIN-SUFFIX,msads.net
 DOMAIN-SUFFIX,msappproxy.net
 DOMAIN-SUFFIX,msauth.net
@@ -359,8 +347,6 @@ DOMAIN-SUFFIX,mstea.ms
 DOMAIN-SUFFIX,msturing.org
 DOMAIN-SUFFIX,msunlimitedcloudsummit.com
 DOMAIN-SUFFIX,msvevent.com
-DOMAIN-SUFFIX,msxiaobing.com
-DOMAIN-SUFFIX,msxiaoice.com
 DOMAIN-SUFFIX,myhomemsn.com
 DOMAIN-SUFFIX,mymicrosoft.com
 DOMAIN-SUFFIX,nextechafrica.net
@@ -376,7 +362,6 @@ DOMAIN-SUFFIX,office.com
 DOMAIN-SUFFIX,office.net
 DOMAIN-SUFFIX,office365.com
 DOMAIN-SUFFIX,officeppe.net
-DOMAIN-SUFFIX,omniroot.com
 DOMAIN-SUFFIX,onedrive.co
 DOMAIN-SUFFIX,onedrive.co.uk
 DOMAIN-SUFFIX,onedrive.eu
@@ -400,7 +385,6 @@ DOMAIN-SUFFIX,powerbi.com
 DOMAIN-SUFFIX,powershellgallery.com
 DOMAIN-SUFFIX,projectmurphy.net
 DOMAIN-SUFFIX,projectsangam.com
-DOMAIN-SUFFIX,public-trust.com
 DOMAIN-SUFFIX,pwabuilder.com
 DOMAIN-SUFFIX,pxt.io
 DOMAIN-SUFFIX,renovacionoffice.com
@@ -433,7 +417,6 @@ DOMAIN-SUFFIX,translatetheweb.com
 DOMAIN-SUFFIX,tryfunctions.com
 DOMAIN-SUFFIX,unlocklimitlesslearning.com
 DOMAIN-SUFFIX,userpxt.io
-DOMAIN-SUFFIX,uservoice.com
 DOMAIN-SUFFIX,uwpcommunitytoolkit.com
 DOMAIN-SUFFIX,vfsforgit.com
 DOMAIN-SUFFIX,vfsforgit.org
