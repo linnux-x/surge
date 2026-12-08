@@ -80,8 +80,8 @@ def convert_cidr(lines: list[str]) -> list[str]:
     return out
 
 
-def convert_chatgpt_voice(lines: list[str]) -> list[str]:
-    """Match the official Voice prefixes only on UDP 3478."""
+def _parse_chatgpt_voice_networks(lines: list[str]) -> list[ipaddress.IPv4Network | ipaddress.IPv6Network]:
+    """解析并校验官方 ChatGPT Voice CIDR 前缀列表。"""
     payload = json.loads("\n".join(lines))
     prefixes = payload.get("prefixes") if isinstance(payload, dict) else None
     if not isinstance(prefixes, list) or not prefixes:
@@ -100,9 +100,26 @@ def convert_chatgpt_voice(lines: list[str]) -> list[str]:
             raise ValueError(f"Invalid ChatGPT Voice prefix: {value}")
         networks.add(network)
 
+    return sorted(networks, key=ipaddress.get_mixed_type_key)
+
+
+def convert_chatgpt_voice(lines: list[str]) -> list[str]:
+    """Match the official Voice prefixes only on UDP 3478."""
     return [
         f"AND,((PROTOCOL,UDP),(DEST-PORT,3478),(IP-CIDR{'6' if network.version == 6 else ''},{network},no-resolve))"
-        for network in sorted(networks, key=ipaddress.get_mixed_type_key)
+        for network in _parse_chatgpt_voice_networks(lines)
+    ]
+
+
+def convert_chatgpt_voice_ips(lines: list[str]) -> list[str]:
+    """导出纯 IP-CIDR/IP-CIDR6 列表，配合外部 AND+RULE-SET 提升匹配效率。"""
+    networks = _parse_chatgpt_voice_networks(lines)
+    v4 = list(ipaddress.collapse_addresses([n for n in networks if n.version == 4]))
+    v6 = list(ipaddress.collapse_addresses([n for n in networks if n.version == 6]))
+    collapsed = sorted(v4 + v6, key=ipaddress.get_mixed_type_key)
+    return [
+        f"IP-CIDR{'6' if network.version == 6 else ''},{network},no-resolve"
+        for network in collapsed
     ]
 
 
@@ -144,6 +161,33 @@ def apply_project_guardrails(target_name: str, lines: list[str]) -> list[str]:
             line for line in out
             if not any(pattern.search(line.lower()) for pattern in CHINA_FALLBACK_EXCLUDE_PATTERNS)
         ]
+        # 展开唯一通配符 qhimgs?.com，使 China.list 保持纯 DOMAIN/DOMAIN-SUFFIX 集合
+        expanded_china: list[str] = []
+        for line in out:
+            if line.lower() == "domain-wildcard,qhimgs?.com":
+                expanded_china.extend(
+                    f"DOMAIN-SUFFIX,qhimgs{d}.com" for d in range(7, 10)
+                )
+            else:
+                expanded_china.append(line)
+        out = expanded_china
+    elif target_name == "Microsoft_CDN.list":
+        # 合并两条相邻的 Microsoft PKI URL-REGEX，减少靠前位置的正则求值次数
+        pki_rules = {
+            r"URL-REGEX,^http://www\.microsoft\.com/pki/",
+            r"URL-REGEX,^http://www\.microsoft\.com/pkiops/",
+        }
+        if pki_rules.issubset(set(out)):
+            merged_ms: list[str] = []
+            inserted = False
+            for line in out:
+                if line in pki_rules:
+                    if not inserted:
+                        merged_ms.append(r"URL-REGEX,^http://www\.microsoft\.com/pki(?:ops)?/")
+                        inserted = True
+                else:
+                    merged_ms.append(line)
+            out = merged_ms
     elif target_name == "China_IP.list":
         out = [re.sub(r",(no-resolve|NO-RESOLVE)", "", l, flags=re.IGNORECASE) for l in out]
 
@@ -197,6 +241,8 @@ def convert_source(lines: list[str], source_format: str | None) -> list[str]:
         return convert_speedtest(lines, source_format)
     if source_format == "chatgpt-voice-json":
         return convert_chatgpt_voice(lines)
+    if source_format == "chatgpt-voice-ip-json":
+        return convert_chatgpt_voice_ips(lines)
     cleaned = clean_source(lines)
     if source_format == "domainset":
         return convert_domainset(cleaned)

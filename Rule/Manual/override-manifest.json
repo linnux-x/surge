@@ -1381,8 +1381,8 @@
     },
     {
       "source_file": "AI.txt",
-      "rule": "DOMAIN,cdn.openaimerge.com",
-      "reason": "OpenAI 网络文档仅列出此精确 CDN 主机",
+      "rule": "DOMAIN-SUFFIX,openaimerge.com",
+      "reason": "OpenAI 专用域名归入 AI",
       "destination": "AI.list → AI",
       "route_tests": ["cdn.openaimerge.com", "openaimerge.com"]
     },
