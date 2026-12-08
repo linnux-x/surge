@@ -46,7 +46,7 @@ CHATGPT_VOICE_PREFIXES = "https://openai.com/chatgpt-voice.json"
 
 # ── Canonical source list ─────────────────────────────────────────────────
 # Each entry: (source_label, source_url, target_ruleset, format_or_None)
-# format: "domainset" | "cidr" | "chatgpt-voice-json" | "speedtest-json-cn" | "speedtest-json-international" | "speedtest-cn-csv" | None
+# format: "domainset" | "cidr" | "chatgpt-voice-json" | "chatgpt-voice-ip-json" | "speedtest-json-cn" | "speedtest-json-international" | "speedtest-cn-csv" | None
 
 _SOURCES: list[tuple[str, str, str, str | None]] = [
     # Apple_AI.list
@@ -55,7 +55,8 @@ _SOURCES: list[tuple[str, str, str, str | None]] = [
     ("SukkaW AI", f"{SUKKA}/non_ip/ai.conf", "AI.list", None),
     ("Rabbit-Spec AIGC", f"{RABBIT}/AIGC.list", "AI.list", None),
     ("ConnersHua AI", f"{CHUA}/AI.list", "AI.list", None),
-    ("OpenAI ChatGPT Voice", CHATGPT_VOICE_PREFIXES, "AI.list", "chatgpt-voice-json"),
+    # AI_Voice_IP.list（由原 AI.list 中的 UDP:3478 AND 规则拆分，配合 AND+RULE-SET 使用）
+    ("OpenAI ChatGPT Voice", CHATGPT_VOICE_PREFIXES, "AI_Voice_IP.list", "chatgpt-voice-ip-json"),
     # Apple.list
     ("blackmatrix7 Apple", f"{BM7}/Apple/Apple_All_No_Resolve.list", "Apple.list", None),
     # Apple_CN.list

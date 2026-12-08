@@ -1,9 +1,9 @@
 # NAME: Microsoft_CDN
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-11-21 19:32:47 +0800
+# UPDATED: 2026-12-08 10:44:23 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 82
+# TOTAL: 81
 
 # ======= Manual Rules ========
 DOMAIN-SUFFIX,aspnetcdn.com
@@ -90,5 +90,4 @@ DOMAIN-SUFFIX,azuremigratetest.download.prss.microsoft.com
 DOMAIN-SUFFIX,azurestackhubuat.download.prss.microsoft.com
 DOMAIN-SUFFIX,mpnbenefitsrtluat.download.prss.microsoft.com
 DOMAIN-SUFFIX,storecorefulfillment.download.prss.microsoft.com
-URL-REGEX,^http://www\.microsoft\.com/pki/
-URL-REGEX,^http://www\.microsoft\.com/pkiops/
+URL-REGEX,^http://www\.microsoft\.com/pki(?:ops)?/

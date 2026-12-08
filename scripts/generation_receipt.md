@@ -1,34 +1,34 @@
 # Surge 规则生成收据
 
-- 规则文件：35
-- 规则总数：156729
-- manifest 文件：35
+- 规则文件：36
+- 规则总数：156728
+- manifest 文件：36
 
 ## 差异摘要
 
-- 新增：19
-- 删除：1
+- 新增：447
+- 删除：448
 - 来源迁移：0
 
 ## 规则类型
 
-- AND: 455
-- DOMAIN: 3800
+- AND: 11
+- DOMAIN: 3799
 - DOMAIN-KEYWORD: 1
-- DOMAIN-SUFFIX: 141482
-- DOMAIN-WILDCARD: 21
+- DOMAIN-SUFFIX: 141486
+- DOMAIN-WILDCARD: 20
 - IP-ASN: 6
-- IP-CIDR: 7345
+- IP-CIDR: 7787
 - IP-CIDR6: 3589
 - PROCESS-NAME: 27
-- URL-REGEX: 3
+- URL-REGEX: 2
 
 ## 来源归属
 
 - ConnersHua AI: 3
 - Loyalsoldier China CIDR: 9735
 - Manual Rules: 833
-- OpenAI ChatGPT Voice: 444
+- OpenAI ChatGPT Voice: 442
 - Rabbit-Spec AIGC: 236
 - Rabbit-Spec China: 375
 - RocM301 Apple-AI: 6
@@ -36,10 +36,10 @@
 - SukkaW Apple CDN: 152
 - SukkaW Apple CN: 5
 - SukkaW CDN: 5
-- SukkaW Domestic: 836
+- SukkaW Domestic: 838
 - SukkaW Download: 1546
 - SukkaW Game Download: 52
-- SukkaW Microsoft CDN: 52
+- SukkaW Microsoft CDN: 51
 - SukkaW Speedtest: 120
 - SukkaW Speedtest Servers China: 1
 - SukkaW Speedtest Servers International: 1594

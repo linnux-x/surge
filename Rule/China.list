@@ -1,9 +1,9 @@
 # NAME: China
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-11-30 08:59:35 +0800
+# UPDATED: 2026-12-08 10:44:23 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 110588
+# TOTAL: 110590
 
 # ======= Manual Rules ========
 # Mainland China game services and download domains
@@ -910,7 +910,9 @@ DOMAIN-SUFFIX,alibabausercontent.com
 DOMAIN,cn.download.nvidia.com
 DOMAIN-SUFFIX,kingsoft-office-service.com
 DOMAIN-SUFFIX,dl.delivery.mp.microsoft.com
-DOMAIN-WILDCARD,qhimgs?.com
+DOMAIN-SUFFIX,qhimgs7.com
+DOMAIN-SUFFIX,qhimgs8.com
+DOMAIN-SUFFIX,qhimgs9.com
 
 # ======= blackmatrix7 ChinaMaxNoIP Domain ========
 DOMAIN-SUFFIX,0.zone
