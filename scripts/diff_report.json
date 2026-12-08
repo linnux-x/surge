@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T16:58:18.461420",
-  "total_added": 0,
-  "total_removed": 0,
+  "generated_at": "2026-12-08T18:28:38.821735",
+  "total_added": 10,
+  "total_removed": 16,
   "total_source_changed": 0,
   "diffs": [
     {
@@ -161,12 +161,119 @@
     {
       "file": "Download.list",
       "prev_total": 79,
-      "curr_total": 79,
-      "added_count": 0,
-      "removed_count": 0,
+      "curr_total": 78,
+      "added_count": 10,
+      "removed_count": 11,
       "source_changed_count": 0,
-      "added_sample": [],
-      "removed_sample": [],
+      "added_sample": [
+        {
+          "id": "1a0f3f32187f",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,ghcr.io"
+        },
+        {
+          "id": "30f339d9d27b",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,objects.githubusercontent.com"
+        },
+        {
+          "id": "3383ee68b664",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,pkg-containers.githubusercontent.com"
+        },
+        {
+          "id": "54bf5777c659",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,mirror.nforce.com"
+        },
+        {
+          "id": "8f88146e0a19",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,pythonhosted.org"
+        },
+        {
+          "id": "962dbf50c0ee",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,cloudflare.docker.com"
+        },
+        {
+          "id": "b13e2bf1fa9a",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,codeload.github.com"
+        },
+        {
+          "id": "bb3bc4580c36",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,pypi.org"
+        },
+        {
+          "id": "e05d9f841fb7",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,fastly.docker.com"
+        },
+        {
+          "id": "f9efbe85a522",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,registry-1.docker.io"
+        }
+      ],
+      "removed_sample": [
+        {
+          "id": "388ee7bfac75",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,ps4.update.playstation.net"
+        },
+        {
+          "id": "3dab2086eb1c",
+          "source": "SukkaW Game Download",
+          "rule": "DOMAIN-SUFFIX,steamcontent.com"
+        },
+        {
+          "id": "423632f775f9",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,downloads.cursor.com"
+        },
+        {
+          "id": "5f9482476a23",
+          "source": "SukkaW Game Download",
+          "rule": "DOMAIN,steam.naeu.qtlglb.com"
+        },
+        {
+          "id": "6f66f1eb92b0",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,ps5.update.playstation.net"
+        },
+        {
+          "id": "76eafedbaefe",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,deb.debian.org"
+        },
+        {
+          "id": "a055e8095b0b",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,persistent.oaistatic.com"
+        },
+        {
+          "id": "a43838715d72",
+          "source": "SukkaW Game Download",
+          "rule": "DOMAIN-SUFFIX,dl.playstation.net"
+        },
+        {
+          "id": "a66163b19707",
+          "source": "SukkaW Game Download",
+          "rule": "DOMAIN,steam.eca.qtlglb.com"
+        },
+        {
+          "id": "afdc9ee2524f",
+          "source": "SukkaW Game Download",
+          "rule": "DOMAIN,steam.apac.qtlglb.com"
+        },
+        {
+          "id": "e235ece3a035",
+          "source": "SukkaW Game Download",
+          "rule": "DOMAIN,steam.ru.qtlglb.com"
+        }
+      ],
       "source_changed_sample": []
     },
     {
@@ -183,12 +290,38 @@
     {
       "file": "Global.list",
       "prev_total": 26007,
-      "curr_total": 26007,
+      "curr_total": 26002,
       "added_count": 0,
-      "removed_count": 0,
+      "removed_count": 5,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [],
+      "removed_sample": [
+        {
+          "id": "1a0f3f32187f",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,ghcr.io"
+        },
+        {
+          "id": "54bf5777c659",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,mirror.nforce.com"
+        },
+        {
+          "id": "8f88146e0a19",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,pythonhosted.org"
+        },
+        {
+          "id": "bb3bc4580c36",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,pypi.org"
+        },
+        {
+          "id": "f9efbe85a522",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,registry-1.docker.io"
+        }
+      ],
       "source_changed_sample": []
     },
     {

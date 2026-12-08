@@ -133,13 +133,13 @@
     },
     {
       "file": "Download.list",
-      "rules": 79,
+      "rules": 78,
       "types": {
-        "DOMAIN": 57,
+        "DOMAIN": 56,
         "DOMAIN-SUFFIX": 21,
         "URL-REGEX": 1
       },
-      "sha256": "e29ababcd9028b720e89ea7409b883eed8072db13556dcfd11a80cc00e91fedc"
+      "sha256": "01bd414ec826b3eb299526c7a69399f5f245335319cf2a3ade47da4f9a4bc973"
     },
     {
       "file": "Game.list",
@@ -154,15 +154,15 @@
     },
     {
       "file": "Global.list",
-      "rules": 26007,
+      "rules": 26002,
       "types": {
         "AND": 1,
-        "DOMAIN": 123,
+        "DOMAIN": 121,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 25761,
+        "DOMAIN-SUFFIX": 25758,
         "IP-CIDR": 121
       },
-      "sha256": "fb688500a39f10174fee18ee3d88033d5083120ef6f5d0438266afa84d7f9f5b"
+      "sha256": "89711ff9ec5916a7fdc62669a6a448b0fd59a820bea867190c39a26e4dd017e3"
     },
     {
       "file": "GlobalMedia.list",
@@ -355,12 +355,12 @@
       "sha256": "978ca938676b434955d6775ac43d0cf055b2ba30b87f55b4eec4f229b2d8511b"
     }
   ],
-  "total_rules": 150537,
+  "total_rules": 150531,
   "rule_types": {
     "AND": 10,
-    "DOMAIN": 1105,
+    "DOMAIN": 1102,
     "DOMAIN-KEYWORD": 1,
-    "DOMAIN-SUFFIX": 142895,
+    "DOMAIN-SUFFIX": 142892,
     "DOMAIN-WILDCARD": 20,
     "IP-ASN": 6,
     "IP-CIDR": 5203,
@@ -370,7 +370,7 @@
   "source_attribution": {
     "ConnersHua AI": 3,
     "Loyalsoldier China CIDR": 5402,
-    "Manual Rules": 857,
+    "Manual Rules": 860,
     "OpenAI ChatGPT Voice": 843,
     "Rabbit-Spec AIGC": 241,
     "Rabbit-Spec China": 2447,
@@ -380,7 +380,7 @@
     "SukkaW Apple CN": 5,
     "SukkaW CDN": 5,
     "SukkaW Domestic": 693,
-    "SukkaW Game Download": 52,
+    "SukkaW Game Download": 46,
     "SukkaW Microsoft CDN": 51,
     "SukkaW Speedtest": 120,
     "SukkaW Speedtest Servers China": 1,
@@ -396,7 +396,7 @@
     "blackmatrix7 Disney": 134,
     "blackmatrix7 Facebook": 501,
     "blackmatrix7 Game": 515,
-    "blackmatrix7 Global": 25843,
+    "blackmatrix7 Global": 25840,
     "blackmatrix7 GlobalMedia": 1159,
     "blackmatrix7 Google": 639,
     "blackmatrix7 Microsoft": 428,
@@ -426,9 +426,9 @@
     "China_IP.manifest": "6b0b8872e8f07777ee69db1860843ccd3fcc565c4ca24c03375103329deadc2e",
     "Claude.manifest": "ed214099124824dbd62de5efa50f27966fb899dba07f23ed128ab168df8d72ac",
     "Disney.manifest": "60f5f5ec02aed53b6547b6fe7c4a5cf4be072310464a0768f283acb20adc7b7d",
-    "Download.manifest": "567c528fc01fdd9cd14dad9eafe308ca6f602020716d922415a74f9089d97f42",
+    "Download.manifest": "e6cce387c5aaffece22ba1f1db9951614ace31ed97ce39d62d734b378fa3a832",
     "Game.manifest": "9ebf078741b9e227b88120b2629a4b9ee4266b2c02d57ff1abfb75e80a7d8a30",
-    "Global.manifest": "0e008275770b85a778eb5d2cb80b203bd0b4f0be0fde2edcf037dace20c73fb6",
+    "Global.manifest": "cbbc9795eaacc0e8adbefce59995e534790eae3ad73990fdf1731992a449f44a",
     "GlobalMedia.manifest": "c0307920c0bceea654e1df6871979d630c8bbeaf53a7f9f5163fb72e24d29b21",
     "Google.manifest": "f82068c36c7e778c1f059a6fa4919e0be8e2110cd06fbae47d8bb278d1cfeaae",
     "HKMedia.manifest": "cbc5144eb9678c9dafd0e84193441aa6735cb78cc07d231fc58438431ad8e228",
@@ -450,10 +450,10 @@
     "YouTube.manifest": "5693c5ad6b9a17c96419bd4630fa244295c15b35671d24269279db1b01ae74bc"
   },
   "sources_sha256": "deac165f5533e1e2f37f105def3d8655b319b1c57b5d9cd4a6d5b18212229a10",
-  "override_manifest_sha256": "9e96c53148532d1c7653a0089c163e323a1deca6aaaa0079dfa69c2fa373592f",
+  "override_manifest_sha256": "a5828cb1fd324d5e032640a554cdbcfd2820c8d8c9bc906e1f6cf23bbafa487b",
   "diff_summary": {
-    "total_added": 0,
-    "total_removed": 0,
+    "total_added": 10,
+    "total_removed": 16,
     "total_source_changed": 0
   }
 }

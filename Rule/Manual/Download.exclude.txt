@@ -8,22 +8,8 @@ DOMAIN,releases.claude.com
 # S3 virtual-hosted buckets include service endpoints such as Venmo.
 DOMAIN-SUFFIX,s3.amazonaws.com
 
-# GitHub release/archive/container downloads are throttled on direct paths while the Download group defaults to DIRECT.
-# release-assets falls through to CDN.list (repo policy: release downloads → CDN); the rest fall through to Global.list or FINAL.
+# GitHub release downloads fall through to CDN.list (repo policy: release downloads → CDN).
 DOMAIN,release-assets.githubusercontent.com
-DOMAIN,objects.githubusercontent.com
-DOMAIN,pkg-containers.githubusercontent.com
-DOMAIN,codeload.github.com
-DOMAIN-SUFFIX,ghcr.io
-
-# Docker Hub registry and blob CDNs, same reason; docker.com suffixes fall through to Global.list, registry-1 to FINAL.
-DOMAIN,registry-1.docker.io
-DOMAIN-SUFFIX,cloudflare.docker.com
-DOMAIN-SUFFIX,fastly.docker.com
-
-# PyPI index and package files: direct downloads to the HA VM stalled at 0 B/s (2026-11-01), same reason as above.
-DOMAIN-SUFFIX,pypi.org
-DOMAIN-SUFFIX,pythonhosted.org
 
 # Shared storage tenants can serve uploads, apps and media. Keep verified download hosts explicitly.
 DOMAIN-SUFFIX,cloud-object-storage.appdomain.cloud
@@ -91,6 +77,12 @@ DOMAIN,download.visualstudio.microsoft.com
 DOMAIN,officecdn-microsoft-com.akamaized.net
 DOMAIN,ctldl.windowsupdate.com
 
-# NFOrce software mirror timed out on DIRECT and returned 200 through Global.
-DOMAIN,mirror.nforce.com
+# Direct-friendly game download CDNs moved to device-side Custom/Direct.list (DIRECT) while Download uses proxy.
+DOMAIN-SUFFIX,steamcontent.com
+DOMAIN,steam.ru.qtlglb.com
+DOMAIN,steam.eca.qtlglb.com
+DOMAIN,steam.apac.qtlglb.com
+DOMAIN,steam.naeu.qtlglb.com
+DOMAIN-SUFFIX,dl.playstation.net
+
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe

@@ -133,7 +133,7 @@ DOMAIN-SUFFIX,windows.net
 # Steam connection managers and network checks share the Game route with Valve IPs.
 DOMAIN-SUFFIX,steamserver.net
 
-# PlayStation firmware checks are handled by Download.
+# PlayStation firmware checks stay outside China.list (Game.list on public template, Custom/Direct.list on private devices).
 DOMAIN-SUFFIX,dcn01.ps4.update.playstation.net
 DOMAIN-SUFFIX,dcn01.ps5.update.playstation.net
 
