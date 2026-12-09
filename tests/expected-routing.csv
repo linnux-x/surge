@@ -315,14 +315,14 @@ audit-child.dialogflow.com,AI.list,AI,历史排除迁移：子域策略保持不
 amazonaws.com,Global.list,Global,历史裸值排除迁移：保留原有专属归属；AWS 修复为通用代理
 audit-child.amazonaws.com,Global.list,Global,历史排除迁移：子域策略保持不变（AWS 归属修正除外）
 audit-child.googlevideo.com,YouTube.list,YouTube,历史排除迁移：子域策略保持不变（AWS 归属修正除外）
-ggpht.cn,YouTube.list,YouTube,历史裸值排除迁移：保留原有专属归属；AWS 修复为通用代理
-audit-child.ggpht.cn,YouTube.list,YouTube,历史排除迁移：子域策略保持不变（AWS 归属修正除外）
+ggpht.cn,China.list,DIRECT,历史裸值排除迁移：保留原有专属归属；AWS 修复为通用代理
+audit-child.ggpht.cn,China.list,DIRECT,历史排除迁移：子域策略保持不变（AWS 归属修正除外）
 gvt1.com,Google.list,Google,历史裸值排除迁移：保留原有专属归属；AWS 修复为通用代理
 audit-child.gvt1.com,Google.list,Google,历史排除迁移：子域策略保持不变（AWS 归属修正除外）
 gvt2.com,Google.list,Google,历史裸值排除迁移：保留原有专属归属；AWS 修复为通用代理
 audit-child.gvt2.com,Google.list,Google,历史排除迁移：子域策略保持不变（AWS 归属修正除外）
-video.google.com,YouTube.list,YouTube,历史裸值排除迁移：保留原有专属归属；AWS 修复为通用代理
-audit-child.video.google.com,YouTube.list,YouTube,历史排除迁移：子域策略保持不变（AWS 归属修正除外）
+video.google.com,Google.list,Google,历史裸值排除迁移：保留原有专属归属；AWS 修复为通用代理
+audit-child.video.google.com,Google.list,Google,历史排除迁移：子域策略保持不变（AWS 归属修正除外）
 youtu.be,YouTube.list,YouTube,历史裸值排除迁移：保留原有专属归属；AWS 修复为通用代理
 audit-child.youtu.be,YouTube.list,YouTube,历史排除迁移：子域策略保持不变（AWS 归属修正除外）
 beth.games,Game.list,Game,历史裸值排除迁移：保留原有专属归属；AWS 修复为通用代理
@@ -441,24 +441,24 @@ www.viu.com,HKMedia.list,HKMedia,Viu 子域
 viu.tv,HKMedia.list,HKMedia,ViuTV
 mytvsuper.com,HKMedia.list,HKMedia,myTV SUPER
 bilibili.tv,InternationalMedia.list,GlobalMedia,国际版 BiliBili 或爱奇艺采用统一的全球媒体策略
-apm-misaka.biliapi.net,InternationalMedia.list,GlobalMedia,国际版 BiliBili 或爱奇艺采用统一的全球媒体策略
+apm-misaka.biliapi.net,ChinaMedia.list,ChinaMedia,国际版 BiliBili 或爱奇艺采用统一的全球媒体策略
 kktv.me,TWMedia.list,TWMedia,KKTV
 ani.gamer.com.tw,TWMedia.list,TWMedia,巴哈姆特动画疯
 linetv.tw,TWMedia.list,TWMedia,LINE TV
-hboasia.com,HKMedia.list,HKMedia,HBO Asia 旧端点保留现有香港策略
-hbogoasia.com,HKMedia.list,HKMedia,HBO Asia 旧端点保留现有香港策略
-hbogoasia.hk,HKMedia.list,HKMedia,HBO Asia 旧端点保留现有香港策略
-hbogoasia.id,HKMedia.list,HKMedia,HBO Asia 旧端点保留现有香港策略
-hbogoasia.ph,HKMedia.list,HKMedia,HBO Asia 旧端点保留现有香港策略
-hbogoasia.sg,HKMedia.list,HKMedia,HBO Asia 旧端点保留现有香港策略
-hbogoasia.tw,HKMedia.list,HKMedia,HBO Asia 旧端点保留现有香港策略
-hbolb.onwardsmg.com,HKMedia.list,HKMedia,HBO Asia 旧端点保留现有香港策略
-hbounify-prod.evergent.com,HKMedia.list,HKMedia,HBO Asia 旧端点保留现有香港策略
-44wilhpljf.execute-api.ap-southeast-1.amazonaws.com,HKMedia.list,HKMedia,HBO Asia 旧端点保留现有香港策略
+hboasia.com,GlobalMedia.list,GlobalMedia,HBO Asia 旧端点保留现有香港策略
+hbogoasia.com,GlobalMedia.list,GlobalMedia,HBO Asia 旧端点保留现有香港策略
+hbogoasia.hk,GlobalMedia.list,GlobalMedia,HBO Asia 旧端点保留现有香港策略
+hbogoasia.id,GlobalMedia.list,GlobalMedia,HBO Asia 旧端点保留现有香港策略
+hbogoasia.ph,GlobalMedia.list,GlobalMedia,HBO Asia 旧端点保留现有香港策略
+hbogoasia.sg,GlobalMedia.list,GlobalMedia,HBO Asia 旧端点保留现有香港策略
+hbogoasia.tw,GlobalMedia.list,GlobalMedia,HBO Asia 旧端点保留现有香港策略
+hbolb.onwardsmg.com,FINAL,Global,HBO Asia 旧端点保留现有香港策略
+hbounify-prod.evergent.com,FINAL,Global,HBO Asia 旧端点保留现有香港策略
+44wilhpljf.execute-api.ap-southeast-1.amazonaws.com,Global.list,Global,HBO Asia 旧端点保留现有香港策略
 hbomax.com,GlobalMedia.list,GlobalMedia,HBO Max 沿用全球媒体策略
 www.4gtv.tv,TWMedia.list,TWMedia,四季线上 子域
 dmm.com,Global.list,Global,普通站点和共用品牌按全球通用规则处理
-www.dmm.co.jp,JPMedia.list,JPMedia,DMM 子域
+www.dmm.co.jp,Global.list,Global,DMM 子域
 abema.tv,JPMedia.list,JPMedia,AbemaTV
 nicovideo.jp,JPMedia.list,JPMedia,niconico
 hulu.jp,JPMedia.list,JPMedia,Hulu 日本（JPMedia 先于 USMedia）
@@ -617,8 +617,8 @@ inter.iqiyi.com,InternationalMedia.list,GlobalMedia,国际版 BiliBili 或爱奇
 intl.iqiyi.com,InternationalMedia.list,GlobalMedia,国际版 BiliBili 或爱奇艺采用统一的全球媒体策略
 intl-rcd.iqiyi.com,InternationalMedia.list,GlobalMedia,国际版 BiliBili 或爱奇艺采用统一的全球媒体策略
 intl-subscription.iqiyi.com,InternationalMedia.list,GlobalMedia,国际版 BiliBili 或爱奇艺采用统一的全球媒体策略
-akmcdnoversea-tw.inter.ptqy.gitv.tv,InternationalMedia.list,GlobalMedia,国际版 BiliBili 或爱奇艺采用统一的全球媒体策略
-chuangcachecdnoversea-tw.inter.ptqy.gitv.tv,InternationalMedia.list,GlobalMedia,国际版 BiliBili 或爱奇艺采用统一的全球媒体策略
+akmcdnoversea-tw.inter.ptqy.gitv.tv,ChinaMedia.list,ChinaMedia,国际版 BiliBili 或爱奇艺采用统一的全球媒体策略
+chuangcachecdnoversea-tw.inter.ptqy.gitv.tv,ChinaMedia.list,ChinaMedia,国际版 BiliBili 或爱奇艺采用统一的全球媒体策略
 p.bstarstatic.com,InternationalMedia.list,GlobalMedia,国际版服务和静态资源统一路由
 pic.bstarstatic.com,InternationalMedia.list,GlobalMedia,国际版服务和静态资源统一路由
 www.iq.com,InternationalMedia.list,GlobalMedia,国际版服务和静态资源统一路由
@@ -652,7 +652,7 @@ viblast.com,FINAL,Global,共享 SDK 和基础设施按通用规则处理
 tv.dmm.com,JPMedia.list,JPMedia,日本流媒体的已确认端点
 video.dmm.com,JPMedia.list,JPMedia,日本流媒体的已确认端点
 happyon.jp,JPMedia.list,JPMedia,日本流媒体的已确认端点
-hjholdings.jp,JPMedia.list,JPMedia,日本流媒体的已确认端点
+hjholdings.jp,Global.list,Global,日本流媒体的已确认端点
 discoveryplus.com,GlobalMedia.list,GlobalMedia,Discovery+ 跨市场域名归 GlobalMedia
 discoveryplus.co.uk,GlobalMedia.list,GlobalMedia,Discovery+ 跨市场域名归 GlobalMedia
 discoveryplus.in,GlobalMedia.list,GlobalMedia,Discovery+ 跨市场域名归 GlobalMedia
@@ -1108,7 +1108,7 @@ dns.google.com,Google.list,Google,Google Public DNS over HTTPS（由 Google.list
 172.110.32.1,YouTube.list,YouTube,YouTube 登记的 IPv4
 216.73.80.1,YouTube.list,YouTube,YouTube 登记的 IPv4
 2620:120:e000::1,YouTube.list,YouTube,YouTube 登记的 IPv6
-youtubego.com,YouTube.list,YouTube,仍跳转到 YouTube 的域名
+youtubego.com,FINAL,Global,仍跳转到 YouTube 的域名
 youtube.com.example,FINAL,Global,YouTube 规则按域名边界匹配
 gcr.io,Download.list,Download,Google 容器下载保持优先分流
 cdnjs.cloudflare.com,CDN.list,CDN,已核实的静态资源或分发入口
@@ -1132,7 +1132,7 @@ audit--cdn.eporner.com.example,Global.list,Global,移除会匹配无关域名的
 cdn.adultempire.com,CDN.list,CDN,使用已列明的完整静态主机
 audit-cdn.adultempire.com.example,FINAL,Global,移除会匹配无关域名的子串规则
 audit--assets.dmm.co.jp.example,FINAL,Global,移除会匹配无关域名的子串规则
-media-assets.dmm.co.jp,JPMedia.list,JPMedia,移除会匹配无关域名的子串规则
+media-assets.dmm.co.jp,Global.list,Global,移除会匹配无关域名的子串规则
 static.trustpilot.com,CDN.list,CDN,使用已列明的完整静态主机
 audit-static.trustpilot.com.example,FINAL,Global,移除会匹配无关域名的子串规则
 scripts.trustpilot.com,CDN.list,CDN,使用已列明的完整静态主机
@@ -1153,7 +1153,7 @@ audit-99avcdn.example,FINAL,Global,移除会匹配无关域名的子串规则
 audit--images.disco-api.com.example,FINAL,Global,移除会匹配无关域名的子串规则
 sample-images.disco-api.com,GlobalMedia.list,GlobalMedia,移除会匹配无关域名的子串规则
 rum-ingest.us0.signalfx.com,Global.list,Global,Splunk 监测数据上报走通用策略
-cdn.sample.dmm.co.jp,JPMedia.list,JPMedia,DMM 资产由更早的日本流媒体规则覆盖
+cdn.sample.dmm.co.jp,Global.list,Global,DMM 资产由更早的日本流媒体规则覆盖
 customer-1.algolianet.com,Global.list,Global,搜索和遥测 API 走通用分流
 algolianet.net,Global.list,Global,搜索和遥测 API 走通用分流
 rum-ingest.us0.observability.splunkcloud.com,Global.list,Global,搜索和遥测 API 走通用分流
@@ -1262,7 +1262,7 @@ dapi.kakao.com,Global.list,Global,Kakao 地图及搜索 API
 nid.naver.com,Global.list,Global,Naver 通用登录
 mail.naver.com,Global.list,Global,Naver 邮箱
 mail.daum.net,Global.list,Global,Daum 邮箱
-tv.kakao.com,GlobalMedia.list,GlobalMedia,KakaoTV 专属视频
+tv.kakao.com,Global.list,Global,KakaoTV 专属视频
 tv.naver.com,GlobalMedia.list,GlobalMedia,Naver TV 专属视频
 chzzk.naver.com,GlobalMedia.list,GlobalMedia,Chzzk 专属直播域名
 23.211.15.99,Global.list,Global,Akamai 通用边缘地址
@@ -1685,3 +1685,784 @@ speedtest.139play.com.prod.hosts.ooklaserver.net,Speedtest.list,Speedtest,失效
 speedtest1.sc.chinamobile.com,China.list,DIRECT,SERVFAIL 失效四川移动测速节点移出 Speedtest_China 后落回 China
 speedtest.wasu.cn,China.list,DIRECT,NXDOMAIN 失效华数测速节点移出 Speedtest_China 后落回 China
 speedtest.wasu.cn.prod.hosts.ooklaserver.net,Speedtest.list,Speedtest,失效大陆 Ookla 别名移出直连列表后落回 Speedtest
+0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+0gr4uqmtt8y41hcjsgrzdrc3z.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+0gr4uqmtt8y41hcjsgrzdrctt.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+0gr4uqmtt8y41hcjsgrzdrctu.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+0gr4uqmtt8y41hcjz8yzdnc31.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+0gr4uqmtt8y41hcjz8yzdnc3t.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+0gr4uqmtt8y41hcjzgazdrpba.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+0gr4uqmtt8y41hcjzgazdrpbz.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+0gr4uqmtt8y41hcjzgazdrpjt.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+0gr5dgmttgha1hcj38yzdncb3.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+112-81-125-43.dhost.00cdn.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+113-219-145-1.ksyungslb.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+114-236-92-129.ksyungslb.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+180-101-74-1.ksyungslb.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1geadrmttge3nhcjwgazdope.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1geadrmttge3nhcjwgwzdqqe.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr3uomttgr31hcjo8yzdnco.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr3uomttgr31hcjo8yzdnpy.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr3uomttgr31hcjtgezdkcy.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr4uqmtt8y41hcjigazdqca.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr4uqmtt8y41hcjigazdqce.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr4uqmtt8y41hcjigazdqco.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr4uqmtt8y41hcjigazdqpo.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr4uqmtt8y41hcjzgwzdkqe.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr5dgmttgha1hcj38yzdcca.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr5dgmttgha1hcj38yzdcco.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr5dgmttgha1hcj38yzdkca.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr5dgmttgha1hcj38yzdkco.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr5dgmttgha1hcj38yzdkpe.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr5dgmttgha1hcj38yzdkpy.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr5dgmttgha1hcj38yzdkqy.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr5dgmttgha1hcj3gczdcpa.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr5dgmttgha1hcj3gczdcpe.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr5dgmttgha1hcj3gczdcpo.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr5dgmttgha1hcj3gczdcqy.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1gr5dgmttgha1hcttgrzdnpo.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1graukmttga4nhcjtgozdgce.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+218-91-225-1.ksyungslb.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+219-155-150-1.ksyungslb.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+222-188-6-1.ksyungslb.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+36-104-134-1.ksyungslb.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+36-25-252-1.ksyungslb.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+3ge3drmttga5nhcbqge3ur.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+3geauymtsgrzdnqbofa5do.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+3geauymtsgrzdnqbofa5dy.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+3geauymtsgrzdrcbzfahue.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+3geauymtsgrzdrcbzfahuk.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+4go41hcjtgazdoctqge4o.ourdvsss.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+afp.pplive.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+api.game.letvstore.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+bigfun.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+bigfunapp.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+cctvlib.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+cctvlib.com.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+cctvlibrary.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+cctvlibrary.com.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+cctvpro.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+chinaepg.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+citv.net.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+cnms.net.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+domesticmedia.cc,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+domesticmedia.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+domesticmedia.co,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+domesticmedia.net,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+domesticmedia.tv,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+domesticmediagame.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+domesticmediagame.co,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+domesticmediagame.net,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+domesticmediapay.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+domesticmediapay.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+gjgbdszt.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+gjgbdszt.com.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+gjgbdszt.net.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+hdslb.com.w.kunlunhuf.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+hdslb.com.w.kunlunpi.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+kumiao.tv,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+kuxiaomiao.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+kuxiaomiao.net,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+livechina.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+livechina.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+music.xiaomi.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+ns6mitkxo.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+ppstream.net,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+qqvideo.gtimg.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+s.zampdsp.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+tvcc.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+tvcc.com.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+ukoo.com.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+wingsmobiletek.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+xn--fiq53l6wcx3kp9bc7joo6apn8a.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+xn--fiq53l90et9fpncc7joo6apn8a.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+xn--kprv4ewxfr9cpxcc7joo6apn8a.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+yoku.net.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+yoqoo.net,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+yoqoo.net.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+yoqoo.tv,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+youku.com.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+youku.org,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+youqoo.net,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+zggbdszt.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+zggbdszt.com.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+zggbdszt.net.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+zmzapi.net,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+zmzfile.com,FINAL,Global,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+zygbdszt.net.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+domesticmedia.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+corari.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+1.letvlive.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+2.letvlive.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+acfun.tv,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+zimuzu.io,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+zimuzu.tv,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+zmz2019.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+zmzapi.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+ads1.lfengmobile.com,FINAL,Global,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+sharejoytech.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+cdn.zampdsp.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+zamplus.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+cm.fancyapi.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+baka.im,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+xiami.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+xiami.net,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+mcbbs.net,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+im9.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+mmstat.com,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+0co3geye.cn,China.list,DIRECT,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+128.1.62.200,FINAL,Global,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+45.43.32.234,FINAL,Global,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+150.116.92.250,FINAL,Global,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+164.52.76.18,FINAL,Global,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+23.40.241.251,FINAL,Global,清理双端失效域、停服国内服务/广告 DSP 及 5 条非大陆 IP CIDR
+disney.my.sentry.io,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneyplus.bn5x.net,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+marvelsuperwar.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+marvel10thanniversary.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneyarena.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+sorcerersarena.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+playmation.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+starwarsgalacticstarcruiser.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneymovieinsiders.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+babble.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+babyzone.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+espnqa.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+starplus.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+star-brasil.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+star-latam.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.io,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneyme.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.ru,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneyturkiye.com.tr,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneysubscription.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+streamingdisney.net,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+mickey.tv,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney-asia.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney-discount.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney-studio.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney-studio.net,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneyredirects.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+spaindisney.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneymagicmoments.co.il,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneymagicmoments.co.uk,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneymagicmoments.co.za,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneymagicmoments.de,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneymagicmoments.es,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneymagicmoments.fr,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneymagicmoments.gen.tr,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneymagicmoments.gr,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneymagicmoments.it,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneymagicmoments.pl,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneymagicmomentsme.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneychannelonstage.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneychannelroadtrip.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneyenconcert.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneyjuniortreataday.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneypeoplesurveys.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+marveldimensionofheroes.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+marvelparty.net,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+marvelpinball.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+marvelsdoubleagent.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+marvelspotlightplays.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+marvelsuperheroseptember.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+themarvelexperiencetour.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+thestationbymaker.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+thisispolaris.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+nomadlandmovie.ch,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney-portal.my.onetrust.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.demdex.net,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneyplus.com.ssl.sc.omtrdc.net,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+espn.hb.omtrdc.net,FINAL,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+espndotcom.tt.omtrdc.net,FINAL,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+20thcenturystudios.com.au,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+20thcenturystudios.com.br,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+20thcenturystudios.jp,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+abc-studios.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+beautyandthebeastmusical.co.uk,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneybaby.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneyinflight.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disneysrivieraresort.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+dlp-media.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+nationalgeographicpartners.com,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.asia,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.be,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.bg,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.ca,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.ch,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.co.il,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.co.jp,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.co.kr,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.co.th,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.co.uk,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.co.za,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.com.au,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.com.br,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.com.hk,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.com.tw,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.cz,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.de,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.dk,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.es,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.fi,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.fr,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.gr,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.hu,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.id,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.in,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.it,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.my,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.nl,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.no,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.ph,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.pl,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.pt,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.ro,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.se,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+disney.sg,Global.list,Global,清理已停服活动/游戏域、第三方遥测及公园/商城/国别综合门户
+tiktok-row.net,FINAL,Global,清理停服 YouTube Go、第三方遥测与内网解析 TikTok 域名
+youtubefanfest.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+youtubeeducation.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+youtubemobilesupport.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+youtubegaming.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+spotify-everywhere.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+spotifycodes.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+spotify.design,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+spotifyforbrands.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+spotifyjobs.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+spotifynewsroom.jp,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+dmm.co.jp,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+winticket.jp,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+cbsi.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+cbscorporation.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+cbsinteractive.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+cbspressexpress.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+viacom.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+viacomcbs.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+nbcuni.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+foxcorporation.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+foxstudiolot.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+amazontours.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+seattlespheres.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+tver.co.jp,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+friday.tw,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+kktix.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+kmplayer.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+potplayer.tv,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+fetnet.net,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+gamer.com.tw,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+tvlicensing.co.uk,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+nytimes.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+nyt.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+nyt.net,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+nyti.ms,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+nytco.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+nytchina.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+timestalks.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+nypost.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+nypost.help,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+nypostreprints.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+nikkei.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+nikkei.co.jp,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+vox.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+voxcreative.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+voxmedia.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+theverge.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+polygon.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+sbnation.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+huffpost.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+huffingtonpost.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+huffingtonpost.ca,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+huffingtonpost.co.uk,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+huffingtonpost.co.za,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+huffingtonpost.com.au,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+huffingtonpost.com.mx,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+huffingtonpost.de,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+huffingtonpost.es,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+huffingtonpost.fr,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+huffingtonpost.gr,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+huffingtonpost.in,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+huffingtonpost.it,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+huffingtonpost.jp,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+huffingtonpost.kr,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+afp.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+eluniverso.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+boxun.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+bowenpress.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+bbcchinese.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+bbcpersian.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+bbg.gov,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+pornhub.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+pornhubpremium.com,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+e-hentai.org,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+exhentai.org,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+ehgt.org,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+ehwiki.org,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+iwara.tv,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+japonx.net,Global.list,Global,承接从媒体规则集中迁出的活跃官网、图文新闻与独立综合站点
+spotify-com.akamaized.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+spotify.map.fastlylb.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+spotilocal.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+youtubego.com.br,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+netflixdnstest0.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+flxvpn.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+viu.now.com,GlobalMedia.list,GlobalMedia,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+psg.cdn.hgc.com.hk,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+gamer-cds.cdn.hinet.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+gamer2-cds.cdn.hinet.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+litvfreemobile-hichannel.cdn.hinet.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+abema-tv.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hayabusa.io,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hayabusa.media,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+socdm.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+dashasiafox.akamaized.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+staticasiafox.akamaized.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxplus.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+prod-api.crackle.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hulu.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+amazonvideodirect.cc,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+bam.nr-date.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+bbci.co,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+dc1-lm-live2dazn.secure.footprint.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+dc2-vodhls-perform.secure.footprint.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+dca-lm-livedazn.secure.footprint.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+dca-ll-livedazn-dznlivejp.s.llnwi.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+dca-ll-voddazn-dznvodjp.s.llnwi.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+h-dazn.online-metrix.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hamifans.emome.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hbogeo.cust.footprint.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hulu.com.c.footprint.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+images-daznservices-com.cdn.ampproject.org,Google.list,Google,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+soundcloud.app.goo.gl,Google.list,Google,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+cache.video.iqiyi.com,ChinaMedia.list,ChinaMedia,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+m-content-viki.s.llnwi.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+mudvod.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+nettyinternet.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+newpppp.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+nivodi.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+nivodz.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+nowestatic.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+rpg.pic-imges.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+speeddreamride.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+speedxtra.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+static-qobuz.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+videos-f.jwpsrv.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+vidol.tv,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+vod360.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+yb.uncn.jp,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+z5.app,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+amlg.io,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+bbcverticals.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+cnn.io,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+cs428.wpc.edgecastcdn.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+edge.cwtv-vod-ext.top.comcast.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+forthethrone.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxcreativeuniversity.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.com.ar,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsportsla.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+kkbox-prime.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+paradisehotelquizfox.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+pronstore.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+vhxqa1.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+vhxqa2.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+vhxqa3.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+vhxqa4.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+vhxqa6.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+viki.io,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+voachineseblog.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+youboranqs01.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+z5.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+zee5.in,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+zeetv.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+d349g9zuie06uo.cloudfront.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+d151l6v8er5bdm.cloudfront.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+tynt.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+meridian.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+chocotv.com.tw,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+coronavirusnow.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hbogo.eu,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hbomaxcdn.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+cnnlabs.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+joeswall.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+joinmaidez.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+thecwvideo.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+niconico.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+nikkei.jp,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+nytcn.me,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+nytimg.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+nytlog.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+nytstyle.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+prod.hjholdings.tv,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+racked.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+vimeogoods.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+whosthehost.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+wimpmusic.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+bigbigshop.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+dogatch.jp,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.at,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.be,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.hk,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.lt,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.se,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.cl,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.co.ve,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.com.bo,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.com.br,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.com.co,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.com.ec,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.com.gt,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.com.mx,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.com.pe,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.com.py,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.com.uy,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.com.ve,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.gt,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.info,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.net.br,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.pe,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.sv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.uy,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox2news.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox51tns.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxdoua.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxfdm.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxinc.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxla.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxmediacloud.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxneodigital.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxplay.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxrelease.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxrobots.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxtvdvd.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxuv.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxboston.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxmaine.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxtampa.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+woflthenewsstation.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+5itv.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+skyking.com.tw,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+daumpotplayer.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+haiwaikan.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+imkan.tv,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+iole.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+nivod.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+olevod.io,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+nbys.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+nbys1.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.ca,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myq2.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+zeeuk.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+huffpostarabi.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+attwatchtv.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+att.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+japonx.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+japonx.tv,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+japonx.vip,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+japronx.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+japronx.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+japronx.tv,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+japronx.vip,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+atttvnow.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+huffpostbrasil.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+huffpostmaghreb.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+olevodtv.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+golos-ameriki.ru,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+api.okzy.tv,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+api.tv.colnv.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+cdn.optimizely.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+logx.optimizely.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+control.kochava.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+d9.flashtalking.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fwmrm.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+getblueshift.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+litix.io,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxbroadcasting.zendesk.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hulu.hb.omtrdc.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hulu.sc.omtrdc.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+mytvsuperlimited.hb.omtrdc.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+mytvsuperlimited.sc.omtrdc.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+nbcudigitaladops.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+smartmediarep.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+voxfieldguide.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+voxops.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+recode.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+bbc.co,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+bbc.in,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+insidevoa.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+voatour.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+phncdn.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hentaiverse.org,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hath.network,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+amazonaws.co.uk,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+amazontools.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+twemoji.maxcdn.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+dnitv.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+112263.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+callhulu.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+freehulu.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hooloo.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hoolu.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hoolu.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hu1u.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+huloo.cc,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+huloo.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+huluaction.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+huluad.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+huluapp.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+huluasks.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hulucall.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hulufree.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hulugans.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hulugermany.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hulugo.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+huluinstantmessenger.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+huluitaly.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hulumail.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hulunet.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hulunetwork.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+huluplus.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hulupremium.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hulupurchase.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+huluqa.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hulurussia.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+huluspain.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hulusports.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+huluteam.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+hulutv.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+huluusa.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+mushymush.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myhulu.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+originalhulu.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+payhulu.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+registerhulu.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+thehulubraintrust.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+wwwhuluplus.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+cobeuz.fr,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+cobuz.fr,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+cobuzz.fr,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+kobuz.fr,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+quobuz.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+quobuz.fr,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.biz,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.ch,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.co.uk,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.de,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.eu,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.fi,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.fr,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.gr,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.info,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.it,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.lu,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.org,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.pl,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.ro,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.tv,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+qobuz.us,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+amazonprimevideos.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+amazonvideo.cc,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+prime-video.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+primevideo.cc,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+primevideo.info,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+primevideo.org,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+primevideo.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+cbsiam.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+cbsradio.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+cbstelevisioncity.com,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+viacbs.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+viacomcbspressexpress.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+nbc.co,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+nbc-sports.go-vip.net,FINAL,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+afewmomentswith.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+anidom.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+bentobox.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+casoneexchange.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+findyourlimits.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox-corporation.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox-news.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fxn.ws,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox10.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox10news.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox10phoenix.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox11.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox13memphis.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox13news.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox23.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox23maine.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox247.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox247.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox26.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox26houston.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox28media.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox29.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox2detroit.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox32.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox32chicago.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox35orlando.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox38corpuschristi.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox42kptm.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox46.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox46charlotte.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox47.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox49.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox4news.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox5atlanta.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox5dc.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox5ny.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox5storm.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox6now.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox7.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox7austin.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fox9.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxacrossamerica.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxaffiliateportal.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxandfriends.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxbet.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxbusiness.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxbusinessgo.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxcanvasroom.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxcareers.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxcharlotte.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxcincy.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxcincy.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxcollegesports.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxcredit.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxcredit.org,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxd.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxdeportes.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxdeportes.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxdigitalmovies.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxentertainment.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxest.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxfaq.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxfiles.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxkansas.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxla.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxlexington.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnebraska.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxneo.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnetworks.info,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnetworksinfo.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnews.cc,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnews.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnews.org,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnews.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnewsaffiliates.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnewsaroundtheworld.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnewsb2b.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnewschannel.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnewsgo.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnewsgo.org,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnewsgo.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnewshealth.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnewslatino.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnewsmagazine.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnewsnetwork.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnewsopinion.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnewspodcasts.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnewspolitics.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnewsradio.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnewsrundown.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxnewssunday.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxon.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxphiladelphia.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxpoker.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxrad.io,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxredeem.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxrichmond.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsmallbusinesscenter.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsmallbusinesscenter.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsmallbusinesscenter.org,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsoccer.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsoccer.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsoccermatchpass.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsoccerplus.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsoccerplus.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsoccerplus.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports-chicago.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports-newyork.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports-world.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.co,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsports2.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsportsflorida.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsportsnetmilwaukee.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsportsneworleans.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsportsracing.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsportssupports.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsportsuniversity.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsportsworld.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxsuper6.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxtel.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxtelevisionstations.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxtv.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+foxweatherwatch.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+freedomplatform.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fse.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fssta.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+fxnetwork.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+geraldoatlarge.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+gooddaychicago.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+kicu.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+kilmeadeandfriends.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+ktvu.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+maskedsingerfox.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+my13la.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+my20dc.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+my20houston.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+my29tv.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+my45.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+my9nj.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxatlanta.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxaustin.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxcharlotte.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxchicago.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxdc.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxdetroit.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxdfw.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxhouston.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxhurricane.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxla.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxlosangeles.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxlubbock.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxny.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxorlando.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxphilly.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxphoenix.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxsanfran.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxtampabay.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxtwincities.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+myfoxzone.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+newsnowfox.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+orlandohurricane.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+q13.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+q13fox.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+realamericanstories.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+realamericanstories.info,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+realamericanstories.net,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+realamericanstories.org,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+realamericanstories.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+realmilwaukeenow.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+rprimelab.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+soccermatchpass.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+speedfantasybid.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+speedracegear.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+teenchoice.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+testonfox.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+theclasshroom.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+thefoxnation.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+thegeorgiascene.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+whatthefox.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+wofl.tv,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+wogx.com,Global.list,Global,媒体审计收紧：移除失效域、停放劫持、文字媒体、成人域与品牌闲置跳转
+audio4-ak-spotify-com.akamaized.net,Spotify.list,Spotify,清理失效域、Spotify 专属通配已覆盖的精确规则及企业周边域名
+heads-ak-spotify-com.akamaized.net,Spotify.list,Spotify,清理失效域、Spotify 专属通配已覆盖的精确规则及企业周边域名
+heads4-ak-spotify-com.akamaized.net,Spotify.list,Spotify,清理失效域、Spotify 专属通配已覆盖的精确规则及企业周边域名
+byspotify.com,Global.list,Global,清理失效域、Spotify 专属通配已覆盖的精确规则及企业周边域名
+tiktokglobalshopv.com,TikTok.list,TikTok,补充 TikTok Shop / 小程序官方活跃域至 TikTok 策略组
+tiktokminis.us,TikTok.list,TikTok,补充 TikTok Shop / 小程序官方活跃域至 TikTok 策略组

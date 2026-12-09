@@ -1,9 +1,9 @@
 # NAME: YouTube
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-11-22 16:38:45 +0800
+# UPDATED: 2026-12-09 12:36:48 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 179
+# TOTAL: 171
 
 # ======= Manual Rules ========
 # Shared Google sign-in follows Google. Other youtube.com destinations follow YouTube.
@@ -16,9 +16,7 @@ DOMAIN,youtubeanalytics.googleapis.com
 DOMAIN,youtubereporting.googleapis.com
 
 # ======= blackmatrix7 YouTube ========
-DOMAIN-SUFFIX,ggpht.cn
 DOMAIN-SUFFIX,googlevideo.com
-DOMAIN-SUFFIX,video.google.com
 DOMAIN-SUFFIX,wide-youtube.l.google.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
@@ -176,15 +174,9 @@ DOMAIN-SUFFIX,youtube.ua
 DOMAIN-SUFFIX,youtube.ug
 DOMAIN-SUFFIX,youtube.uy
 DOMAIN-SUFFIX,youtube.vn
-DOMAIN-SUFFIX,youtubeeducation.com
 DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com
-DOMAIN-SUFFIX,youtubefanfest.com
-DOMAIN-SUFFIX,youtubegaming.com
-DOMAIN-SUFFIX,youtubego.com
-DOMAIN-SUFFIX,youtubego.com.br
 DOMAIN-SUFFIX,youtubei.googleapis.com
 DOMAIN-SUFFIX,youtubekids.com
-DOMAIN-SUFFIX,youtubemobilesupport.com
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com
 IP-CIDR,172.110.32.0/21,no-resolve

@@ -18,4 +18,32 @@ PROCESS-NAME,com.viu.pad
 PROCESS-NAME,com.viu.phone
 PROCESS-NAME,com.vuclip.viu
 
+# 已停服 HBO Asia / Evergent 及失效或已下线区域端点（已失效交回 fallback）。
+DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
+DOMAIN-SUFFIX,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
+DOMAIN,hbounify-prod.evergent.com
+DOMAIN-SUFFIX,hbounify-prod.evergent.com
+DOMAIN,hbolb.onwardsmg.com
+DOMAIN-SUFFIX,hbolb.onwardsmg.com
+DOMAIN,viu.now.com
+DOMAIN-SUFFIX,viu.now.com
+DOMAIN,psg.cdn.hgc.com.hk
+DOMAIN-SUFFIX,psg.cdn.hgc.com.hk
+
+# HBO Go Asia 已整合或重定向上游 Max，不锁定到香港地区组，交由 GlobalMedia.list 兜底。
+DOMAIN,hboasia.com
+DOMAIN-SUFFIX,hboasia.com
+DOMAIN,hbogoasia.com
+DOMAIN-SUFFIX,hbogoasia.com
+DOMAIN,hbogoasia.hk
+DOMAIN-SUFFIX,hbogoasia.hk
+DOMAIN,hbogoasia.id
+DOMAIN-SUFFIX,hbogoasia.id
+DOMAIN,hbogoasia.ph
+DOMAIN-SUFFIX,hbogoasia.ph
+DOMAIN,hbogoasia.sg
+DOMAIN-SUFFIX,hbogoasia.sg
+DOMAIN,hbogoasia.tw
+DOMAIN-SUFFIX,hbogoasia.tw
+
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe

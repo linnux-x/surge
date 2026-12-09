@@ -7,3 +7,33 @@ IP-CIDR,35.186.224.47/32,no-resolve
 
 # Exclude Android package name (Surge runs on iOS/macOS/tvOS only).
 PROCESS-NAME,com.spotify.music
+
+# 已失效域名与已退役本地辅助域（FINAL → Global）。
+DOMAIN,spotify-com.akamaized.net
+DOMAIN-SUFFIX,spotify-com.akamaized.net
+DOMAIN,spotify.map.fastlylb.net
+DOMAIN-SUFFIX,spotify.map.fastlylb.net
+DOMAIN,spotilocal.com
+DOMAIN-SUFFIX,spotilocal.com
+
+# 已由 Spotify.txt 的 DOMAIN-WILDCARD,*-spotify-com.akamaized.net 覆盖的冗余精确条目。
+DOMAIN,audio4-ak-spotify-com.akamaized.net
+DOMAIN,heads-ak-spotify-com.akamaized.net
+DOMAIN-SUFFIX,audio-ak-spotify-com.akamaized.net
+DOMAIN-SUFFIX,heads4-ak-spotify-com.akamaized.net
+
+# Spotify 企业、招聘、广告、设计与品牌站（非流媒体播放，活跃站点已迁至 Global.txt）。
+DOMAIN,byspotify.com
+DOMAIN-SUFFIX,byspotify.com
+DOMAIN,spotify-everywhere.com
+DOMAIN-SUFFIX,spotify-everywhere.com
+DOMAIN,spotify.design
+DOMAIN-SUFFIX,spotify.design
+DOMAIN,spotifycodes.com
+DOMAIN-SUFFIX,spotifycodes.com
+DOMAIN,spotifyforbrands.com
+DOMAIN-SUFFIX,spotifyforbrands.com
+DOMAIN,spotifyjobs.com
+DOMAIN-SUFFIX,spotifyjobs.com
+DOMAIN,spotifynewsroom.jp
+DOMAIN-SUFFIX,spotifynewsroom.jp
