@@ -23,10 +23,16 @@ from rule_validator import (
 
 ROOT = Path(__file__).resolve().parents[1]
 RULE_DIR = ROOT / "Rule"
+MODULE_DIR = ROOT / "Module"
 WORKFLOW_DIR = ROOT / ".github" / "workflows"
 MAIN_WORKFLOW = WORKFLOW_DIR / "auto-rules.yml"
 README = ROOT / "README.md"
 MAIN_CONF = ROOT / "Conf" / "Linnux.conf"
+KEY_VALUE_SECTIONS = frozenset({"General", "Proxy Group", "Panel", "Script", "MITM", "Host"})
+COMMA_SPACED_SECTIONS = frozenset({"General", "Panel", "Script", "MITM"})
+METADATA_HEADER_RE = re.compile(r"^#![A-Za-z0-9_-]+=(?:\S.*|)$")
+NUMERIC_REQUIRES_BODY_RE = re.compile(r"\brequires-body\s*=\s*(?:0|1)\b")
+INCLUDE_OTHER_GROUP_RE = re.compile(r"include-other-group=([^,]+)")
 MANAGED_CONFIG_HEADER = (
     "#!MANAGED-CONFIG "
     "https://raw.githubusercontent.com/linnux-x/surge/main/Conf/Linnux.conf "
@@ -181,6 +187,102 @@ def check_managed_config_header(errors: list[str]) -> None:
         )
 
 
+def _has_unspaced_comma(body: str) -> bool:
+    """检查双引号和正则量词花括号外是否存在逗号后缺空格的情况。"""
+    quoted = False
+    brace_depth = 0
+    for idx, ch in enumerate(body):
+        if ch == '"' and (idx == 0 or body[idx - 1] != "\\"):
+            quoted = not quoted
+            continue
+        if quoted:
+            continue
+        if ch == "{":
+            brace_depth += 1
+        elif ch == "}" and brace_depth > 0:
+            brace_depth -= 1
+        elif ch == "," and brace_depth == 0:
+            if idx + 1 >= len(body) or body[idx + 1] != " ":
+                return True
+    return False
+
+
+def validate_surge_format_text(text: str, *, is_module: bool, label: str) -> list[str]:
+    """校验公开 Surge 主配置与模块的统一格式约定。"""
+    errors: list[str] = []
+    if text.startswith("\ufeff"):
+        errors.append(f"{label}: must not start with UTF-8 BOM")
+    if "\r" in text:
+        errors.append(f"{label}: must use LF line endings without CR")
+    if not text.endswith("\n") or text.endswith("\n\n"):
+        errors.append(f"{label}: must end with exactly one newline")
+
+    section: str | None = None
+    prev_blank = False
+    after_section = False
+    for index, line in enumerate(text.splitlines(), start=1):
+        if line != line.rstrip(" \t"):
+            errors.append(f"{label}:{index}: trailing whitespace")
+        if line == "":
+            if after_section:
+                errors.append(f"{label}:{index}: blank line immediately after [{section}]")
+            if prev_blank:
+                errors.append(f"{label}:{index}: consecutive blank lines")
+            prev_blank = True
+            after_section = False
+            continue
+        prev_blank = False
+        after_section = False
+
+        if line.startswith("[") and line.endswith("]"):
+            section = line[1:-1]
+            after_section = True
+            continue
+        if is_module and section is None and line.startswith("#!"):
+            if not METADATA_HEADER_RE.match(line):
+                errors.append(f"{label}:{index}: module metadata header must not have spaces around '='")
+            continue
+        if line.startswith(("#", ";")):
+            continue
+        if section not in KEY_VALUE_SECTIONS:
+            continue
+
+        if "=" not in line:
+            errors.append(f"{label}:{index}: expected 'key = value' in [{section}]")
+            continue
+        lhs, rhs = line.split("=", 1)
+        if not lhs.endswith(" ") or not rhs.startswith(" ") or lhs.endswith("  ") or rhs.startswith("  "):
+            errors.append(f"{label}:{index}: top-level assignment must use single spaces around '='")
+        body = rhs.strip()
+        if section in COMMA_SPACED_SECTIONS and _has_unspaced_comma(body):
+            errors.append(f"{label}:{index}: expected ', ' after commas in [{section}]")
+        if section == "Script" and NUMERIC_REQUIRES_BODY_RE.search(body):
+            errors.append(f"{label}:{index}: requires-body must use true/false instead of 0/1")
+        if section == "Proxy Group":
+            group_ref = INCLUDE_OTHER_GROUP_RE.search(body)
+            if group_ref:
+                val = group_ref.group(1)
+                if " " in val and not (val.startswith('"') and val.endswith('"')):
+                    errors.append(f"{label}:{index}: include-other-group value with spaces must be quoted")
+    return errors
+
+
+def check_profile_and_module_formatting(errors: list[str]) -> None:
+    """校验公开主配置与全部公开模块的格式统一性。"""
+    targets: list[tuple[Path, bool]] = [(MAIN_CONF, False)]
+    if MODULE_DIR.is_dir():
+        targets.extend((path, True) for path in sorted(MODULE_DIR.glob("*.sgmodule")))
+    for path, is_module in targets:
+        if not path.is_file():
+            continue
+        text = path.read_text(encoding="utf-8", errors="replace")
+        try:
+            label = rel(path)
+        except ValueError:
+            label = path.name
+        errors.extend(validate_surge_format_text(text, is_module=is_module, label=label))
+
+
 def check_override_manifest(errors: list[str]) -> None:
     """Run the public Manual override contract in-process before publication."""
     from validate_override_manifest import main as validate_overrides
@@ -203,6 +305,7 @@ def main() -> int:
         check_readme_inventory(errors)
     check_workflow_names_and_deprecated_schedule(errors, warnings)
     check_managed_config_header(errors)
+    check_profile_and_module_formatting(errors)
     check_override_manifest(errors)
     from audit_rules import check_exclude_coverage
     for finding in check_exclude_coverage():
