@@ -32661,6 +32661,35 @@
       "route_tests": [
         "video.google.com"
       ]
+    },
+    {
+      "source_file": "Download.txt",
+      "rule": "DOMAIN,cdn-updates.orbstack.dev",
+      "reason": "将高频日常开发工具 OrbStack 的客户端更新下载包纳入 Download 规则集",
+      "destination": "Download.list → Download",
+      "route_tests": [
+        "cdn-updates.orbstack.dev"
+      ]
+    },
+    {
+      "source_file": "Global.txt",
+      "rule": "DOMAIN-SUFFIX,obsidian.md",
+      "reason": "将高频日常笔记同步与插件生态核心域纳入 Global 规则集",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "obsidian.md",
+        "publish.obsidian.md"
+      ]
+    },
+    {
+      "source_file": "Global.txt",
+      "rule": "DOMAIN-SUFFIX,orbstack.dev",
+      "reason": "将高频日常容器工具 OrbStack 的 API 与官网服务域纳入 Global 规则集",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "orbstack.dev",
+        "api-updates.orbstack.dev"
+      ]
     }
   ]
 }
