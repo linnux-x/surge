@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T13:27:21.341498",
-  "total_added": 3,
-  "total_removed": 0,
+  "generated_at": "2026-12-10T05:00:40.379912",
+  "total_added": 286,
+  "total_removed": 15,
   "total_source_changed": 0,
   "diffs": [
     {
@@ -18,11 +18,122 @@
     {
       "file": "AI_Voice_IP.list",
       "prev_total": 843,
-      "curr_total": 843,
-      "added_count": 0,
+      "curr_total": 865,
+      "added_count": 22,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [],
+      "added_sample": [
+        {
+          "id": "24f9031a3ab8",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,68.211.146.249/32,no-resolve"
+        },
+        {
+          "id": "32d696885cd0",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.237.223.82/32,no-resolve"
+        },
+        {
+          "id": "4e9ba053d087",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,51.124.193.231/32,no-resolve"
+        },
+        {
+          "id": "525403b6d1af",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,74.152.49.195/32,no-resolve"
+        },
+        {
+          "id": "525aac0f83e1",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.113.206.83/32,no-resolve"
+        },
+        {
+          "id": "575aec0edee9",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,68.221.142.180/32,no-resolve"
+        },
+        {
+          "id": "5e8b0fc0284b",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.214.59.74/32,no-resolve"
+        },
+        {
+          "id": "617cfef03d24",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,52.241.5.84/32,no-resolve"
+        },
+        {
+          "id": "8a5e7e010868",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,51.116.24.47/32,no-resolve"
+        },
+        {
+          "id": "8b682fe028ce",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,51.107.225.155/32,no-resolve"
+        },
+        {
+          "id": "91dc09db19e4",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,9.205.27.214/32,no-resolve"
+        },
+        {
+          "id": "91ea61983e30",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,85.211.248.220/32,no-resolve"
+        },
+        {
+          "id": "978da8628a79",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,74.235.172.182/32,no-resolve"
+        },
+        {
+          "id": "a55e8467179e",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,52.173.14.148/32,no-resolve"
+        },
+        {
+          "id": "b567240af06b",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,51.107.227.17/32,no-resolve"
+        },
+        {
+          "id": "c0acb091f0ea",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,134.138.49.195/32,no-resolve"
+        },
+        {
+          "id": "c0c1b0dfe5db",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,52.150.192.178/32,no-resolve"
+        },
+        {
+          "id": "c91f218f5ff0",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.89.229.203/32,no-resolve"
+        },
+        {
+          "id": "ce47c4924c21",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.108.12.222/32,no-resolve"
+        },
+        {
+          "id": "d11f9883ff8a",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,20.63.57.32/32,no-resolve"
+        },
+        {
+          "id": "e5a8ee36b454",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,52.255.236.197/32,no-resolve"
+        },
+        {
+          "id": "ed0bc6efad7b",
+          "source": "OpenAI ChatGPT Voice",
+          "rule": "IP-CIDR,134.138.49.153/32,no-resolve"
+        }
+      ],
       "removed_sample": [],
       "source_changed_sample": []
     },
@@ -106,12 +217,589 @@
     {
       "file": "China.list",
       "prev_total": 112479,
-      "curr_total": 112479,
-      "added_count": 0,
-      "removed_count": 0,
+      "curr_total": 112728,
+      "added_count": 264,
+      "removed_count": 15,
       "source_changed_count": 0,
-      "added_sample": [],
-      "removed_sample": [],
+      "added_sample": [
+        {
+          "id": "000ebb98e26c",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,i6z7t5.com"
+        },
+        {
+          "id": "01f0f591f2ff",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,ro1029mango.com"
+        },
+        {
+          "id": "024089f48ab6",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,jianzhixiaoke.net"
+        },
+        {
+          "id": "0300ec48c80c",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,373979.cc"
+        },
+        {
+          "id": "03f774aa19ab",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,luxiangwu.com"
+        },
+        {
+          "id": "043d540f41b5",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,mixjia233.com"
+        },
+        {
+          "id": "06d3d3aae99d",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,pdhnx.com"
+        },
+        {
+          "id": "06f2707dc6bb",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,264788.xyz"
+        },
+        {
+          "id": "071959db2a18",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,1o057bolbb.com"
+        },
+        {
+          "id": "076b6138c2b7",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,pen88.com"
+        },
+        {
+          "id": "089f2ce39764",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,socbro.com"
+        },
+        {
+          "id": "0aebcfd0b934",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,linkease.net"
+        },
+        {
+          "id": "0b238e6ba820",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,adbnjg.com"
+        },
+        {
+          "id": "0cc96ebe0302",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,isbestgame.com"
+        },
+        {
+          "id": "0e00db9d8ec6",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,dldcsj.com"
+        },
+        {
+          "id": "0e4d7c97161d",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,dazigo.vip"
+        },
+        {
+          "id": "0f0755f5690e",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,visaselectrewardhk.com"
+        },
+        {
+          "id": "0f4830e27cfe",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,acghelper.com"
+        },
+        {
+          "id": "0fe33596b990",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,xiaokuai.com"
+        },
+        {
+          "id": "105527553986",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,lx51ib3szv.cc"
+        },
+        {
+          "id": "106dbae33331",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,arena-cn.com"
+        },
+        {
+          "id": "11560946f36b",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,wget.la"
+        },
+        {
+          "id": "11e036fd86e2",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,pupumall.cc"
+        },
+        {
+          "id": "12e22244a222",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,ghejdls.com"
+        },
+        {
+          "id": "14b82ff8d36d",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,suntree-group.com"
+        },
+        {
+          "id": "1503df154224",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,rocrp.net"
+        },
+        {
+          "id": "158c5c7b1409",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,argslink.com"
+        },
+        {
+          "id": "161a0ff595e3",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,iflytck.com"
+        },
+        {
+          "id": "16665f7c9710",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,wyswgb.com"
+        },
+        {
+          "id": "1881ae0487cf",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,huangyusz.space"
+        },
+        {
+          "id": "1939f956bc47",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,jingxi-wl.com"
+        },
+        {
+          "id": "1a7ef9418210",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,fjnews.com"
+        },
+        {
+          "id": "1ad8d5cd1b70",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,ichongjiayuan.com"
+        },
+        {
+          "id": "1b9a4870242c",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,jyg4352.cc"
+        },
+        {
+          "id": "1bba92c4b723",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,fhendj.com"
+        },
+        {
+          "id": "1d54990fcc10",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,u7ygkovbl.cc"
+        },
+        {
+          "id": "1f0eb62823f3",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,liangyuji.com"
+        },
+        {
+          "id": "1f8785e39421",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,xzjykj.com"
+        },
+        {
+          "id": "1fd8df78dee3",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,lhndksn.com"
+        },
+        {
+          "id": "200306f9858c",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,weg.fan"
+        },
+        {
+          "id": "20d3e8584925",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,hndk1.com"
+        },
+        {
+          "id": "22ca675b8168",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,zaohaowu.net"
+        },
+        {
+          "id": "2349dc06ddc2",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,153532.com"
+        },
+        {
+          "id": "237937bd5e90",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,sxjd.ink"
+        },
+        {
+          "id": "2549b4ef1c32",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,whyaqianyin.com"
+        },
+        {
+          "id": "254b98242a4a",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,likli.chat"
+        },
+        {
+          "id": "25a58b9857c6",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,ycoo.net"
+        },
+        {
+          "id": "26516a0a19fb",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,agoramdn.com"
+        },
+        {
+          "id": "2721f5dca4cc",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,nxog.fun"
+        },
+        {
+          "id": "27f32a8333b6",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,1panel.dev"
+        },
+        {
+          "id": "2954e875d35a",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,wlygrowth.com"
+        },
+        {
+          "id": "2ad84f1ccdb6",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,u77.games"
+        },
+        {
+          "id": "2b01cca8c730",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,guiguiya.com"
+        },
+        {
+          "id": "2bb2770ec857",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,fuyoushoumi.xyz"
+        },
+        {
+          "id": "2c00b3d257a7",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,chatlabs.net"
+        },
+        {
+          "id": "2cc6c3ac2686",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,aihao.cc"
+        },
+        {
+          "id": "2d9da7e0d09c",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,6apzfdx.com"
+        },
+        {
+          "id": "2df53b2ad870",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,shytkjgs.com"
+        },
+        {
+          "id": "2e118c4b7c56",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,sxdidc.com"
+        },
+        {
+          "id": "2e5dffd70c05",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,wmvbo.com"
+        },
+        {
+          "id": "2e66e8da7729",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,ali-doctor.com"
+        },
+        {
+          "id": "2ec3fa936bac",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,wegic.ai"
+        },
+        {
+          "id": "2f1fd8ed520d",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,xiaoyao.co"
+        },
+        {
+          "id": "328c14a58a90",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,cindy.app"
+        },
+        {
+          "id": "33a05f4590e9",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,ehdjskx.com"
+        },
+        {
+          "id": "35ea64986204",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,yunchen888.com"
+        },
+        {
+          "id": "37e244c02849",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,wirefee.site"
+        },
+        {
+          "id": "3a1a8bb38455",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,lianguo-tech.com"
+        },
+        {
+          "id": "3a71121e2e5d",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,dhjsnx.com"
+        },
+        {
+          "id": "3b62dc75b7f8",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,a047.com"
+        },
+        {
+          "id": "3b6e4d175e90",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,yyxdmn.com"
+        },
+        {
+          "id": "3f819bacbbdb",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,yojoy.vip"
+        },
+        {
+          "id": "4019c21b4f7a",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,jlc-bj.com"
+        },
+        {
+          "id": "413ecaf3deda",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,pingfanxt.com"
+        },
+        {
+          "id": "4185ec76f8a3",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,ohdnhxj.com"
+        },
+        {
+          "id": "43c5cd2c11c9",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,nexprint.com"
+        },
+        {
+          "id": "4434e7f546c3",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,gacicv.com"
+        },
+        {
+          "id": "4499006988f8",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,mytentv.com"
+        },
+        {
+          "id": "44bf98c95d95",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,xdmtat.com"
+        },
+        {
+          "id": "45847236d8a0",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,geemodel.com"
+        },
+        {
+          "id": "46685674ee02",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,jiangyuxj.com"
+        },
+        {
+          "id": "46b4d5c70005",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,fusuoyi01.com"
+        },
+        {
+          "id": "4cb653c00748",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,hanbodianzi.com"
+        },
+        {
+          "id": "4d5a038ad164",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,mayihttp.com"
+        },
+        {
+          "id": "4dfe4a46afb1",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,jjwer.com"
+        },
+        {
+          "id": "4e05f7ed1082",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,mulingyuer.com"
+        },
+        {
+          "id": "4e8093e8bddc",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,paijitang.com"
+        },
+        {
+          "id": "4eacaabaa973",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,88923531.com"
+        },
+        {
+          "id": "4f280a7ae000",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,mfpt8g.com"
+        },
+        {
+          "id": "52bc2b205bfe",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,peidiannao.com"
+        },
+        {
+          "id": "5405247ad980",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,lodop.net"
+        },
+        {
+          "id": "54110bb15026",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,77505113.com"
+        },
+        {
+          "id": "541bfe150591",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,gxb.icu"
+        },
+        {
+          "id": "54d0dcc7a0d4",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,yixlab.com"
+        },
+        {
+          "id": "55d1ef499174",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,tracker.ink"
+        },
+        {
+          "id": "55d6f1ac0abd",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,maafw.com"
+        },
+        {
+          "id": "57694403c09d",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,360luxiang.com"
+        },
+        {
+          "id": "576bddb6582e",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,jlc-jdgf.com"
+        },
+        {
+          "id": "581ad6d17264",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,kkmmy.com"
+        },
+        {
+          "id": "59836f0d8660",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,33442805.com"
+        }
+      ],
+      "removed_sample": [
+        {
+          "id": "057e2ed55d1f",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,huodonghezi.com"
+        },
+        {
+          "id": "090813264919",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,bianxianwu.com"
+        },
+        {
+          "id": "2c44a16a2cf0",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,happy-vpn.com"
+        },
+        {
+          "id": "317d9b7c9340",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,lyjq9gwob.com"
+        },
+        {
+          "id": "336fba751291",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,bilinovel.com"
+        },
+        {
+          "id": "42f40ebb3112",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,aliyuncname.xyz"
+        },
+        {
+          "id": "439f8ae8a8f9",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,ilkwork.com"
+        },
+        {
+          "id": "49726d0315f9",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,512612.com"
+        },
+        {
+          "id": "52225c12ee87",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,bilibiliq.com"
+        },
+        {
+          "id": "6117d4fc3dfb",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,6tie.com"
+        },
+        {
+          "id": "7c1ba29da119",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,zdh11040lo.com"
+        },
+        {
+          "id": "9f05432b6cf5",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,9700hg.com"
+        },
+        {
+          "id": "b2366a301cc3",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,qingsongzhuan.online"
+        },
+        {
+          "id": "b459c1d60b5e",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,jihehuaban.com"
+        },
+        {
+          "id": "da8893a213d5",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,redapplechina.com"
+        }
+      ],
       "source_changed_sample": []
     },
     {
@@ -160,18 +848,12 @@
     },
     {
       "file": "Download.list",
-      "prev_total": 78,
+      "prev_total": 79,
       "curr_total": 79,
-      "added_count": 1,
+      "added_count": 0,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [
-        {
-          "id": "828a64759ec8",
-          "source": "Manual Rules",
-          "rule": "DOMAIN,cdn-updates.orbstack.dev"
-        }
-      ],
+      "added_sample": [],
       "removed_sample": [],
       "source_changed_sample": []
     },
@@ -188,23 +870,12 @@
     },
     {
       "file": "Global.list",
-      "prev_total": 26530,
+      "prev_total": 26532,
       "curr_total": 26532,
-      "added_count": 2,
+      "added_count": 0,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [
-        {
-          "id": "3e850dcecaba",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,orbstack.dev"
-        },
-        {
-          "id": "e4983a032e26",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,obsidian.md"
-        }
-      ],
+      "added_sample": [],
       "removed_sample": [],
       "source_changed_sample": []
     },
