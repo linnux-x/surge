@@ -2,7 +2,7 @@
 DOMAIN,players.brightcove.net
 DOMAIN,manifest.prod.boltdns.net
 
-# 这些 HBO Asia 旧端点由 HKMedia 统一处理，沿用原有先命中策略。
+# HBO Asia 已统一移出港台地区分流：仍在重定向的主站由 GlobalMedia 兜底，已失效端点交由 Global/FINAL。
 DOMAIN-SUFFIX,hboasia.com
 DOMAIN-SUFFIX,hbogoasia.com
 DOMAIN-SUFFIX,hbogoasia.hk
@@ -19,6 +19,14 @@ DOMAIN-SUFFIX,fanfox.net
 DOMAIN-SUFFIX,mangafox.me
 DOMAIN-SUFFIX,viblast.com
 USER-AGENT,Anime*
+
+# 已失效 NXDOMAIN Hinet 节点（回落 Global.list hinet.net）。
+DOMAIN,gamer-cds.cdn.hinet.net
+DOMAIN-SUFFIX,gamer-cds.cdn.hinet.net
+DOMAIN,gamer2-cds.cdn.hinet.net
+DOMAIN-SUFFIX,gamer2-cds.cdn.hinet.net
+DOMAIN,litvfreemobile-hichannel.cdn.hinet.net
+DOMAIN-SUFFIX,litvfreemobile-hichannel.cdn.hinet.net
 
 # Exclude Android package name (Surge runs on iOS/macOS/tvOS only).
 PROCESS-NAME,com.linecorp.linetv

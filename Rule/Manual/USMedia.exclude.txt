@@ -21,4 +21,22 @@ DOMAIN-SUFFIX,theplatform.com
 # Exclude Android package name (Surge runs on iOS/macOS/tvOS only).
 PROCESS-NAME,com.hulu.plus
 
+# 已停服 FOX+ Asia、失效 API 及无流媒体价值的闲置重定向。
+DOMAIN,dashasiafox.akamaized.net
+DOMAIN-SUFFIX,dashasiafox.akamaized.net
+DOMAIN,staticasiafox.akamaized.net
+DOMAIN-SUFFIX,staticasiafox.akamaized.net
+DOMAIN,foxplus.com
+DOMAIN-SUFFIX,foxplus.com
+DOMAIN,prod-api.crackle.com
+DOMAIN-SUFFIX,prod-api.crackle.com
+DOMAIN,hulu.tv
+DOMAIN-SUFFIX,hulu.tv
+
+# 企业及非美国流媒体域（cbsi.com 活跃跳转迁至 Global.txt）。
+DOMAIN,cbsi.com
+DOMAIN-SUFFIX,cbsi.com
+DOMAIN,dnitv.com
+DOMAIN-SUFFIX,dnitv.com
+
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe

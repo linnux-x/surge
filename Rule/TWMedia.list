@@ -1,9 +1,9 @@
 # NAME: TWMedia
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-08 13:14:36 +0800
+# UPDATED: 2026-12-09 12:36:48 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 20
+# TOTAL: 17
 
 # ======= Manual Rules ========
 # Hami Video uses service-specific HiNet hostnames.
@@ -23,9 +23,6 @@ DOMAIN,video.friday.tw
 DOMAIN-SUFFIX,ani.gamer.com.tw
 DOMAIN-SUFFIX,api.gamer.com.tw
 DOMAIN,ana.video.friday.tw
-DOMAIN,gamer-cds.cdn.hinet.net
-DOMAIN,gamer2-cds.cdn.hinet.net
 DOMAIN,ntdfreepc-tgc.cdn.hinet.net
 DOMAIN,d3c7rimkq79yfu.cloudfront.net
 DOMAIN,4gtvfreepcvod-cds.cdn.hinet.net
-DOMAIN,litvfreemobile-hichannel.cdn.hinet.net

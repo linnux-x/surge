@@ -63,3 +63,9 @@ DOMAIN-SUFFIX,netflixtechblog.com
 
 # Exclude Android package name (Surge runs on iOS/macOS/tvOS only).
 PROCESS-NAME,com.netflix.mediaclient
+
+# 已失效 NXDOMAIN 测速域及未启用的旧 VPN 辅助域。
+DOMAIN,netflixdnstest0.com
+DOMAIN-SUFFIX,netflixdnstest0.com
+DOMAIN,flxvpn.net
+DOMAIN-SUFFIX,flxvpn.net

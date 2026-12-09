@@ -1,9 +1,9 @@
 # NAME: TikTok
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-11-22 16:14:35 +0800
+# UPDATED: 2026-12-09 12:36:48 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 41
+# TOTAL: 43
 
 # ======= Manual Rules ========
 # TikTok developer APIs, Shop and regional web and media endpoints.
@@ -32,6 +32,8 @@ DOMAIN,p16-g1-sign-va.ibyteimg.com
 DOMAIN,p16-g1-sign-useast2a.ibyteimg.com
 DOMAIN,p16-oec-sg.ibyteimg.com
 DOMAIN,sf16-scmcdn-va.ibytedtos.com
+DOMAIN-SUFFIX,tiktokglobalshopv.com
+DOMAIN-SUFFIX,tiktokminis.us
 
 # ======= blackmatrix7 TikTok ========
 DOMAIN,lf16-effectcdn.byteeffecttos-g.com
