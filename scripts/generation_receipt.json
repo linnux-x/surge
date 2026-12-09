@@ -133,13 +133,13 @@
     },
     {
       "file": "Download.list",
-      "rules": 78,
+      "rules": 79,
       "types": {
-        "DOMAIN": 56,
+        "DOMAIN": 57,
         "DOMAIN-SUFFIX": 21,
         "URL-REGEX": 1
       },
-      "sha256": "01bd414ec826b3eb299526c7a69399f5f245335319cf2a3ade47da4f9a4bc973"
+      "sha256": "a07e2494f9daa7a84391a961b1aacdded86c32db6970475e82b1b9881a989bc9"
     },
     {
       "file": "Game.list",
@@ -154,15 +154,15 @@
     },
     {
       "file": "Global.list",
-      "rules": 26530,
+      "rules": 26532,
       "types": {
         "AND": 1,
         "DOMAIN": 117,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 26290,
+        "DOMAIN-SUFFIX": 26292,
         "IP-CIDR": 121
       },
-      "sha256": "91510de47c1cfc91c37d95aafd0f6cf17dc5202fcac1425922244d9a6d411754"
+      "sha256": "343d037471ad82f4468aa473f1036a2ed653a39197c15bfadca5bba81f37574c"
     },
     {
       "file": "GlobalMedia.list",
@@ -356,12 +356,12 @@
       "sha256": "52f4ef6d5f028aedd73f9ea72b651344e00fcef9a2708c61c0ecad3df9a1ca6b"
     }
   ],
-  "total_rules": 149612,
+  "total_rules": 149615,
   "rule_types": {
     "AND": 10,
-    "DOMAIN": 969,
+    "DOMAIN": 970,
     "DOMAIN-KEYWORD": 1,
-    "DOMAIN-SUFFIX": 142115,
+    "DOMAIN-SUFFIX": 142117,
     "DOMAIN-WILDCARD": 20,
     "IP-ASN": 6,
     "IP-CIDR": 5194,
@@ -370,7 +370,7 @@
   },
   "source_attribution": {
     "Loyalsoldier China CIDR": 5402,
-    "Manual Rules": 994,
+    "Manual Rules": 997,
     "OpenAI ChatGPT Voice": 843,
     "Rabbit-Spec AIGC": 224,
     "Rabbit-Spec China": 2447,
@@ -426,9 +426,9 @@
     "China_IP.manifest": "6b0b8872e8f07777ee69db1860843ccd3fcc565c4ca24c03375103329deadc2e",
     "Claude.manifest": "b765b3be22db256e2b70254619b0944618984b6b156c0e98ffb4ced2fb61f08c",
     "Disney.manifest": "a3ddb13097634ad0f41fa5cc06092117e7783e7c3f109afbd10cf7e1d73b7482",
-    "Download.manifest": "e6cce387c5aaffece22ba1f1db9951614ace31ed97ce39d62d734b378fa3a832",
+    "Download.manifest": "2bbd56887db86561998ff1cebda410eb4862fb1b109856d222fe20ddd1ae3ec2",
     "Game.manifest": "9392cda4dc42065013fbd9cf14ecc42d8940c8457a887bc6ac320bffd7dc6d60",
-    "Global.manifest": "5c6e99f3b5ba209c884da4c3e6f584676f0f15a9c589b27b6a2760eec9844771",
+    "Global.manifest": "7af173392ff957e3edc9ba0fea9abd9f0e20fd3dc57a6fb2d60b895e41ec4669",
     "GlobalMedia.manifest": "d2f40e369f11fbae63f72404ecea0210ed980650f2089478da2f71df91a856b4",
     "Google.manifest": "f82068c36c7e778c1f059a6fa4919e0be8e2110cd06fbae47d8bb278d1cfeaae",
     "HKMedia.manifest": "6359a77db8600a181ad3c0c330082338955df2db58ba0bbd10b33c3bcd7f32b7",
@@ -450,10 +450,10 @@
     "YouTube.manifest": "92bda9e688d5080c5975276dcdf8576e828ce4cdf9bca08eeac9b279fd4fb720"
   },
   "sources_sha256": "da0e4d945b7fa08c7bf90dbf8ef8c23506b433a70971db482229f8cc630125cc",
-  "override_manifest_sha256": "07b3fba67dca3015967a5394e193bb9099af16e01d64339d1cac4f8d2aacb077",
+  "override_manifest_sha256": "fd5bf84e5738a851b0324be87aa238adc05dc6217065ebc10d662b87fc645e9f",
   "diff_summary": {
-    "total_added": 535,
-    "total_removed": 936,
+    "total_added": 3,
+    "total_removed": 0,
     "total_source_changed": 0
   }
 }

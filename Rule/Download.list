@@ -1,9 +1,9 @@
 # NAME: Download
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-08 18:28:37 +0800
+# UPDATED: 2026-12-09 13:27:20 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 78
+# TOTAL: 79
 
 # ======= Manual Rules ========
 # Preserve the S3 path-style endpoint without matching virtual-hosted buckets.
@@ -59,6 +59,9 @@ DOMAIN,cas-bridge.xethub.hf.co
 DOMAIN,download.jetbrains.com
 DOMAIN-SUFFIX,gcr.io
 DOMAIN-SUFFIX,download.minecraft.net
+
+# 常用开发工具客户端更新下载
+DOMAIN,cdn-updates.orbstack.dev
 
 # ======= SukkaW Game Download ========
 DOMAIN-SUFFIX,cdn.ea.com
