@@ -226,13 +226,13 @@
     },
     {
       "file": "Microsoft_CDN.list",
-      "rules": 82,
+      "rules": 79,
       "types": {
         "DOMAIN": 9,
-        "DOMAIN-SUFFIX": 72,
+        "DOMAIN-SUFFIX": 69,
         "URL-REGEX": 1
       },
-      "sha256": "556d66e9ded23a36d74cba86b60732c17ade3b8b08bc80e8adc2d341f22ae701"
+      "sha256": "2e1b4707fc9864e3415e0aaf5650fef836ac769ced7ad75df41d381bab40695d"
     },
     {
       "file": "Netflix.list",
@@ -356,12 +356,12 @@
       "sha256": "52f4ef6d5f028aedd73f9ea72b651344e00fcef9a2708c61c0ecad3df9a1ca6b"
     }
   ],
-  "total_rules": 149886,
+  "total_rules": 149883,
   "rule_types": {
     "AND": 10,
     "DOMAIN": 970,
     "DOMAIN-KEYWORD": 1,
-    "DOMAIN-SUFFIX": 142366,
+    "DOMAIN-SUFFIX": 142363,
     "DOMAIN-WILDCARD": 20,
     "IP-ASN": 6,
     "IP-CIDR": 5216,
@@ -381,7 +381,7 @@
     "SukkaW CDN": 5,
     "SukkaW Domestic": 693,
     "SukkaW Game Download": 46,
-    "SukkaW Microsoft CDN": 51,
+    "SukkaW Microsoft CDN": 48,
     "SukkaW Speedtest": 105,
     "SukkaW Speedtest Servers China": 1,
     "SukkaW Stream": 32,
@@ -435,7 +435,7 @@
     "InternationalMedia.manifest": "85f3c872e9962017809fa16b44fb9ccb4a524e6adc2fc0fd0acbe584370defe9",
     "JPMedia.manifest": "b34bb88f93ccf2f49de773a99035ec617f036006b3fd1d4b7c4d793d7c425530",
     "Microsoft.manifest": "859eed89af18d552548f70cc84a7f38099a9febea8bfbe2abc5343ee59136060",
-    "Microsoft_CDN.manifest": "a633f83d1302b3c1527bf1f3f86096f501670cdb7c33b7db80e769a33be71c13",
+    "Microsoft_CDN.manifest": "e502af2f73d55bcde2aa2978f5c6eb5936cfec6a9b47115971daebc926fa28c3",
     "Netflix.manifest": "c47d93aab2fb4df08ce067e45e50418fcf4e49dee040b8820504716f01629440",
     "PayPal.manifest": "95f1f07b215811a3f5591caf6eade7864a70f4b0ba5dbd5c0df21c6280084fa5",
     "SocialMedia.manifest": "00443f68d67b859289f70a50924f594551885dcba9f47c0ca6a6580bcd40e2f3",
@@ -452,8 +452,8 @@
   "sources_sha256": "da0e4d945b7fa08c7bf90dbf8ef8c23506b433a70971db482229f8cc630125cc",
   "override_manifest_sha256": "fd5bf84e5738a851b0324be87aa238adc05dc6217065ebc10d662b87fc645e9f",
   "diff_summary": {
-    "total_added": 286,
-    "total_removed": 15,
+    "total_added": 0,
+    "total_removed": 3,
     "total_source_changed": 0
   }
 }

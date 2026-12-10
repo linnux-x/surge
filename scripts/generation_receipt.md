@@ -1,13 +1,13 @@
 # Surge 规则生成收据
 
 - 规则文件：36
-- 规则总数：149886
+- 规则总数：149883
 - manifest 文件：36
 
 ## 差异摘要
 
-- 新增：286
-- 删除：15
+- 新增：0
+- 删除：3
 - 来源迁移：0
 
 ## 规则类型
@@ -15,7 +15,7 @@
 - AND: 10
 - DOMAIN: 970
 - DOMAIN-KEYWORD: 1
-- DOMAIN-SUFFIX: 142366
+- DOMAIN-SUFFIX: 142363
 - DOMAIN-WILDCARD: 20
 - IP-ASN: 6
 - IP-CIDR: 5216
@@ -36,7 +36,7 @@
 - SukkaW CDN: 5
 - SukkaW Domestic: 693
 - SukkaW Game Download: 46
-- SukkaW Microsoft CDN: 51
+- SukkaW Microsoft CDN: 48
 - SukkaW Speedtest: 105
 - SukkaW Speedtest Servers China: 1
 - SukkaW Stream: 32
