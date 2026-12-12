@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T05:00:08.487451",
-  "total_added": 46,
-  "total_removed": 43,
+  "generated_at": "2026-12-13T05:00:09.464379",
+  "total_added": 13,
+  "total_removed": 3,
   "total_source_changed": 0,
   "diffs": [
     {
@@ -17,74 +17,13 @@
     },
     {
       "file": "AI_Voice_IP.list",
-      "prev_total": 865,
+      "prev_total": 853,
       "curr_total": 853,
       "added_count": 0,
-      "removed_count": 12,
+      "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "2dca7f459ef6",
-          "source": "OpenAI ChatGPT Voice",
-          "rule": "IP-CIDR,191.237.250.152/32,no-resolve"
-        },
-        {
-          "id": "3ff2fc44d6ff",
-          "source": "OpenAI ChatGPT Voice",
-          "rule": "IP-CIDR,20.197.176.39/32,no-resolve"
-        },
-        {
-          "id": "653fe45e95a3",
-          "source": "OpenAI ChatGPT Voice",
-          "rule": "IP-CIDR,20.226.51.38/32,no-resolve"
-        },
-        {
-          "id": "726877d14013",
-          "source": "OpenAI ChatGPT Voice",
-          "rule": "IP-CIDR,4.201.104.14/32,no-resolve"
-        },
-        {
-          "id": "9f7147e4ecce",
-          "source": "OpenAI ChatGPT Voice",
-          "rule": "IP-CIDR,20.226.40.52/32,no-resolve"
-        },
-        {
-          "id": "ab09b9d1aa52",
-          "source": "OpenAI ChatGPT Voice",
-          "rule": "IP-CIDR,20.226.25.167/32,no-resolve"
-        },
-        {
-          "id": "b66f5f149e1c",
-          "source": "OpenAI ChatGPT Voice",
-          "rule": "IP-CIDR,20.206.90.96/32,no-resolve"
-        },
-        {
-          "id": "c3586c940f53",
-          "source": "OpenAI ChatGPT Voice",
-          "rule": "IP-CIDR,20.226.102.146/32,no-resolve"
-        },
-        {
-          "id": "d50f5df11903",
-          "source": "OpenAI ChatGPT Voice",
-          "rule": "IP-CIDR,20.197.236.148/32,no-resolve"
-        },
-        {
-          "id": "d5636c3dc326",
-          "source": "OpenAI ChatGPT Voice",
-          "rule": "IP-CIDR,191.239.244.121/32,no-resolve"
-        },
-        {
-          "id": "d9e327ca36c2",
-          "source": "OpenAI ChatGPT Voice",
-          "rule": "IP-CIDR,20.226.41.247/32,no-resolve"
-        },
-        {
-          "id": "f3b096c269c0",
-          "source": "OpenAI ChatGPT Voice",
-          "rule": "IP-CIDR,20.226.104.46/32,no-resolve"
-        }
-      ],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
@@ -166,70 +105,29 @@
     },
     {
       "file": "China.list",
-      "prev_total": 112728,
-      "curr_total": 112721,
-      "added_count": 2,
-      "removed_count": 9,
+      "prev_total": 112721,
+      "curr_total": 112724,
+      "added_count": 3,
+      "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [
         {
-          "id": "8c37365eab56",
+          "id": "6dd2010efda1",
           "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,lakecn.com"
+          "rule": "DOMAIN-SUFFIX,blueyeeeee.xyz"
         },
         {
-          "id": "db8addd94ab2",
+          "id": "9d65e4b7745f",
           "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,dishang.com"
+          "rule": "DOMAIN-SUFFIX,bjybzjx.com"
+        },
+        {
+          "id": "f16ad250211b",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,sztbkj.com"
         }
       ],
-      "removed_sample": [
-        {
-          "id": "23fb37ce5cd3",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,taomike.com"
-        },
-        {
-          "id": "48ace1d189f1",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,xianzhice.com"
-        },
-        {
-          "id": "50fc00379895",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,shiabank.com"
-        },
-        {
-          "id": "541bfe150591",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,gxb.icu"
-        },
-        {
-          "id": "5b4776bb5cd9",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,xmfxgjzx.com"
-        },
-        {
-          "id": "635a680ec2d4",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,ftsup.com"
-        },
-        {
-          "id": "7b499178a6ad",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,tb4gv2cp5z.com"
-        },
-        {
-          "id": "bef5cb43390f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,lnme1q1qa.com"
-        },
-        {
-          "id": "c4c97b74f53c",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,rsmods.me"
-        }
-      ],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
@@ -245,343 +143,78 @@
     },
     {
       "file": "China_IP.list",
-      "prev_total": 5402,
-      "curr_total": 5424,
-      "added_count": 44,
-      "removed_count": 22,
+      "prev_total": 5424,
+      "curr_total": 5431,
+      "added_count": 10,
+      "removed_count": 3,
       "source_changed_count": 0,
       "added_sample": [
         {
-          "id": "07b6a797806b",
+          "id": "00d3ac743775",
           "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2408:840d:2940::/43"
+          "rule": "IP-CIDR6,240a:a027:2::/47"
         },
         {
-          "id": "1172714f4bad",
+          "id": "204c03ef4f19",
           "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,110.42.0.0/20"
+          "rule": "IP-CIDR6,240a:a027:1::/48"
         },
         {
-          "id": "1544120caa9c",
+          "id": "348fc5936585",
           "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,117.134.239.0/24"
+          "rule": "IP-CIDR,112.73.118.0/24"
         },
         {
-          "id": "1a772fa79a11",
+          "id": "3d64689819cf",
           "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2408:840d:9140::/43"
+          "rule": "IP-CIDR6,240a:a026::/32"
         },
         {
-          "id": "1c430fff1bd7",
+          "id": "45070fa9add2",
           "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2408:840d:ab40::/43"
+          "rule": "IP-CIDR,203.107.70.0/23"
         },
         {
-          "id": "2035823f6aee",
+          "id": "4752af27b192",
           "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,144.36.146.0/23"
+          "rule": "IP-CIDR6,240a:a027:190::/48"
         },
         {
-          "id": "224d597f05e1",
+          "id": "aefa5e2b13aa",
           "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2408:840d:3640::/43"
+          "rule": "IP-CIDR,103.79.229.0/24"
         },
         {
-          "id": "2646e5233b22",
+          "id": "e050bb458615",
           "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2404:4540::/48"
+          "rule": "IP-CIDR,103.220.156.0/23"
         },
         {
-          "id": "292934061a62",
+          "id": "e4d5e43b39b9",
           "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,110.42.24.0/21"
+          "rule": "IP-CIDR6,240a:a024::/31"
         },
         {
-          "id": "3e2ce6b6e8fe",
+          "id": "fa61284a28f6",
           "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.233.136.0/24"
-        },
-        {
-          "id": "3e901f7cf3b8",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,163.223.72.0/23"
-        },
-        {
-          "id": "44fc8d79d70d",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2408:840d:8440::/43"
-        },
-        {
-          "id": "4e21b553bd27",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2408:840d:5040::/43"
-        },
-        {
-          "id": "51a779edcca1",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2408:840d:b840::/43"
-        },
-        {
-          "id": "51de6407dd2a",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,193.119.24.0/23"
-        },
-        {
-          "id": "54a9e159089c",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,43.231.99.0/24"
-        },
-        {
-          "id": "568c5f55b1ff",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,203.195.118.0/24"
-        },
-        {
-          "id": "57c7b5ea910d",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.251.204.0/23"
-        },
-        {
-          "id": "5921d1d3eb20",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,124.14.56.0/24"
-        },
-        {
-          "id": "5af2787b3f70",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,43.231.96.0/24"
-        },
-        {
-          "id": "5d624eec72f1",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,138.252.118.0/24"
-        },
-        {
-          "id": "62abcb89e589",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2408:840d:240::/43"
-        },
-        {
-          "id": "67db2f8cfb1d",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2408:840d:de40::/43"
-        },
-        {
-          "id": "6d3400dfba6c",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2400:5a60:2::/48"
-        },
-        {
-          "id": "72a4c5303025",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2408:840d:5d40::/43"
-        },
-        {
-          "id": "739ba0ce93a9",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,123.49.232.0/24"
-        },
-        {
-          "id": "798aa1849dc1",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2408:840d:7740::/43"
-        },
-        {
-          "id": "7ae98d8d2fae",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2408:840d:1c40::/43"
-        },
-        {
-          "id": "8379639719e9",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,110.42.32.0/19"
-        },
-        {
-          "id": "9471d9e0d43f",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,110.42.64.0/18"
-        },
-        {
-          "id": "9917b2b55b99",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,110.42.20.0/22"
-        },
-        {
-          "id": "9a9bc703f2f1",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,117.134.236.0/23"
-        },
-        {
-          "id": "a1b486bcc4eb",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,110.42.18.0/23"
-        },
-        {
-          "id": "a41fe5db8026",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,117.134.232.0/22"
-        },
-        {
-          "id": "a4e3fea19b4f",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.142.82.0/24"
-        },
-        {
-          "id": "b77d8bf33106",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2408:840d:d240::/43"
-        },
-        {
-          "id": "bddd2dcd855d",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,220.154.84.0/23"
-        },
-        {
-          "id": "c7cf7680afaa",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,110.43.0.0/16"
-        },
-        {
-          "id": "d264b637b637",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,218.241.112.0/22"
-        },
-        {
-          "id": "d5b20dbed552",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,110.42.128.0/17"
-        },
-        {
-          "id": "e17975cb8ce5",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2408:840d:c540::/43"
-        },
-        {
-          "id": "e6740042e5a0",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2408:840d:f40::/43"
-        },
-        {
-          "id": "e7725ac6ca1a",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2408:840d:9e40::/43"
-        },
-        {
-          "id": "ed0924e5ee36",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2408:840d:6a40::/43"
+          "rule": "IP-CIDR6,240a:a020::/30"
         }
       ],
       "removed_sample": [
         {
-          "id": "06f861a37b61",
+          "id": "5cdd7eaca1d0",
           "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,160.19.210.0/24"
+          "rule": "IP-CIDR,103.79.228.0/23"
         },
         {
-          "id": "0c78b0d76e72",
+          "id": "91f2e4638c6e",
           "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,193.119.25.0/24"
+          "rule": "IP-CIDR,203.107.70.0/24"
         },
         {
-          "id": "1bca1c2a01e3",
+          "id": "eea2d1403e1c",
           "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,110.42.0.0/15"
-        },
-        {
-          "id": "2455797d1d59",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.228.160.0/22"
-        },
-        {
-          "id": "26d6df41552b",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,218.241.113.0/24"
-        },
-        {
-          "id": "36e0afc144a8",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,95.82.8.0/23"
-        },
-        {
-          "id": "44447fe3c889",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,43.231.96.0/22"
-        },
-        {
-          "id": "4ee16b772a5b",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,203.195.118.0/23"
-        },
-        {
-          "id": "5d70a5c3542b",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,157.20.246.0/23"
-        },
-        {
-          "id": "6019fdfc4b6a",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,203.25.52.0/24"
-        },
-        {
-          "id": "65786abca7f7",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,43.255.212.0/22"
-        },
-        {
-          "id": "6cdb3cc33a31",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2a06:9801:20::/48"
-        },
-        {
-          "id": "7f485c463941",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.251.204.0/24"
-        },
-        {
-          "id": "7fce37043064",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,218.241.114.0/23"
-        },
-        {
-          "id": "8372704c1c61",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,178.236.38.0/23"
-        },
-        {
-          "id": "bfc1cb95b29b",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,160.19.208.0/23"
-        },
-        {
-          "id": "bfd50f5c76e6",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,160.19.76.0/23"
-        },
-        {
-          "id": "e40a96d32272",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,157.15.104.0/23"
-        },
-        {
-          "id": "eaeb636a33eb",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,117.134.232.0/21"
-        },
-        {
-          "id": "ef686a86dbfe",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,144.36.147.0/24"
-        },
-        {
-          "id": "f61f3ffd9815",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,157.66.164.0/23"
-        },
-        {
-          "id": "f889562fc9ce",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,139.5.60.0/22"
+          "rule": "IP-CIDR6,240a:a020::/29"
         }
       ],
       "source_changed_sample": []
