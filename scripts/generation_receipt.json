@@ -3,14 +3,14 @@
   "rule_files": [
     {
       "file": "AI.list",
-      "rules": 417,
+      "rules": 421,
       "types": {
-        "DOMAIN": 87,
+        "DOMAIN": 91,
         "DOMAIN-SUFFIX": 321,
         "DOMAIN-WILDCARD": 8,
         "IP-ASN": 1
       },
-      "sha256": "2eebb4fa37de24ee3c842f6a83ce38755d3f171f4780efb45032508e342cfe63"
+      "sha256": "ff6fcf0183dfde8bd03e2b0b4edd61c625e8a0678f6e31d33157353fb300d63c"
     },
     {
       "file": "AI_Voice_IP.list",
@@ -356,10 +356,10 @@
       "sha256": "52f4ef6d5f028aedd73f9ea72b651344e00fcef9a2708c61c0ecad3df9a1ca6b"
     }
   ],
-  "total_rules": 149896,
+  "total_rules": 149900,
   "rule_types": {
     "AND": 10,
-    "DOMAIN": 970,
+    "DOMAIN": 974,
     "DOMAIN-KEYWORD": 1,
     "DOMAIN-SUFFIX": 142359,
     "DOMAIN-WILDCARD": 20,
@@ -370,7 +370,7 @@
   },
   "source_attribution": {
     "Loyalsoldier China CIDR": 5431,
-    "Manual Rules": 997,
+    "Manual Rules": 1001,
     "OpenAI ChatGPT Voice": 853,
     "Rabbit-Spec AIGC": 224,
     "Rabbit-Spec China": 2692,
@@ -412,7 +412,7 @@
   },
   "manifest_files": 36,
   "manifests_sha256": {
-    "AI.manifest": "3682a9a2f1d2ca87338f851689a30eba016c38d4cd3678aaf161337b4e526d67",
+    "AI.manifest": "d00ea454781bc25297da960db09f73d188b78266a1763f171ed9f67329a8e305",
     "AI_Voice_IP.manifest": "9d1bfe041c8940b21f645ee27c2108e0625dad9265fb455ed71b4fa153e9c30f",
     "AdBlock.manifest": "c7bedbd5e84159b346bc079d882aec3b25d0c9f9d4fd5923a4046d6e47ab065d",
     "Apple.manifest": "73b2091732ef9ff21ff021e4ce793303212b019a5912bdb3c2adb4598e04c6cf",
@@ -452,8 +452,8 @@
   "sources_sha256": "da0e4d945b7fa08c7bf90dbf8ef8c23506b433a70971db482229f8cc630125cc",
   "override_manifest_sha256": "fd5bf84e5738a851b0324be87aa238adc05dc6217065ebc10d662b87fc645e9f",
   "diff_summary": {
-    "total_added": 13,
-    "total_removed": 3,
+    "total_added": 4,
+    "total_removed": 0,
     "total_source_changed": 0
   }
 }
