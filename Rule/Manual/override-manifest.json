@@ -32730,6 +32730,42 @@
         "api.anthropic.com",
         "claude.ai"
       ]
+    },
+    {
+      "source_file": "Global.txt",
+      "rule": "DOMAIN-SUFFIX,xiaov.uno",
+      "reason": "将常用海外站点域名后缀纳入 Global 规则集，避免落入后续 IP 规则触发本地解析",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "xiaov.uno"
+      ]
+    },
+    {
+      "source_file": "Global.txt",
+      "rule": "DOMAIN-SUFFIX,oics.net",
+      "reason": "将常用海外站点域名后缀纳入 Global 规则集，避免落入后续 IP 规则触发本地解析",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "oics.net"
+      ]
+    },
+    {
+      "source_file": "Global.txt",
+      "rule": "DOMAIN-SUFFIX,linnux.cc",
+      "reason": "将自有海外托管域名后缀纳入 Global 规则集，避免落入后续 IP 规则触发本地解析",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "linnux.cc"
+      ]
+    },
+    {
+      "source_file": "Global.txt",
+      "rule": "DOMAIN-SUFFIX,tql.li",
+      "reason": "将常用海外站点域名后缀纳入 Global 规则集，避免落入后续 IP 规则触发本地解析",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "tql.li"
+      ]
     }
   ]
 }

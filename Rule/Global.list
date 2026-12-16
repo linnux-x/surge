@@ -1,9 +1,9 @@
 # NAME: Global
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-09 13:27:21 +0800
+# UPDATED: 2026-12-16 16:42:13 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 26532
+# TOTAL: 26536
 
 # ======= Manual Rules ========
 # VPS providers and hosting recommendations requiring proxy access
@@ -356,6 +356,12 @@ DOMAIN-SUFFIX,japonx.net
 # 常用效率与开发工具服务
 DOMAIN-SUFFIX,obsidian.md
 DOMAIN-SUFFIX,orbstack.dev
+
+# 自用海外站点与自有域名后缀
+DOMAIN-SUFFIX,xiaov.uno
+DOMAIN-SUFFIX,oics.net
+DOMAIN-SUFFIX,linnux.cc
+DOMAIN-SUFFIX,tql.li
 
 # ======= blackmatrix7 Global ========
 DOMAIN,1password.drift.click
