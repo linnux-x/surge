@@ -3,14 +3,14 @@
   "rule_files": [
     {
       "file": "AI.list",
-      "rules": 421,
+      "rules": 424,
       "types": {
-        "DOMAIN": 91,
-        "DOMAIN-SUFFIX": 321,
+        "DOMAIN": 93,
+        "DOMAIN-SUFFIX": 322,
         "DOMAIN-WILDCARD": 8,
         "IP-ASN": 1
       },
-      "sha256": "ff6fcf0183dfde8bd03e2b0b4edd61c625e8a0678f6e31d33157353fb300d63c"
+      "sha256": "a01b7715bdde29a18399fa1593a8f0e84f1300c6067f305e0cee9f310fd35caf"
     },
     {
       "file": "AI_Voice_IP.list",
@@ -88,12 +88,12 @@
     },
     {
       "file": "China.list",
-      "rules": 112724,
+      "rules": 112725,
       "types": {
         "DOMAIN": 451,
-        "DOMAIN-SUFFIX": 112273
+        "DOMAIN-SUFFIX": 112274
       },
-      "sha256": "6c8001c031dc47bb1abd5dd390088404d52ca9785f49df9d8116a62403863239"
+      "sha256": "c924ecf30400e1d31571b5ee867c81d132c454ca751f26cecfab6ca51778e1bf"
     },
     {
       "file": "ChinaMedia.list",
@@ -356,12 +356,12 @@
       "sha256": "52f4ef6d5f028aedd73f9ea72b651344e00fcef9a2708c61c0ecad3df9a1ca6b"
     }
   ],
-  "total_rules": 149900,
+  "total_rules": 149904,
   "rule_types": {
     "AND": 10,
-    "DOMAIN": 974,
+    "DOMAIN": 976,
     "DOMAIN-KEYWORD": 1,
-    "DOMAIN-SUFFIX": 142359,
+    "DOMAIN-SUFFIX": 142361,
     "DOMAIN-WILDCARD": 20,
     "IP-ASN": 6,
     "IP-CIDR": 5210,
@@ -372,8 +372,8 @@
     "Loyalsoldier China CIDR": 5431,
     "Manual Rules": 1001,
     "OpenAI ChatGPT Voice": 853,
-    "Rabbit-Spec AIGC": 224,
-    "Rabbit-Spec China": 2692,
+    "Rabbit-Spec AIGC": 227,
+    "Rabbit-Spec China": 2693,
     "RocM301 Apple-AI": 5,
     "SukkaW AI": 19,
     "SukkaW Apple CDN": 152,
@@ -412,7 +412,7 @@
   },
   "manifest_files": 36,
   "manifests_sha256": {
-    "AI.manifest": "d00ea454781bc25297da960db09f73d188b78266a1763f171ed9f67329a8e305",
+    "AI.manifest": "38d6e16abf29c410b39cd7422a3a96795058568de2829d10778b1b313d839c9f",
     "AI_Voice_IP.manifest": "9d1bfe041c8940b21f645ee27c2108e0625dad9265fb455ed71b4fa153e9c30f",
     "AdBlock.manifest": "c7bedbd5e84159b346bc079d882aec3b25d0c9f9d4fd5923a4046d6e47ab065d",
     "Apple.manifest": "73b2091732ef9ff21ff021e4ce793303212b019a5912bdb3c2adb4598e04c6cf",
@@ -421,7 +421,7 @@
     "Apple_CN.manifest": "ff899e74659507d92d922d28b2cfdd9fba94afeca738578b7d4fdd7707d7037f",
     "Binance.manifest": "caf43bcaf01a19cd38f9dcdb6c612cbd3534338ce22470e8a84fe1ed7c01791d",
     "CDN.manifest": "9ee67fb06a3f28115a431b81ccd77110a662a27378513768b05985f3038bb21f",
-    "China.manifest": "9dcb9d641bc2c3123ce485d7a39dbf5ff2acf48151aeab5579f33b5fba62abb2",
+    "China.manifest": "37e35900dbbf4326ccb5c243d81b9d89e62253c831f30c4a334b98736e0ad698",
     "ChinaMedia.manifest": "5bd9cd29ed60041ae6153ef64fc4509f6d18c0395978f8174d89a911a5d1eaec",
     "China_IP.manifest": "0cec12a2a2d0871291f5b2af9f204efbf3eace771256f43078f9f719c601534d",
     "Claude.manifest": "b765b3be22db256e2b70254619b0944618984b6b156c0e98ffb4ced2fb61f08c",
@@ -452,8 +452,8 @@
   "sources_sha256": "da0e4d945b7fa08c7bf90dbf8ef8c23506b433a70971db482229f8cc630125cc",
   "override_manifest_sha256": "fd5bf84e5738a851b0324be87aa238adc05dc6217065ebc10d662b87fc645e9f",
   "diff_summary": {
-    "total_added": 4,
-    "total_removed": 0,
+    "total_added": 5,
+    "total_removed": 1,
     "total_source_changed": 0
   }
 }

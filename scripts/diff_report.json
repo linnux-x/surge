@@ -1,36 +1,31 @@
 {
-  "generated_at": "2026-12-14T09:40:44.974876",
-  "total_added": 4,
-  "total_removed": 0,
+  "generated_at": "2026-12-16T09:14:44.659896",
+  "total_added": 5,
+  "total_removed": 1,
   "total_source_changed": 0,
   "diffs": [
     {
       "file": "AI.list",
-      "prev_total": 417,
-      "curr_total": 421,
-      "added_count": 4,
+      "prev_total": 421,
+      "curr_total": 424,
+      "added_count": 3,
       "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [
         {
-          "id": "487cbe615c97",
-          "source": "Manual Rules",
-          "rule": "DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com"
+          "id": "a645efc97663",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN,aicode.clients.google.com"
         },
         {
-          "id": "61e542582d51",
-          "source": "Manual Rules",
-          "rule": "DOMAIN,antigravity.static.usercontent.goog"
+          "id": "d8d495da5399",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN,aicode.clients6.google.com"
         },
         {
-          "id": "ada4635f9392",
-          "source": "Manual Rules",
-          "rule": "DOMAIN,alkalicore-pa.clients.google.com"
-        },
-        {
-          "id": "b14ae3b9b9fb",
-          "source": "Manual Rules",
-          "rule": "DOMAIN,alkalimakersuite-pa.clients.google.com"
+          "id": "f9d1db94c157",
+          "source": "Rabbit-Spec AIGC",
+          "rule": "DOMAIN-SUFFIX,qwen.com"
         }
       ],
       "removed_sample": [],
@@ -127,12 +122,29 @@
     {
       "file": "China.list",
       "prev_total": 112724,
-      "curr_total": 112724,
-      "added_count": 0,
-      "removed_count": 0,
+      "curr_total": 112725,
+      "added_count": 2,
+      "removed_count": 1,
       "source_changed_count": 0,
-      "added_sample": [],
-      "removed_sample": [],
+      "added_sample": [
+        {
+          "id": "3322eb676e80",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,theatomdata.com"
+        },
+        {
+          "id": "3f45e232ad9f",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,z8api.com"
+        }
+      ],
+      "removed_sample": [
+        {
+          "id": "7a2c109e653a",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,betaints.com"
+        }
+      ],
       "source_changed_sample": []
     },
     {
