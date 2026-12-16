@@ -1,33 +1,17 @@
 {
-  "generated_at": "2026-12-16T09:14:44.659896",
-  "total_added": 5,
-  "total_removed": 1,
+  "generated_at": "2026-12-16T15:48:12.239400",
+  "total_added": 0,
+  "total_removed": 3,
   "total_source_changed": 0,
   "diffs": [
     {
       "file": "AI.list",
-      "prev_total": 421,
+      "prev_total": 424,
       "curr_total": 424,
-      "added_count": 3,
+      "added_count": 0,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [
-        {
-          "id": "a645efc97663",
-          "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN,aicode.clients.google.com"
-        },
-        {
-          "id": "d8d495da5399",
-          "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN,aicode.clients6.google.com"
-        },
-        {
-          "id": "f9d1db94c157",
-          "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN-SUFFIX,qwen.com"
-        }
-      ],
+      "added_sample": [],
       "removed_sample": [],
       "source_changed_sample": []
     },
@@ -78,12 +62,28 @@
     {
       "file": "Apple_AI.list",
       "prev_total": 18,
-      "curr_total": 18,
+      "curr_total": 15,
       "added_count": 0,
-      "removed_count": 0,
+      "removed_count": 3,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [],
+      "removed_sample": [
+        {
+          "id": "90301f35c67e",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,mask.icloud.com"
+        },
+        {
+          "id": "c52cde170c7a",
+          "source": "RocM301 Apple-AI",
+          "rule": "DOMAIN,mask-api.icloud.com"
+        },
+        {
+          "id": "fac6e094ccd4",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,mask-h2.icloud.com"
+        }
+      ],
       "source_changed_sample": []
     },
     {
@@ -121,30 +121,13 @@
     },
     {
       "file": "China.list",
-      "prev_total": 112724,
+      "prev_total": 112725,
       "curr_total": 112725,
-      "added_count": 2,
-      "removed_count": 1,
+      "added_count": 0,
+      "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [
-        {
-          "id": "3322eb676e80",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,theatomdata.com"
-        },
-        {
-          "id": "3f45e232ad9f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,z8api.com"
-        }
-      ],
-      "removed_sample": [
-        {
-          "id": "7a2c109e653a",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,betaints.com"
-        }
-      ],
+      "added_sample": [],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {

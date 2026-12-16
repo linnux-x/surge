@@ -22,8 +22,15 @@ DOMAIN-SUFFIX,apple-relay.apple.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com
 DOMAIN-SUFFIX,cp4.cloudflare.com
+
+# iCloud Private Relay 由 Apple.list 接管，保留独立的私有云计算与智能扩展端点。
+# https://support.apple.com/en-us/101555
+DOMAIN,mask-h2.icloud.com
 DOMAIN-SUFFIX,mask-h2.icloud.com
+DOMAIN,mask.icloud.com
 DOMAIN-SUFFIX,mask.icloud.com
+DOMAIN,mask-api.icloud.com
+DOMAIN-SUFFIX,mask-api.icloud.com
 
 # 停用的 Private Relay 别名，当前 mask-api.icloud.com 使用 fe2。
 DOMAIN,mask-api.fe.apple-dns.net

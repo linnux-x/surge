@@ -1,12 +1,12 @@
 # NAME: Apple_AI
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-08 21:13:51 +0800
+# UPDATED: 2026-12-16 15:48:11 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 18
+# TOTAL: 15
 
 # ======= Manual Rules ========
-# Apple Intelligence / Siri / Private Relay 等 Apple AI 相关域名
+# Apple Intelligence、Siri、搜索及相关中继
 # 上游来源：RocM301 Apple-AI
 # 策略：Apple_AI（默认 Proxy，支持地区选择）
 #
@@ -28,12 +28,9 @@ DOMAIN,apple-relay.apple.com
 DOMAIN,apple-relay.cloudflare.com
 DOMAIN,apple-relay.fastly-edge.com
 DOMAIN,cp4.cloudflare.com
-DOMAIN,mask-h2.icloud.com
-DOMAIN,mask.icloud.com
 
 # ======= RocM301 Apple-AI ========
 DOMAIN,guzzoni.apple.com
-DOMAIN,mask-api.icloud.com
 DOMAIN,mask.apple-dns.net
 DOMAIN-SUFFIX,smoot.apple.com
 DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net

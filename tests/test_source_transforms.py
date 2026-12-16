@@ -82,6 +82,17 @@ class SourceTransformTests(unittest.TestCase):
         ]
         self.assertEqual(filter_candidates(candidates + ai_specific, exclude), ai_specific)
 
+    def test_apple_ai_excludes_private_relay_but_keeps_intelligence_relays(self):
+        exclude = Path(__file__).resolve().parents[1] / 'Rule/Manual/Apple_AI.exclude.txt'
+        upstream = [f'{kind},{host}{option}'
+                    for host in ('mask.icloud.com', 'mask-h2.icloud.com', 'mask-api.icloud.com')
+                    for kind in ('DOMAIN', 'DOMAIN-SUFFIX')
+                    for option in ('', ',extended-matching')]
+        keep = ['DOMAIN,apple-relay.apple.com', 'DOMAIN,apple-relay.cloudflare.com',
+                'DOMAIN,apple-relay.fastly-edge.com', 'DOMAIN,cp4.cloudflare.com',
+                'DOMAIN,mask-api.fe2.apple-dns.net', 'DOMAIN,guzzoni.apple.com']
+        self.assertEqual(filter_candidates(upstream + keep, exclude), keep)
+
     def test_grammarly_upstream_cannot_capture_existing_cdn_route(self):
         exclude = Path(__file__).resolve().parents[1] / 'Rule/Manual/AI.exclude.txt'
         # 上游曾用整个根后缀抢占 CDN；同时覆盖精确类型和选项变体。
