@@ -57,23 +57,23 @@ identrust.com,Global.list,Global,共享证书服务不属于 AI
 1.1.1.1,FINAL,Global,Cloudflare 公共 DNS 不属于 AI 且不得被 AS13335 截获
 193.46.211.1,FINAL,Global,Vultr 共享主机地址不属于 AI 且不得被 AS20473 截获
 api.openai.com,AI.list,AI,OpenAI API
-claude.ai,Claude.list,Claude,Claude AI
-api.anthropic.com,Claude.list,Claude,Claude API
-claude.com,Claude.list,Claude,Claude service domain
-claude.app,Claude.list,Claude,Claude Desktop service domain
-probe.livepreview.claude.app,Claude.list,Claude,Claude Desktop live preview subdomain
-clau.de,Claude.list,Claude,Claude short domain
-claudeusercontent.com,Claude.list,Claude,Claude user content
-api.claudemcpclient.com,Claude.list,Claude,Claude MCP client service
-api.claudemcpcontent.com,Claude.list,Claude,Claude MCP content service
+claude.ai,AI.list,AI,Claude AI
+api.anthropic.com,AI.list,AI,Claude API
+claude.com,AI.list,AI,Claude service domain
+claude.app,AI.list,AI,Claude Desktop service domain
+probe.livepreview.claude.app,AI.list,AI,Claude Desktop live preview subdomain
+clau.de,AI.list,AI,Claude short domain
+claudeusercontent.com,AI.list,AI,Claude user content
+api.claudemcpclient.com,AI.list,AI,Claude MCP client service
+api.claudemcpcontent.com,AI.list,AI,Claude MCP content service
 modelcontextprotocol.io,AI.list,AI,跨厂商 MCP 规范和注册表
 cdn.growthbook.io,FINAL,Global,共享主机和未证实的云地址走兜底
-anthropic.auth0.com,Claude.list,Claude,Claude authentication tenant
-anthropic.com.cdn.cloudflare.net,Claude.list,Claude,Claude website CDN alias
-servd-anthropic-website.b-cdn.net,Claude.list,Claude,Claude website CDN
-anthropic-com.ghost.io,Claude.list,Claude,Anthropic Ghost publication host
-downloads.claude.ai,Claude.list,Claude,Claude 安装包下载
-releases.claude.com,Claude.list,Claude,Claude 客户端更新
+anthropic.auth0.com,AI.list,AI,Claude authentication tenant
+anthropic.com.cdn.cloudflare.net,AI.list,AI,Claude website CDN alias
+servd-anthropic-website.b-cdn.net,AI.list,AI,Claude website CDN
+anthropic-com.ghost.io,AI.list,AI,Anthropic Ghost publication host
+downloads.claude.ai,AI.list,AI,Claude 安装包下载
+releases.claude.com,AI.list,AI,Claude 客户端更新
 api.statsig.com,FINAL,Global,共享主机和未证实的云地址走兜底
 events.statsigapi.net,FINAL,Global,共享主机和未证实的云地址走兜底
 livekit.cloud,Global,Global,LiveKit parent suffix is shared infrastructure and should not be AI
@@ -550,14 +550,14 @@ store.epicgames.com,Game.list,Game,Epic 商店的官方域名
 not-epicgames.example,FINAL,Global,无关域名不能命中 Epic 关键词
 youtube-nocookie.com,YouTube.list,YouTube,YouTube 隐私增强嵌入域
 unrelated-youtube.example,FINAL,Global,无关域名不能命中 YouTube 关键词
-claude.site,Claude.list,Claude,Anthropic 公共入口
-claude.new,Claude.list,Claude,Anthropic 公共入口
-www.claude.new,Claude.list,Claude,Claude 新会话跳转入口
-claude.dev,Claude.list,Claude,Anthropic 公共入口
-www.claude.dev,Claude.list,Claude,Anthropic 公共入口
-claudeacademy.com,Claude.list,Claude,Claude Academy 跳转入口
-www.claudeacademy.com,Claude.list,Claude,Claude Academy WWW 跳转入口
-claude.md,Claude.list,Claude,Claude Code 官方文档短链
+claude.site,AI.list,AI,Anthropic 公共入口
+claude.new,AI.list,AI,Anthropic 公共入口
+www.claude.new,AI.list,AI,Claude 新会话跳转入口
+claude.dev,AI.list,AI,Anthropic 公共入口
+www.claude.dev,AI.list,AI,Anthropic 公共入口
+claudeacademy.com,AI.list,AI,Claude Academy 跳转入口
+www.claudeacademy.com,AI.list,AI,Claude Academy WWW 跳转入口
+claude.md,AI.list,AI,Claude Code 官方文档短链
 registry.modelcontextprotocol.io,AI.list,AI,跨厂商 MCP 规范和注册表
 accounts.spacexsi.com,AI.list,AI,Cursor 登录和运行环境
 auth.grokusercontent.com,AI.list,AI,Cursor 登录和运行环境
@@ -1630,21 +1630,21 @@ fbidb.io,Global.list,Global,Meta 开源文档 idb 排除出 SocialMedia 回流 G
 209.237.192.1,FINAL,Global,未在 BGP 广播的 Twitter 地址段排除出 SocialMedia
 acebooik.com,FINAL,Global,MarkMonitor 品牌保护拼写变体排除出 SocialMedia 与 Global
 broadbandreports.com,FINAL,Global,已失效 SERVFAIL 论坛域从 SocialMedia 与 Global 清理
-sub.claude.site,Claude.list,Claude,Claude.txt 根域后缀覆盖子域
-sub.claude.new,Claude.list,Claude,Claude.txt 根域后缀覆盖子域
-sub.claude.dev,Claude.list,Claude,Claude.txt 根域后缀覆盖子域
-sub.claudeacademy.com,Claude.list,Claude,Claude.txt 根域后缀覆盖子域
-claudepages.dev,Claude.list,Claude,Anthropic AS399358 Pages 域归入 Claude 组
-claudestudio.com,Claude.list,Claude,Anthropic AS399358 Studio 域归入 Claude 组
-ant.dev,Claude.list,Claude,Anthropic 官方 NS 域归入 Claude 组
-antspace.dev,Claude.list,Claude,Anthropic AS399358 认证域归入 Claude 组
-anthropic.team,Claude.list,Claude,Anthropic 官方 NS 域归入 Claude 组
-chatbotclaude.com,Claude.list,Claude,Anthropic 官方 NS 域归入 Claude 组
-sillylittleguy.org,Claude.list,Claude,Anthropic AS399358 跳转 claude.ai 域归入 Claude 组
-muthos.com,Claude.list,Claude,Anthropic AS399358 Mythos 域归入 Claude 组
-lcicat.org,Claude.list,Claude,Anthropic AS399358 关联域归入 Claude 组
-lcicollections.org,Claude.list,Claude,Anthropic AS399358 关联域归入 Claude 组
-mcpservertest.online,Claude.list,Claude,Anthropic AS399358 MCP 测试域归入 Claude 组
+sub.claude.site,AI.list,AI,Claude.txt 根域后缀覆盖子域
+sub.claude.new,AI.list,AI,Claude.txt 根域后缀覆盖子域
+sub.claude.dev,AI.list,AI,Claude.txt 根域后缀覆盖子域
+sub.claudeacademy.com,AI.list,AI,Claude.txt 根域后缀覆盖子域
+claudepages.dev,AI.list,AI,Anthropic AS399358 Pages 域归入 AI 组
+claudestudio.com,AI.list,AI,Anthropic AS399358 Studio 域归入 AI 组
+ant.dev,AI.list,AI,Anthropic 官方 NS 域归入 AI 组
+antspace.dev,AI.list,AI,Anthropic AS399358 认证域归入 AI 组
+anthropic.team,AI.list,AI,Anthropic 官方 NS 域归入 AI 组
+chatbotclaude.com,AI.list,AI,Anthropic 官方 NS 域归入 AI 组
+sillylittleguy.org,AI.list,AI,Anthropic AS399358 跳转 claude.ai 域归入 AI 组
+muthos.com,AI.list,AI,Anthropic AS399358 Mythos 域归入 AI 组
+lcicat.org,AI.list,AI,Anthropic AS399358 关联域归入 AI 组
+lcicollections.org,AI.list,AI,Anthropic AS399358 关联域归入 AI 组
+mcpservertest.online,AI.list,AI,Anthropic AS399358 MCP 测试域归入 AI 组
 mask-t.apple-dns.net,Apple.list,Apple,SERVFAIL 失效别名排除出 Apple_AI 后沿用 Apple.list apple-dns.net（父委托 t.apple-dns.net NXDOMAIN）
 oystermercury.top,FINAL,Global,个人 ComfyUI PyPI 镜像域排除出 AI
 edgeservices.bing.com,Microsoft.list,Microsoft,Edge 侧边栏通用服务排除出 AI 回流 Microsoft

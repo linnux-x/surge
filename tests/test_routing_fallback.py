@@ -87,8 +87,8 @@ class FallbackOrderTests(unittest.TestCase):
         self.assertEqual(("Speedtest_China.list", "DIRECT"), parsed[2])
         self.assertEqual(("Apple_AI.list", "Apple_AI"), parsed[4])
         self.assertEqual(("AppleMedia.list", "GlobalMedia"), parsed[5])
-        self.assertEqual(("Claude.list", "Claude"), parsed[12])
-        self.assertEqual(("AI.list", "AI"), parsed[13])
+        self.assertEqual(("AI.list", "AI"), parsed[12])
+        self.assertFalse(any(entry[1] in {"Gemini", "Claude"} for entry in parsed))
 
     def test_apns_aliases_and_device_ports(self):
         module = load_routing_module()

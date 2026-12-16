@@ -3,13 +3,14 @@
   "rule_files": [
     {
       "file": "AI.list",
-      "rules": 423,
+      "rules": 424,
       "types": {
         "DOMAIN": 93,
         "DOMAIN-SUFFIX": 322,
-        "DOMAIN-WILDCARD": 8
+        "DOMAIN-WILDCARD": 8,
+        "IP-ASN": 1
       },
-      "sha256": "d760e6edc05f89242932c17d86f362c7ed94c3b224775790934aef3d925724eb"
+      "sha256": "5cf7fbde0ba478ca415877cf389b08bdc5a5777dd9d86071bcb99607d2c7a683"
     },
     {
       "file": "AI_Voice_IP.list",
@@ -355,21 +356,21 @@
       "sha256": "52f4ef6d5f028aedd73f9ea72b651344e00fcef9a2708c61c0ecad3df9a1ca6b"
     }
   ],
-  "total_rules": 149897,
+  "total_rules": 149898,
   "rule_types": {
     "AND": 10,
     "DOMAIN": 970,
     "DOMAIN-KEYWORD": 1,
     "DOMAIN-SUFFIX": 142362,
     "DOMAIN-WILDCARD": 20,
-    "IP-ASN": 4,
+    "IP-ASN": 5,
     "IP-CIDR": 5210,
     "IP-CIDR6": 1318,
     "URL-REGEX": 2
   },
   "source_attribution": {
     "Loyalsoldier China CIDR": 5431,
-    "Manual Rules": 999,
+    "Manual Rules": 1000,
     "OpenAI ChatGPT Voice": 853,
     "Rabbit-Spec AIGC": 226,
     "Rabbit-Spec China": 2693,
@@ -411,7 +412,7 @@
   },
   "manifest_files": 36,
   "manifests_sha256": {
-    "AI.manifest": "b520978b664b3722e4b1ed5aa772ef8dbdb98e86bb24934ba9c8b9790c0dc55f",
+    "AI.manifest": "327d5099bc2e8e769c9cced74a7234c0532341bc4cd55767f0859b351936d655",
     "AI_Voice_IP.manifest": "9d1bfe041c8940b21f645ee27c2108e0625dad9265fb455ed71b4fa153e9c30f",
     "AdBlock.manifest": "c7bedbd5e84159b346bc079d882aec3b25d0c9f9d4fd5923a4046d6e47ab065d",
     "Apple.manifest": "b1c855005a119bc6a7756017f3939cd00e81da3ddc159c105052bf6797de44c7",
@@ -448,11 +449,11 @@
     "WeChat.manifest": "b7e97fd9d42f2d3c1bb1080265730297af419f4980440f3f3b6cfa6ef5829e12",
     "YouTube.manifest": "92bda9e688d5080c5975276dcdf8576e828ce4cdf9bca08eeac9b279fd4fb720"
   },
-  "sources_sha256": "da0e4d945b7fa08c7bf90dbf8ef8c23506b433a70971db482229f8cc630125cc",
-  "override_manifest_sha256": "5df6520866d3fccdef440bc72f9b2d8df2094e2715709f5665393b3b810d9192",
+  "sources_sha256": "668ef7f0c5d80df566496349c8dd3d930c4506260658f471e9f421bced823b41",
+  "override_manifest_sha256": "9f1580ab7a6d0d1847678b103bf0f3a7e8609be114572f8a58d793050886e700",
   "diff_summary": {
     "total_added": 1,
-    "total_removed": 9,
+    "total_removed": 0,
     "total_source_changed": 0
   }
 }

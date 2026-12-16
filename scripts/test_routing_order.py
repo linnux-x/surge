@@ -39,7 +39,6 @@ FALLBACK_ORDER: list[tuple[str, str]] = [
     ("Apple.list", "Apple"),
     ("Microsoft_CDN.list", "DIRECT"),
     ("Download.list", "Download"),
-    ("Claude.list", "Claude"),
     ("AI.list", "AI"),
     ("AI_Voice_IP.list", "AI", "UDP", 3478),
     ("Game.list", "Game"),

@@ -50,7 +50,7 @@
     "Claude.txt": {
       "action": "include",
       "reason": "Claude / Anthropic 专属服务与客户端下载更新",
-      "destination": "Claude.list → Claude"
+      "destination": "Claude.list（独立订阅兼容）"
     },
     "AppleMedia.txt": {
       "action": "include",
@@ -1712,7 +1712,7 @@
       "source_file": "AI.txt",
       "rule": "DOMAIN-SUFFIX,claude.app",
       "reason": "独立订阅 AI 时兼容 Claude 入口",
-      "destination": "Claude.list → Claude 或单订阅 AI.list → AI",
+      "destination": "AI.list → AI",
       "route_tests": [
         "claude.app"
       ]
@@ -1721,7 +1721,7 @@
       "source_file": "AI.txt",
       "rule": "DOMAIN,claude.site",
       "reason": "独立订阅 AI 时兼容 Claude 入口",
-      "destination": "Claude.list → Claude 或单订阅 AI.list → AI",
+      "destination": "AI.list → AI",
       "route_tests": [
         "claude.site"
       ]
@@ -1730,7 +1730,7 @@
       "source_file": "AI.txt",
       "rule": "DOMAIN,claude.new",
       "reason": "独立订阅 AI 时兼容 Claude 入口",
-      "destination": "Claude.list → Claude 或单订阅 AI.list → AI",
+      "destination": "AI.list → AI",
       "route_tests": [
         "claude.new"
       ]
@@ -1739,7 +1739,7 @@
       "source_file": "AI.txt",
       "rule": "DOMAIN,claude.dev",
       "reason": "独立订阅 AI 时兼容 Claude 入口",
-      "destination": "Claude.list → Claude 或单订阅 AI.list → AI",
+      "destination": "AI.list → AI",
       "route_tests": [
         "claude.dev"
       ]
@@ -1748,7 +1748,7 @@
       "source_file": "AI.txt",
       "rule": "DOMAIN,www.claude.dev",
       "reason": "独立订阅 AI 时兼容 Claude 入口",
-      "destination": "Claude.list → Claude 或单订阅 AI.list → AI",
+      "destination": "AI.list → AI",
       "route_tests": [
         "www.claude.dev"
       ]
@@ -1964,7 +1964,7 @@
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,claude.site",
       "reason": "使用供应商官方根域后缀覆盖 Anthropic 入口及子域",
-      "destination": "Claude.list → Claude",
+      "destination": "AI.list → AI",
       "route_tests": [
         "claude.site",
         "sub.claude.site"
@@ -1974,7 +1974,7 @@
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,claude.new",
       "reason": "使用供应商官方根域后缀覆盖 Claude 新会话及子域",
-      "destination": "Claude.list → Claude",
+      "destination": "AI.list → AI",
       "route_tests": [
         "claude.new",
         "www.claude.new",
@@ -1985,7 +1985,7 @@
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,claude.dev",
       "reason": "使用供应商官方根域后缀覆盖 Anthropic 开发者入口及子域",
-      "destination": "Claude.list → Claude",
+      "destination": "AI.list → AI",
       "route_tests": [
         "claude.dev",
         "www.claude.dev",
@@ -3782,7 +3782,7 @@
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,anthropic.com",
       "reason": "Anthropic 服务从通用 AI 组拆分为可独立选择节点的 Claude 组",
-      "destination": "Claude.list → Claude",
+      "destination": "AI.list → AI",
       "route_tests": [
         "api.anthropic.com"
       ]
@@ -3791,7 +3791,7 @@
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,claude.ai",
       "reason": "Claude 网页与客户端服务从通用 AI 组拆分",
-      "destination": "Claude.list → Claude",
+      "destination": "AI.list → AI",
       "route_tests": [
         "claude.ai"
       ]
@@ -3800,7 +3800,7 @@
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,claude.com",
       "reason": "Claude 服务与发布域名从通用 AI 或 Download 组拆分",
-      "destination": "Claude.list → Claude",
+      "destination": "AI.list → AI",
       "route_tests": [
         "claude.com"
       ]
@@ -3809,7 +3809,7 @@
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,claude.app",
       "reason": "Claude Desktop 官方域名及动态实时预览子域从 Global 归入 Claude 策略",
-      "destination": "Claude.list → Claude",
+      "destination": "AI.list → AI",
       "route_tests": [
         "claude.app",
         "probe.livepreview.claude.app"
@@ -3819,7 +3819,7 @@
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,claudeusercontent.com",
       "reason": "Claude 用户内容域名从通用 AI 组拆分",
-      "destination": "Claude.list → Claude",
+      "destination": "AI.list → AI",
       "route_tests": [
         "claudeusercontent.com"
       ]
@@ -3828,7 +3828,7 @@
       "source_file": "Download.exclude.txt",
       "rule": "DOMAIN,downloads.claude.ai",
       "reason": "安装包经 Download 直连超时，排除后由 Claude 策略接管",
-      "destination": "Claude.list → Claude",
+      "destination": "AI.list → AI",
       "route_tests": [
         "downloads.claude.ai"
       ]
@@ -3837,7 +3837,7 @@
       "source_file": "Download.exclude.txt",
       "rule": "DOMAIN,releases.claude.com",
       "reason": "客户端更新与安装包下载使用同一 Claude 策略",
-      "destination": "Claude.list → Claude",
+      "destination": "AI.list → AI",
       "route_tests": [
         "releases.claude.com"
       ]
@@ -5953,7 +5953,7 @@
       "source_file": "AI.txt",
       "rule": "DOMAIN,www.claude.new",
       "reason": "跳转到 Claude 新会话，兼容独立订阅 AI",
-      "destination": "Claude.list → Claude 或单订阅 AI.list → AI",
+      "destination": "AI.list → AI",
       "route_tests": [
         "www.claude.new"
       ]
@@ -5962,7 +5962,7 @@
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,claudeacademy.com",
       "reason": "使用供应商官方根域后缀覆盖 Anthropic 官方学院及子域",
-      "destination": "Claude.list → Claude",
+      "destination": "AI.list → AI",
       "route_tests": [
         "claudeacademy.com",
         "www.claudeacademy.com",
@@ -5973,7 +5973,7 @@
       "source_file": "AI.txt",
       "rule": "DOMAIN,claudeacademy.com",
       "reason": "跳转到 Anthropic 官方学院，兼容独立订阅 AI",
-      "destination": "Claude.list → Claude 或单订阅 AI.list → AI",
+      "destination": "AI.list → AI",
       "route_tests": [
         "claudeacademy.com"
       ]
@@ -5982,7 +5982,7 @@
       "source_file": "AI.txt",
       "rule": "DOMAIN,www.claudeacademy.com",
       "reason": "跳转到 Anthropic 官方学院，兼容独立订阅 AI",
-      "destination": "Claude.list → Claude 或单订阅 AI.list → AI",
+      "destination": "AI.list → AI",
       "route_tests": [
         "www.claudeacademy.com"
       ]
@@ -5991,7 +5991,7 @@
       "source_file": "Claude.txt",
       "rule": "DOMAIN,claude.md",
       "reason": "跳转到 Claude Code 官方记忆文档",
-      "destination": "Claude.list → Claude",
+      "destination": "AI.list → AI",
       "route_tests": [
         "claude.md"
       ]
@@ -6000,7 +6000,7 @@
       "source_file": "AI.txt",
       "rule": "DOMAIN,claude.md",
       "reason": "跳转到 Claude Code 官方记忆文档，兼容独立订阅 AI",
-      "destination": "Claude.list → Claude 或单订阅 AI.list → AI",
+      "destination": "AI.list → AI",
       "route_tests": [
         "claude.md"
       ]
@@ -13973,8 +13973,8 @@
     {
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,claudepages.dev",
-      "reason": "Anthropic 官方 Pages 服务托管于 AS399358，统一归入 Claude 组",
-      "destination": "Claude.list → Claude",
+      "reason": "Anthropic 官方 Pages 服务托管于 AS399358，统一归入 AI 组",
+      "destination": "AI.list → AI",
       "route_tests": [
         "claudepages.dev"
       ]
@@ -13982,8 +13982,8 @@
     {
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,claudestudio.com",
-      "reason": "Anthropic 官方 Studio 域托管于 AS399358，统一归入 Claude 组",
-      "destination": "Claude.list → Claude",
+      "reason": "Anthropic 官方 Studio 域托管于 AS399358，统一归入 AI 组",
+      "destination": "AI.list → AI",
       "route_tests": [
         "claudestudio.com"
       ]
@@ -13991,8 +13991,8 @@
     {
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,ant.dev",
-      "reason": "Anthropic 官方 Cloudflare NS 域统一归入 Claude 组",
-      "destination": "Claude.list → Claude",
+      "reason": "Anthropic 官方 Cloudflare NS 域统一归入 AI 组",
+      "destination": "AI.list → AI",
       "route_tests": [
         "ant.dev"
       ]
@@ -14000,8 +14000,8 @@
     {
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,antspace.dev",
-      "reason": "Anthropic 官方内部与认证域托管于 AS399358，统一归入 Claude 组",
-      "destination": "Claude.list → Claude",
+      "reason": "Anthropic 官方内部与认证域托管于 AS399358，统一归入 AI 组",
+      "destination": "AI.list → AI",
       "route_tests": [
         "antspace.dev"
       ]
@@ -14009,8 +14009,8 @@
     {
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,anthropic.team",
-      "reason": "Anthropic 官方 Cloudflare NS 域统一归入 Claude 组",
-      "destination": "Claude.list → Claude",
+      "reason": "Anthropic 官方 Cloudflare NS 域统一归入 AI 组",
+      "destination": "AI.list → AI",
       "route_tests": [
         "anthropic.team"
       ]
@@ -14018,8 +14018,8 @@
     {
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,chatbotclaude.com",
-      "reason": "Anthropic 官方 Cloudflare NS 域统一归入 Claude 组",
-      "destination": "Claude.list → Claude",
+      "reason": "Anthropic 官方 Cloudflare NS 域统一归入 AI 组",
+      "destination": "AI.list → AI",
       "route_tests": [
         "chatbotclaude.com"
       ]
@@ -14027,8 +14027,8 @@
     {
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,sillylittleguy.org",
-      "reason": "Anthropic 官方跳转 claude.ai 彩蛋域名托管于 AS399358，统一归入 Claude 组",
-      "destination": "Claude.list → Claude",
+      "reason": "Anthropic 官方跳转 claude.ai 彩蛋域名托管于 AS399358，统一归入 AI 组",
+      "destination": "AI.list → AI",
       "route_tests": [
         "sillylittleguy.org"
       ]
@@ -14036,8 +14036,8 @@
     {
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,muthos.com",
-      "reason": "Anthropic Mythos 相关域托管于 AS399358，统一归入 Claude 组",
-      "destination": "Claude.list → Claude",
+      "reason": "Anthropic Mythos 相关域托管于 AS399358，统一归入 AI 组",
+      "destination": "AI.list → AI",
       "route_tests": [
         "muthos.com"
       ]
@@ -14045,8 +14045,8 @@
     {
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,lcicat.org",
-      "reason": "Anthropic AS399358 关联端点统一归入 Claude 组",
-      "destination": "Claude.list → Claude",
+      "reason": "Anthropic AS399358 关联端点统一归入 AI 组",
+      "destination": "AI.list → AI",
       "route_tests": [
         "lcicat.org"
       ]
@@ -14054,8 +14054,8 @@
     {
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,lcicollections.org",
-      "reason": "Anthropic AS399358 关联端点统一归入 Claude 组",
-      "destination": "Claude.list → Claude",
+      "reason": "Anthropic AS399358 关联端点统一归入 AI 组",
+      "destination": "AI.list → AI",
       "route_tests": [
         "lcicollections.org"
       ]
@@ -14063,8 +14063,8 @@
     {
       "source_file": "Claude.txt",
       "rule": "DOMAIN-SUFFIX,mcpservertest.online",
-      "reason": "Anthropic AS399358 MCP 测试端点统一归入 Claude 组",
-      "destination": "Claude.list → Claude",
+      "reason": "Anthropic AS399358 MCP 测试端点统一归入 AI 组",
+      "destination": "AI.list → AI",
       "route_tests": [
         "mcpservertest.online"
       ]
@@ -32712,10 +32712,10 @@
       ]
     },
     {
-      "source_file": "AI.exclude.txt",
+      "source_file": "AI.txt",
       "rule": "IP-ASN,399358,no-resolve",
       "reason": "Anthropic AS399358 与 Claude 服务域名使用同一策略，不为匹配 ASN 触发解析",
-      "destination": "Claude.list → Claude",
+      "destination": "AI.list → AI",
       "route_tests": [
         "api.anthropic.com",
         "claude.ai"
@@ -32725,7 +32725,7 @@
       "source_file": "Claude.txt",
       "rule": "IP-ASN,399358,no-resolve",
       "reason": "Anthropic AS399358 与 Claude 服务域名使用同一策略，不为匹配 ASN 触发解析",
-      "destination": "Claude.list → Claude",
+      "destination": "AI.list → AI",
       "route_tests": [
         "api.anthropic.com",
         "claude.ai"
