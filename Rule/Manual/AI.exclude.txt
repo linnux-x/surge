@@ -66,7 +66,8 @@ DOMAIN-SUFFIX,forwarder.workos.com
 DOMAIN-SUFFIX,setup.workos.com
 DOMAIN-SUFFIX,images.workoscdn.com
 DOMAIN-SUFFIX,workos.imgix.net
-# Cloudflare and Vultr host unrelated services. Anthropic's own AS399358 remains AI.
+# Cloudflare and Vultr host unrelated services. AS399358 belongs to Claude.list.
+IP-ASN,399358,no-resolve
 IP-ASN,13335,no-resolve
 IP-ASN,20473,no-resolve
 # Apple assigns these to Siri, PCC, or general Apple services. Exclude both

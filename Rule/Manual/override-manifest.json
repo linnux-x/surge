@@ -32710,6 +32710,26 @@
         "orbstack.dev",
         "api-updates.orbstack.dev"
       ]
+    },
+    {
+      "source_file": "AI.exclude.txt",
+      "rule": "IP-ASN,399358,no-resolve",
+      "reason": "Anthropic AS399358 与 Claude 服务域名使用同一策略，不为匹配 ASN 触发解析",
+      "destination": "Claude.list → Claude",
+      "route_tests": [
+        "api.anthropic.com",
+        "claude.ai"
+      ]
+    },
+    {
+      "source_file": "Claude.txt",
+      "rule": "IP-ASN,399358,no-resolve",
+      "reason": "Anthropic AS399358 与 Claude 服务域名使用同一策略，不为匹配 ASN 触发解析",
+      "destination": "Claude.list → Claude",
+      "route_tests": [
+        "api.anthropic.com",
+        "claude.ai"
+      ]
     }
   ]
 }

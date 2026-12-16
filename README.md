@@ -51,7 +51,7 @@ https://raw.githubusercontent.com/linnux-x/surge/main/Conf/Linnux.conf
 | 规则文件 | 上游来源 | 说明 |
 |---------|---------|------|
 | 🚫 AdBlock.list | 手工维护 | 实测到的纯广告投放域名小名单；`REJECT,pre-matching`，不收录归因、风控、跳转、崩溃上报 |
-| 🤖 Claude.list | 手工维护 | Claude / Anthropic 服务以及客户端下载与更新 |
+| 🤖 Claude.list | 手工维护 | Claude / Anthropic 服务、AS399358 及客户端下载与更新 |
 | 📱 AI.list | 2 源 | 海外 AI 服务与模型 API；排除国内产品与国内区域端点 |
 | 🎙️ AI_Voice_IP.list | 1 源 | OpenAI ChatGPT Voice UDP 3478 专用纯 IP 段，配合 `AND+RULE-SET` 短路匹配 |
 | 🍎 Apple.list | 手工维护 | Apple 核心服务域名与自有 IP 段（精简版，剔除千余条长尾商标保护域） |
