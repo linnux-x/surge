@@ -1,17 +1,38 @@
 {
-  "generated_at": "2026-12-13T05:00:09.464379",
-  "total_added": 13,
-  "total_removed": 3,
+  "generated_at": "2026-12-14T09:40:44.974876",
+  "total_added": 4,
+  "total_removed": 0,
   "total_source_changed": 0,
   "diffs": [
     {
       "file": "AI.list",
       "prev_total": 417,
-      "curr_total": 417,
-      "added_count": 0,
+      "curr_total": 421,
+      "added_count": 4,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [],
+      "added_sample": [
+        {
+          "id": "487cbe615c97",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com"
+        },
+        {
+          "id": "61e542582d51",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,antigravity.static.usercontent.goog"
+        },
+        {
+          "id": "ada4635f9392",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,alkalicore-pa.clients.google.com"
+        },
+        {
+          "id": "b14ae3b9b9fb",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,alkalimakersuite-pa.clients.google.com"
+        }
+      ],
       "removed_sample": [],
       "source_changed_sample": []
     },
@@ -105,28 +126,12 @@
     },
     {
       "file": "China.list",
-      "prev_total": 112721,
+      "prev_total": 112724,
       "curr_total": 112724,
-      "added_count": 3,
+      "added_count": 0,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [
-        {
-          "id": "6dd2010efda1",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,blueyeeeee.xyz"
-        },
-        {
-          "id": "9d65e4b7745f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,bjybzjx.com"
-        },
-        {
-          "id": "f16ad250211b",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,sztbkj.com"
-        }
-      ],
+      "added_sample": [],
       "removed_sample": [],
       "source_changed_sample": []
     },
@@ -143,80 +148,13 @@
     },
     {
       "file": "China_IP.list",
-      "prev_total": 5424,
+      "prev_total": 5431,
       "curr_total": 5431,
-      "added_count": 10,
-      "removed_count": 3,
+      "added_count": 0,
+      "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [
-        {
-          "id": "00d3ac743775",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,240a:a027:2::/47"
-        },
-        {
-          "id": "204c03ef4f19",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,240a:a027:1::/48"
-        },
-        {
-          "id": "348fc5936585",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,112.73.118.0/24"
-        },
-        {
-          "id": "3d64689819cf",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,240a:a026::/32"
-        },
-        {
-          "id": "45070fa9add2",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,203.107.70.0/23"
-        },
-        {
-          "id": "4752af27b192",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,240a:a027:190::/48"
-        },
-        {
-          "id": "aefa5e2b13aa",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.79.229.0/24"
-        },
-        {
-          "id": "e050bb458615",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.220.156.0/23"
-        },
-        {
-          "id": "e4d5e43b39b9",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,240a:a024::/31"
-        },
-        {
-          "id": "fa61284a28f6",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,240a:a020::/30"
-        }
-      ],
-      "removed_sample": [
-        {
-          "id": "5cdd7eaca1d0",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.79.228.0/23"
-        },
-        {
-          "id": "91f2e4638c6e",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,203.107.70.0/24"
-        },
-        {
-          "id": "eea2d1403e1c",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,240a:a020::/29"
-        }
-      ],
+      "added_sample": [],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {

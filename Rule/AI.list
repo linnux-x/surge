@@ -1,9 +1,9 @@
 # NAME: AI
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-08 21:13:51 +0800
+# UPDATED: 2026-12-14 09:40:44 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 417
+# TOTAL: 421
 
 # ======= Manual Rules ========
 
@@ -138,6 +138,10 @@ DOMAIN-SUFFIX,labs.google
 DOMAIN,dreamina.capcut.com
 
 # Google Gemini and Antigravity coverage from Rule/Custom/Gemini.list
+DOMAIN,alkalicore-pa.clients.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,geminicli.com
 DOMAIN,gemini-api-docs-mcp.dev
 DOMAIN,cloudcode-pa.sandbox.googleapis.com
