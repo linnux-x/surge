@@ -1,4 +1,4 @@
-# Apple Intelligence / Siri / Private Relay 等 Apple AI 相关域名
+# Apple Intelligence、Siri、搜索及相关中继
 # 上游来源：RocM301 Apple-AI
 # 策略：Apple_AI（默认 Proxy，支持地区选择）
 #
@@ -20,5 +20,3 @@ DOMAIN,apple-relay.apple.com
 DOMAIN,apple-relay.cloudflare.com
 DOMAIN,apple-relay.fastly-edge.com
 DOMAIN,cp4.cloudflare.com
-DOMAIN,mask-h2.icloud.com
-DOMAIN,mask.icloud.com

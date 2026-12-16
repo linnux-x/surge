@@ -55,7 +55,7 @@ https://raw.githubusercontent.com/linnux-x/surge/main/Conf/Linnux.conf
 | 📱 AI.list | 2 源 | 海外 AI 服务与模型 API；排除国内产品与国内区域端点 |
 | 🎙️ AI_Voice_IP.list | 1 源 | OpenAI ChatGPT Voice UDP 3478 专用纯 IP 段，配合 `AND+RULE-SET` 短路匹配 |
 | 🍎 Apple.list | 手工维护 | Apple 核心服务域名与自有 IP 段（精简版，剔除千余条长尾商标保护域） |
-| 🍎 Apple_AI.list | 1 源 | Apple Intelligence、Siri 与 Private Relay |
+| 🍎 Apple_AI.list | 1 源 | Apple Intelligence、Siri 与相关中继 |
 | 🍎 Apple_CN.list | 2 源 | Apple 中国区 CDN 直连 |
 | 🍎 AppleMedia.list | 手工维护 | Apple TV 播放与 Apple News 专属端点 |
 | 💰 Binance.list | 手工维护 | Binance Global 官网、交易 API、行情和静态资源，可单独启用 |

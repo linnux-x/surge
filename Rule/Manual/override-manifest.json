@@ -2545,19 +2545,9 @@
     },
     {
       "source_file": "Apple_AI.exclude.txt",
-      "rule": "DOMAIN-SUFFIX,mask-h2.icloud.com",
-      "reason": "Apple 公布的是固定主机，子域沿用所属平台策略",
-      "destination": "Apple.list → Apple",
-      "route_tests": [
-        "mask-h2.icloud.com",
-        "probe.mask-h2.icloud.com"
-      ]
-    },
-    {
-      "source_file": "Apple_AI.txt",
       "rule": "DOMAIN,mask-h2.icloud.com",
-      "reason": "精确保留 Apple 官方公布的固定中继主机",
-      "destination": "Apple_AI.list → Apple_AI",
+      "reason": "iCloud 专用代理入口及其子域沿用常规 Apple 分流",
+      "destination": "Apple.list → Apple",
       "route_tests": [
         "mask-h2.icloud.com",
         "probe.mask-h2.icloud.com"
@@ -2565,8 +2555,18 @@
     },
     {
       "source_file": "Apple_AI.exclude.txt",
-      "rule": "DOMAIN-SUFFIX,mask.icloud.com",
-      "reason": "Apple 公布的是固定主机，子域沿用所属平台策略",
+      "rule": "DOMAIN-SUFFIX,mask-h2.icloud.com",
+      "reason": "iCloud 专用代理入口及其子域沿用常规 Apple 分流",
+      "destination": "Apple.list → Apple",
+      "route_tests": [
+        "mask-h2.icloud.com",
+        "probe.mask-h2.icloud.com"
+      ]
+    },
+    {
+      "source_file": "Apple_AI.exclude.txt",
+      "rule": "DOMAIN,mask.icloud.com",
+      "reason": "iCloud 专用代理入口及其子域沿用常规 Apple 分流",
       "destination": "Apple.list → Apple",
       "route_tests": [
         "mask.icloud.com",
@@ -2574,13 +2574,33 @@
       ]
     },
     {
-      "source_file": "Apple_AI.txt",
-      "rule": "DOMAIN,mask.icloud.com",
-      "reason": "精确保留 Apple 官方公布的固定中继主机",
-      "destination": "Apple_AI.list → Apple_AI",
+      "source_file": "Apple_AI.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,mask.icloud.com",
+      "reason": "iCloud 专用代理入口及其子域沿用常规 Apple 分流",
+      "destination": "Apple.list → Apple",
       "route_tests": [
         "mask.icloud.com",
         "probe.mask.icloud.com"
+      ]
+    },
+    {
+      "source_file": "Apple_AI.exclude.txt",
+      "rule": "DOMAIN,mask-api.icloud.com",
+      "reason": "iCloud 专用代理入口及其子域沿用常规 Apple 分流",
+      "destination": "Apple.list → Apple",
+      "route_tests": [
+        "mask-api.icloud.com",
+        "probe.mask-api.icloud.com"
+      ]
+    },
+    {
+      "source_file": "Apple_AI.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,mask-api.icloud.com",
+      "reason": "iCloud 专用代理入口及其子域沿用常规 Apple 分流",
+      "destination": "Apple.list → Apple",
+      "route_tests": [
+        "mask-api.icloud.com",
+        "probe.mask-api.icloud.com"
       ]
     },
     {

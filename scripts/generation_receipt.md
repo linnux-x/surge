@@ -1,19 +1,19 @@
 # Surge 规则生成收据
 
 - 规则文件：36
-- 规则总数：149904
+- 规则总数：149901
 - manifest 文件：36
 
 ## 差异摘要
 
-- 新增：5
-- 删除：1
+- 新增：0
+- 删除：3
 - 来源迁移：0
 
 ## 规则类型
 
 - AND: 10
-- DOMAIN: 976
+- DOMAIN: 973
 - DOMAIN-KEYWORD: 1
 - DOMAIN-SUFFIX: 142361
 - DOMAIN-WILDCARD: 20
@@ -25,11 +25,11 @@
 ## 来源归属
 
 - Loyalsoldier China CIDR: 5431
-- Manual Rules: 1001
+- Manual Rules: 999
 - OpenAI ChatGPT Voice: 853
 - Rabbit-Spec AIGC: 227
 - Rabbit-Spec China: 2693
-- RocM301 Apple-AI: 5
+- RocM301 Apple-AI: 4
 - SukkaW AI: 19
 - SukkaW Apple CDN: 152
 - SukkaW Apple CN: 5
