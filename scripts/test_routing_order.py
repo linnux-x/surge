@@ -33,6 +33,8 @@ FALLBACK_ORDER: list[tuple[str, str]] = [
     ("Speedtest.list", "Speedtest"),
     ("Apple_AI.list", "Apple_AI"),
     ("AppleMedia.list", "GlobalMedia"),
+    ("CONF-INLINE", "Apple", "DOMAIN", "courier-push-apple.com.akadns.net"),
+    ("CONF-INLINE", "Apple", "DOMAIN", "push-apple.com.akadns.net"),
     ("Apple_CN.list", "DIRECT"),
     ("Apple.list", "Apple"),
     ("Microsoft_CDN.list", "DIRECT"),

@@ -1,9 +1,9 @@
 # NAME: GlobalMedia
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-09 12:36:48 +0800
+# UPDATED: 2026-12-16 20:16:15 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 594
+# TOTAL: 592
 
 # ======= Manual Rules ========
 # Keep the FAST.com front end, API and data on the same policy where Netflix.list is disabled.
@@ -31,10 +31,6 @@ DOMAIN-WILDCARD,*-spotify-com.akamaized.net
 DOMAIN-SUFFIX,hamivideo.hinet.net
 DOMAIN-WILDCARD,*-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,abematv.akamaized.net
-
-# Netflix Open Connect when the dedicated set is disabled.
-IP-ASN,2906,no-resolve
-IP-ASN,40027,no-resolve
 
 # Video services under shared Korean portals.
 DOMAIN-SUFFIX,tv.naver.com

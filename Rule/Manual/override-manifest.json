@@ -32766,6 +32766,96 @@
       "route_tests": [
         "tql.li"
       ]
+    },
+    {
+      "source_file": "Apple_CN.exclude.txt",
+      "rule": "DOMAIN,init-p01st.push.apple.com",
+      "reason": "APNs 初始化由独立推送规则统一处理",
+      "destination": "Custom/Apple_Push.list",
+      "route_tests": [
+        "init-p01st.push.apple.com"
+      ]
+    },
+    {
+      "source_file": "Apple_CN.exclude.txt",
+      "rule": "DOMAIN,init-s01st.push.apple.com",
+      "reason": "APNs 初始化由独立推送规则统一处理",
+      "destination": "Custom/Apple_Push.list",
+      "route_tests": [
+        "init-s01st.push.apple.com"
+      ]
+    },
+    {
+      "source_file": "Apple_CN.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,init-p01md-lb.push-apple.com.akadns.net",
+      "reason": "APNs 初始化由独立推送规则统一处理",
+      "destination": "Custom/Apple_Push.list",
+      "route_tests": [
+        "init-p01md-lb.push-apple.com.akadns.net"
+      ]
+    },
+    {
+      "source_file": "Apple_CN.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,init-p01st-lb.push-apple.com.akadns.net",
+      "reason": "APNs 初始化由独立推送规则统一处理",
+      "destination": "Custom/Apple_Push.list",
+      "route_tests": [
+        "init-p01st-lb.push-apple.com.akadns.net"
+      ]
+    },
+    {
+      "source_file": "Apple_CN.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,init-s01st-lb.push-apple.com.akadns.net",
+      "reason": "APNs 初始化由独立推送规则统一处理",
+      "destination": "Custom/Apple_Push.list",
+      "route_tests": [
+        "init-s01st-lb.push-apple.com.akadns.net"
+      ]
+    },
+    {
+      "source_file": "GlobalMedia.exclude.txt",
+      "rule": "IP-ASN,2906,no-resolve",
+      "reason": "Netflix 专用 ASN 仅由 Netflix 维护",
+      "destination": "Netflix.list",
+      "route_tests": [
+        "netflix.com"
+      ]
+    },
+    {
+      "source_file": "GlobalMedia.exclude.txt",
+      "rule": "IP-ASN,40027,no-resolve",
+      "reason": "Netflix 专用 ASN 仅由 Netflix 维护",
+      "destination": "Netflix.list",
+      "route_tests": [
+        "netflix.com"
+      ]
+    },
+    {
+      "source_file": "Download.txt",
+      "rule": "DOMAIN,edgedl.me.gvt1.com",
+      "reason": "无路径时按专用下载主机分流",
+      "destination": "Download.list",
+      "route_tests": [
+        "edgedl.me.gvt1.com"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN,courier-push-apple.com.akadns.net",
+      "reason": "防止 APNs 调度别名回流 Global",
+      "destination": "Custom/Apple_Push.list",
+      "route_tests": [
+        "courier-push-apple.com.akadns.net"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN,push-apple.com.akadns.net",
+      "reason": "防止 APNs 调度别名回流 Global",
+      "destination": "Custom/Apple_Push.list",
+      "route_tests": [
+        "push-apple.com.akadns.net"
+      ]
     }
   ]
 }

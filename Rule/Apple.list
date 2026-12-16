@@ -1,14 +1,12 @@
 # NAME: Apple
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-08 16:46:37 +0800
+# UPDATED: 2026-12-16 20:16:15 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 38
+# TOTAL: 36
 
 # ======= Manual Rules ========
 DOMAIN,configuration-lb.ls-apple.com.akadns.net
-DOMAIN,courier-push-apple.com.akadns.net
-DOMAIN,push-apple.com.akadns.net
 
 # Apple Mail CNAME family; do not include the shared akadns.net parent.
 # https://support.apple.com/en-us/102525; mail.me.com CNAME family verified through public DNS on 2026-10-01.

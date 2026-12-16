@@ -9,3 +9,10 @@ DOMAIN-SUFFIX,seed.siri.apple.com
 DOMAIN-SUFFIX,seed-sequoia.siri.apple.com
 DOMAIN-SUFFIX,seed-swallow.siri.apple.com
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+
+# APNs initialization belongs to Custom/Apple_Push.list.
+DOMAIN,init-p01st.push.apple.com
+DOMAIN,init-s01st.push.apple.com
+DOMAIN-SUFFIX,init-p01md-lb.push-apple.com.akadns.net
+DOMAIN-SUFFIX,init-p01st-lb.push-apple.com.akadns.net
+DOMAIN-SUFFIX,init-s01st-lb.push-apple.com.akadns.net

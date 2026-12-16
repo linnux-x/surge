@@ -29,15 +29,15 @@
     },
     {
       "file": "Apple.list",
-      "rules": 38,
+      "rules": 36,
       "types": {
         "AND": 1,
-        "DOMAIN": 5,
+        "DOMAIN": 3,
         "DOMAIN-SUFFIX": 23,
         "IP-CIDR": 6,
         "IP-CIDR6": 3
       },
-      "sha256": "29a8b4f0e7877aa19bb2f7c6c264e2b1035bb1fb6faf50bb15b3a747af10dcdd"
+      "sha256": "0f404c8f7c75be02134d74c8c436c5a99b34089d9e9b1bdf91b1b28b4a1a5ff2"
     },
     {
       "file": "AppleMedia.list",
@@ -59,12 +59,12 @@
     },
     {
       "file": "Apple_CN.list",
-      "rules": 245,
+      "rules": 240,
       "types": {
-        "DOMAIN": 20,
-        "DOMAIN-SUFFIX": 225
+        "DOMAIN": 18,
+        "DOMAIN-SUFFIX": 222
       },
-      "sha256": "dd19af8d6d7d73952b3cb37c9676bc0461425455db05724d3bde1d16409afe97"
+      "sha256": "64cb8c2593d728fab5dc58d1afc5711d43d25f9067d4d138ab4ee657b7a1707b"
     },
     {
       "file": "Binance.list",
@@ -133,13 +133,13 @@
     },
     {
       "file": "Download.list",
-      "rules": 79,
+      "rules": 80,
       "types": {
-        "DOMAIN": 57,
+        "DOMAIN": 58,
         "DOMAIN-SUFFIX": 21,
         "URL-REGEX": 1
       },
-      "sha256": "a07e2494f9daa7a84391a961b1aacdded86c32db6970475e82b1b9881a989bc9"
+      "sha256": "ec58194db26c7bef3ea228fdf2048dcc7593194e2b776cc0a5335ade5e329702"
     },
     {
       "file": "Game.list",
@@ -166,15 +166,14 @@
     },
     {
       "file": "GlobalMedia.list",
-      "rules": 594,
+      "rules": 592,
       "types": {
         "AND": 1,
         "DOMAIN": 31,
         "DOMAIN-SUFFIX": 558,
-        "DOMAIN-WILDCARD": 2,
-        "IP-ASN": 2
+        "DOMAIN-WILDCARD": 2
       },
-      "sha256": "9792d857b5cc204661c29ec06000abbd993cd5dc48aea3ed1dc28ad6a1ea2f48"
+      "sha256": "4e66c37f9273d993fb00858d2831afc33d4ced151aeecd9d6cf67ac4ba2ff3d8"
     },
     {
       "file": "Google.list",
@@ -356,27 +355,27 @@
       "sha256": "52f4ef6d5f028aedd73f9ea72b651344e00fcef9a2708c61c0ecad3df9a1ca6b"
     }
   ],
-  "total_rules": 149905,
+  "total_rules": 149897,
   "rule_types": {
     "AND": 10,
-    "DOMAIN": 973,
+    "DOMAIN": 970,
     "DOMAIN-KEYWORD": 1,
-    "DOMAIN-SUFFIX": 142365,
+    "DOMAIN-SUFFIX": 142362,
     "DOMAIN-WILDCARD": 20,
-    "IP-ASN": 6,
+    "IP-ASN": 4,
     "IP-CIDR": 5210,
     "IP-CIDR6": 1318,
     "URL-REGEX": 2
   },
   "source_attribution": {
     "Loyalsoldier China CIDR": 5431,
-    "Manual Rules": 1004,
+    "Manual Rules": 999,
     "OpenAI ChatGPT Voice": 853,
     "Rabbit-Spec AIGC": 226,
     "Rabbit-Spec China": 2693,
     "RocM301 Apple-AI": 4,
     "SukkaW AI": 19,
-    "SukkaW Apple CDN": 152,
+    "SukkaW Apple CDN": 149,
     "SukkaW Apple CN": 5,
     "SukkaW CDN": 5,
     "SukkaW Domestic": 693,
@@ -415,10 +414,10 @@
     "AI.manifest": "b520978b664b3722e4b1ed5aa772ef8dbdb98e86bb24934ba9c8b9790c0dc55f",
     "AI_Voice_IP.manifest": "9d1bfe041c8940b21f645ee27c2108e0625dad9265fb455ed71b4fa153e9c30f",
     "AdBlock.manifest": "c7bedbd5e84159b346bc079d882aec3b25d0c9f9d4fd5923a4046d6e47ab065d",
-    "Apple.manifest": "73b2091732ef9ff21ff021e4ce793303212b019a5912bdb3c2adb4598e04c6cf",
+    "Apple.manifest": "b1c855005a119bc6a7756017f3939cd00e81da3ddc159c105052bf6797de44c7",
     "AppleMedia.manifest": "d06efaca30249307cc6d5b1fe0df1039d7e6564c270412a944a26509f06ed085",
     "Apple_AI.manifest": "7e756a34d5e0540ddcbffc0cef1e988fbc01c5beed4e885d78f8ed2958f2ed32",
-    "Apple_CN.manifest": "ff899e74659507d92d922d28b2cfdd9fba94afeca738578b7d4fdd7707d7037f",
+    "Apple_CN.manifest": "c58285b70b7f19ac587de2b14ddf7e100fa0093021bf24c812c928400308d3dd",
     "Binance.manifest": "caf43bcaf01a19cd38f9dcdb6c612cbd3534338ce22470e8a84fe1ed7c01791d",
     "CDN.manifest": "9ee67fb06a3f28115a431b81ccd77110a662a27378513768b05985f3038bb21f",
     "China.manifest": "37e35900dbbf4326ccb5c243d81b9d89e62253c831f30c4a334b98736e0ad698",
@@ -426,10 +425,10 @@
     "China_IP.manifest": "0cec12a2a2d0871291f5b2af9f204efbf3eace771256f43078f9f719c601534d",
     "Claude.manifest": "24b3cf49f9dcdb4a364c9cd55cc1290221e6eb3df7e1ab1d4e8ffdaeacc8288c",
     "Disney.manifest": "a3ddb13097634ad0f41fa5cc06092117e7783e7c3f109afbd10cf7e1d73b7482",
-    "Download.manifest": "2bbd56887db86561998ff1cebda410eb4862fb1b109856d222fe20ddd1ae3ec2",
+    "Download.manifest": "ae8e814fee7d86e75483d9d0c1e242454ca4515d31924bf53a7cbef5e285c2ca",
     "Game.manifest": "9392cda4dc42065013fbd9cf14ecc42d8940c8457a887bc6ac320bffd7dc6d60",
     "Global.manifest": "c4d4352d2d163765956de8b3ce4b02c788dad27ca2581a014a1f5088ad59e2ee",
-    "GlobalMedia.manifest": "d2f40e369f11fbae63f72404ecea0210ed980650f2089478da2f71df91a856b4",
+    "GlobalMedia.manifest": "e9026cddbc87b7aee72d95e9a0c959135652c93a6dab7012062e3a7ef5cdb1dc",
     "Google.manifest": "f82068c36c7e778c1f059a6fa4919e0be8e2110cd06fbae47d8bb278d1cfeaae",
     "HKMedia.manifest": "6359a77db8600a181ad3c0c330082338955df2db58ba0bbd10b33c3bcd7f32b7",
     "InternationalMedia.manifest": "85f3c872e9962017809fa16b44fb9ccb4a524e6adc2fc0fd0acbe584370defe9",
@@ -450,10 +449,10 @@
     "YouTube.manifest": "92bda9e688d5080c5975276dcdf8576e828ce4cdf9bca08eeac9b279fd4fb720"
   },
   "sources_sha256": "da0e4d945b7fa08c7bf90dbf8ef8c23506b433a70971db482229f8cc630125cc",
-  "override_manifest_sha256": "e17f699915782db1a25509f9167718f6b6a2255a733f2c3b5d2faed944844e8e",
+  "override_manifest_sha256": "5df6520866d3fccdef440bc72f9b2d8df2094e2715709f5665393b3b810d9192",
   "diff_summary": {
-    "total_added": 4,
-    "total_removed": 0,
+    "total_added": 1,
+    "total_removed": 9,
     "total_source_changed": 0
   }
 }

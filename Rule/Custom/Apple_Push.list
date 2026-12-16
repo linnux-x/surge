@@ -1,3 +1,15 @@
 # Apple Push Notification service (APNs)
 # https://support.apple.com/en-us/101555
 DOMAIN-SUFFIX,push.apple.com
+DOMAIN,courier-push-apple.com.akadns.net
+DOMAIN,push-apple.com.akadns.net
+DOMAIN-SUFFIX,init-p01md-lb.push-apple.com.akadns.net
+DOMAIN-SUFFIX,init-p01st-lb.push-apple.com.akadns.net
+DOMAIN-SUFFIX,init-s01st-lb.push-apple.com.akadns.net
+
+# APNs device connections only. https://support.apple.com/en-us/102266
+AND,((PROTOCOL,TCP),(DEST-PORT,5223),(IP-CIDR,17.0.0.0/8,no-resolve))
+AND,((PROTOCOL,TCP),(DEST-PORT,5223),(IP-CIDR6,2620:149:a44::/48,no-resolve))
+AND,((PROTOCOL,TCP),(DEST-PORT,5223),(IP-CIDR6,2403:300:a42::/48,no-resolve))
+AND,((PROTOCOL,TCP),(DEST-PORT,5223),(IP-CIDR6,2403:300:a51::/48,no-resolve))
+AND,((PROTOCOL,TCP),(DEST-PORT,5223),(IP-CIDR6,2a01:b740:a42::/48,no-resolve))

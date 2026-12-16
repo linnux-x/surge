@@ -2480,3 +2480,11 @@ xiaov.uno,Global.list,Global,将常用海外站点域名后缀纳入 Global 规�
 oics.net,Global.list,Global,将常用海外站点域名后缀纳入 Global 规则集
 linnux.cc,Global.list,Global,将自有海外托管域名后缀纳入 Global 规则集
 tql.li,Global.list,Global,将常用海外站点域名后缀纳入 Global 规则集
+init-p01st.push.apple.com,Apple.list,Apple,公开模板未启用独立 APNs 规则时的回退
+init-s01st.push.apple.com,Apple.list,Apple,公开模板未启用独立 APNs 规则时的回退
+init-p01md-lb.push-apple.com.akadns.net,China.list,DIRECT,公开模板未启用独立 APNs 规则时的回退
+init-p01st-lb.push-apple.com.akadns.net,China.list,DIRECT,公开模板未启用独立 APNs 规则时的回退
+init-s01st-lb.push-apple.com.akadns.net,China.list,DIRECT,公开模板未启用独立 APNs 规则时的回退
+edgedl.me.gvt1.com,Download.list,Download,无路径的 Google 下载主机
+courier-push-apple.com.akadns.net,CONF-INLINE,Apple,公开模板保留 Apple 调度别名
+push-apple.com.akadns.net,CONF-INLINE,Apple,公开模板保留 Apple 调度别名

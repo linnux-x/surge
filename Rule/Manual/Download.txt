@@ -1,6 +1,7 @@
 # Preserve the S3 path-style endpoint without matching virtual-hosted buckets.
 DOMAIN,s3.amazonaws.com
 
+DOMAIN,edgedl.me.gvt1.com
 # Match Google update payloads when Surge can see the URL.
 URL-REGEX,^https?://(?i:(?:[a-z0-9-]+\.)+gvt[0-9]\.com)(?::(?:80|443))?/edgedl(?:[/?#]|$)
 
