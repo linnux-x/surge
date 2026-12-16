@@ -163,7 +163,7 @@ ALL_RULESETS: set[str] = set(RULE_SPECS.keys())
 # Binance is opt-in, so existing Global coverage must remain available.
 GLOBAL_OVERLAP_RULESETS: tuple[str, ...] = (
     "WeChat.list", "Speedtest_China.list", "Speedtest.list", "Apple_AI.list", "AppleMedia.list",
-    "Claude.list", "AI.list", "Apple.list",
+    "AI.list", "Apple.list",
     "Microsoft_CDN.list", "Microsoft.list", "Telegram.list", "Download.list",
     "Game.list", "YouTube.list", "TikTok.list", "SocialMedia.list",
     "PayPal.list", "Google.list", "Netflix.list", "Disney.list",
