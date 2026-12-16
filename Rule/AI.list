@@ -1,9 +1,9 @@
 # NAME: AI
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-14 09:40:44 +0800
+# UPDATED: 2026-12-16 09:14:39 +0800
 # FORMAT: Surge Ruleset
-# TOTAL: 421
+# TOTAL: 424
 
 # ======= Manual Rules ========
 
@@ -274,6 +274,8 @@ DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
 # ======= Rabbit-Spec AIGC ========
 DOMAIN-SUFFIX,cursor.com
 DOMAIN,ai.developer.meta.com
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.clients6.google.com
@@ -455,6 +457,7 @@ DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,q.eu-central-1.amazonaws.com
 DOMAIN-SUFFIX,q.us-east-1.amazonaws.com
 DOMAIN-SUFFIX,qoder.com
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,recraft.ai
 DOMAIN-SUFFIX,repl.co
 DOMAIN-SUFFIX,repl.it
