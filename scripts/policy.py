@@ -70,9 +70,8 @@ def violates_routing_boundary(target: str, rule: str) -> bool:
     value = value.split(",", 1)[0].strip().lower()
     if target == "AI.list":
         if kind in {"IP-CIDR", "IP-CIDR6", "IP-ASN", "GEOIP"}:
-            # Voice supports protocol-scoped CIDRs. Anthropic has a reviewed,
-            # dedicated ASN. Shared hosts must never select AI by address.
-            return (kind, value) != ("IP-ASN", "399358")
+            # Address rules belong in Claude.list or the UDP-scoped voice set.
+            return True
         if kind in {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-WILDCARD"} and any(
             value == suffix or value.endswith("." + suffix) for suffix in AI_MAINLAND_SUFFIXES
         ):

@@ -146,7 +146,7 @@ class SourceTransformTests(unittest.TestCase):
         ]
         self.assertEqual(filter_candidates(upstream, exclude), ['DOMAIN-SUFFIX,muse.ai'])
 
-    def test_ai_shared_network_exclusions_preserve_anthropic_asn(self):
+    def test_anthropic_asn_only_in_claude(self):
         exclude = Path(__file__).resolve().parents[1] / 'Rule/Manual/AI.exclude.txt'
         upstream = [
             'IP-ASN,13335,no-resolve',
@@ -157,8 +157,14 @@ class SourceTransformTests(unittest.TestCase):
         ]
         self.assertEqual(
             filter_candidates(upstream, exclude),
-            ['IP-ASN,399358,no-resolve', 'DOMAIN-SUFFIX,chat.openai.com'],
+            ['DOMAIN-SUFFIX,chat.openai.com'],
         )
+        root = exclude.parents[1]
+        asn = 'IP-ASN,399358,no-resolve'
+        self.assertIn(asn, (root / 'Claude.list').read_text().splitlines())
+        self.assertNotIn(asn, (root / 'AI.list').read_text().splitlines())
+        self.assertEqual(validate_rule_file([asn], 'Claude.list'), [])
+        self.assertTrue(validate_rule_file(['IP-ASN,399358'], 'Claude.list'))
 
     def test_guardrails_strip_shared_parent_suffixes_from_service_rulesets(self):
         lines = [
@@ -195,6 +201,7 @@ class SourceTransformTests(unittest.TestCase):
 
     def test_ai_rejects_shared_provider_hosts_and_unreviewed_ip_rules(self):
         shared = [
+            'IP-ASN,399358', 'IP-ASN,399358,no-resolve',
             'DOMAIN,api.cloudflare.com', 'DOMAIN-SUFFIX,storage.googleapis.com',
             'DOMAIN,in.appcenter.ms', 'DOMAIN,developer.meta.com',
             'DOMAIN-SUFFIX,lf3-static.bytednsdoc.com', 'IP-ASN,14061',
@@ -204,7 +211,7 @@ class SourceTransformTests(unittest.TestCase):
         ]
         reviewed = [
             'DOMAIN-SUFFIX,muse.ai', 'DOMAIN,ai.meta.com',
-            'DOMAIN,gateway.ai.cloudflare.com', 'IP-ASN,399358,no-resolve',
+            'DOMAIN,gateway.ai.cloudflare.com',
             'AND,((PROTOCOL,UDP),(DEST-PORT,3478),(IP-CIDR,1.2.3.4/32,no-resolve))',
         ]
         self.assertEqual(apply_project_guardrails('AI.list', shared + reviewed), reviewed)
@@ -227,11 +234,14 @@ class SourceTransformTests(unittest.TestCase):
         self.assertTrue(all(validate_rule_file([rule], 'AI.list') for rule in mainland))
         self.assertEqual(validate_rule_file(retained, 'AI.list'), [])
 
-    def test_aggregate_ai_covers_gemini_and_claude_subscriptions(self):
+    def test_aggregate_ai_covers_gemini_and_claude_domains(self):
         directory = Path(__file__).resolve().parents[1] / 'Rule'
         aggregate = load_ruleset(directory / 'AI.list')
         for filename in ('Custom/Gemini.list', 'Claude.list'):
             for rule in sorted(load_ruleset(directory / filename)):
+                if filename == "Claude.list" and rule == "ip-asn,399358,no-resolve":
+                    self.assertNotIn(rule, aggregate)
+                    continue
                 kind, host = rule.split(',')
                 with self.subTest(filename=filename, rule=rule):
                     self.assertTrue(match_domain(host, aggregate))

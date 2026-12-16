@@ -3,14 +3,13 @@
   "rule_files": [
     {
       "file": "AI.list",
-      "rules": 424,
+      "rules": 423,
       "types": {
         "DOMAIN": 93,
         "DOMAIN-SUFFIX": 322,
-        "DOMAIN-WILDCARD": 8,
-        "IP-ASN": 1
+        "DOMAIN-WILDCARD": 8
       },
-      "sha256": "a01b7715bdde29a18399fa1593a8f0e84f1300c6067f305e0cee9f310fd35caf"
+      "sha256": "d760e6edc05f89242932c17d86f362c7ed94c3b224775790934aef3d925724eb"
     },
     {
       "file": "AI_Voice_IP.list",
@@ -116,12 +115,13 @@
     },
     {
       "file": "Claude.list",
-      "rules": 28,
+      "rules": 29,
       "types": {
         "DOMAIN": 5,
-        "DOMAIN-SUFFIX": 23
+        "DOMAIN-SUFFIX": 23,
+        "IP-ASN": 1
       },
-      "sha256": "d2befc256eabf95bed53a2e49a9e05406fe6e2dadeddae38c44d0fa543850dde"
+      "sha256": "c4342b24ccd1a66f5b3b8d541dd4117f91027f1b272ce11c09d30e5fe4cce23a"
     },
     {
       "file": "Disney.list",
@@ -370,9 +370,9 @@
   },
   "source_attribution": {
     "Loyalsoldier China CIDR": 5431,
-    "Manual Rules": 999,
+    "Manual Rules": 1000,
     "OpenAI ChatGPT Voice": 853,
-    "Rabbit-Spec AIGC": 227,
+    "Rabbit-Spec AIGC": 226,
     "Rabbit-Spec China": 2693,
     "RocM301 Apple-AI": 4,
     "SukkaW AI": 19,
@@ -412,7 +412,7 @@
   },
   "manifest_files": 36,
   "manifests_sha256": {
-    "AI.manifest": "38d6e16abf29c410b39cd7422a3a96795058568de2829d10778b1b313d839c9f",
+    "AI.manifest": "b520978b664b3722e4b1ed5aa772ef8dbdb98e86bb24934ba9c8b9790c0dc55f",
     "AI_Voice_IP.manifest": "9d1bfe041c8940b21f645ee27c2108e0625dad9265fb455ed71b4fa153e9c30f",
     "AdBlock.manifest": "c7bedbd5e84159b346bc079d882aec3b25d0c9f9d4fd5923a4046d6e47ab065d",
     "Apple.manifest": "73b2091732ef9ff21ff021e4ce793303212b019a5912bdb3c2adb4598e04c6cf",
@@ -424,7 +424,7 @@
     "China.manifest": "37e35900dbbf4326ccb5c243d81b9d89e62253c831f30c4a334b98736e0ad698",
     "ChinaMedia.manifest": "5bd9cd29ed60041ae6153ef64fc4509f6d18c0395978f8174d89a911a5d1eaec",
     "China_IP.manifest": "0cec12a2a2d0871291f5b2af9f204efbf3eace771256f43078f9f719c601534d",
-    "Claude.manifest": "b765b3be22db256e2b70254619b0944618984b6b156c0e98ffb4ced2fb61f08c",
+    "Claude.manifest": "24b3cf49f9dcdb4a364c9cd55cc1290221e6eb3df7e1ab1d4e8ffdaeacc8288c",
     "Disney.manifest": "a3ddb13097634ad0f41fa5cc06092117e7783e7c3f109afbd10cf7e1d73b7482",
     "Download.manifest": "2bbd56887db86561998ff1cebda410eb4862fb1b109856d222fe20ddd1ae3ec2",
     "Game.manifest": "9392cda4dc42065013fbd9cf14ecc42d8940c8457a887bc6ac320bffd7dc6d60",
@@ -450,10 +450,10 @@
     "YouTube.manifest": "92bda9e688d5080c5975276dcdf8576e828ce4cdf9bca08eeac9b279fd4fb720"
   },
   "sources_sha256": "da0e4d945b7fa08c7bf90dbf8ef8c23506b433a70971db482229f8cc630125cc",
-  "override_manifest_sha256": "9bb2c96db098635a3699bf5f92d7e0730057d78968d26d418c77fb453a5ec5c3",
+  "override_manifest_sha256": "01c34c5e6333e51471e918812ec9b7e400ec024f710bf6023a7117ef7acc93b3",
   "diff_summary": {
-    "total_added": 0,
-    "total_removed": 3,
+    "total_added": 1,
+    "total_removed": 1,
     "total_source_changed": 0
   }
 }

@@ -6,8 +6,8 @@
 
 ## 差异摘要
 
-- 新增：0
-- 删除：3
+- 新增：1
+- 删除：1
 - 来源迁移：0
 
 ## 规则类型
@@ -25,9 +25,9 @@
 ## 来源归属
 
 - Loyalsoldier China CIDR: 5431
-- Manual Rules: 999
+- Manual Rules: 1000
 - OpenAI ChatGPT Voice: 853
-- Rabbit-Spec AIGC: 227
+- Rabbit-Spec AIGC: 226
 - Rabbit-Spec China: 2693
 - RocM301 Apple-AI: 4
 - SukkaW AI: 19
