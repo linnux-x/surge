@@ -2488,3 +2488,24 @@ init-s01st-lb.push-apple.com.akadns.net,China.list,DIRECT,公开模板未启用�
 edgedl.me.gvt1.com,Download.list,Download,无路径的 Google 下载主机
 courier-push-apple.com.akadns.net,CONF-INLINE,Apple,公开模板保留 Apple 调度别名
 push-apple.com.akadns.net,CONF-INLINE,Apple,公开模板保留 Apple 调度别名
+oixcloud.com,Global.list,Global,oixCloud 网站 使用精确规则避免进入 FINAL
+yux.co,Global.list,Global,Pipe 发布方 YUX 使用精确规则避免进入 FINAL
+getpipe.today,Global.list,Global,Pipe 官网 使用精确规则避免进入 FINAL
+vps.sharoncloud.com,Global.list,Global,SharonCloud 站点 使用精确规则避免进入 FINAL
+www.gravatar.com,Global.list,Global,Gravatar 主站 使用精确规则避免进入 FINAL
+sgupd.com,Global.list,Global,Surge 正式与测试更新源 使用精确规则避免进入 FINAL
+stat.ripe.net,Global.list,Global,RIPEstat 查询服务 使用精确规则避免进入 FINAL
+www.kimi.ai,AI.list,AI,海外 AI 入口优先于 China
+api.moonshot.ai,AI.list,AI,海外 AI 入口优先于 China
+api.minimax.io,AI.list,AI,海外 AI 入口优先于 China
+qoder.com,AI.list,AI,海外 AI 入口优先于 China
+kimi.com,China.list,DIRECT,保留中国区 AI 入口直连
+api.moonshot.cn,China.list,DIRECT,保留中国区 AI 入口直连
+minimaxi.com,China.list,DIRECT,保留中国区 AI 入口直连
+qoder.cn,China.list,DIRECT,保留中国区 AI 入口直连
+cn.download.nvidia.com,Global.list,Global,保留专属或现有策略优先级，避免宽泛 China 规则改变出口
+cn.eset.com,Global.list,Global,保留专属或现有策略优先级，避免宽泛 China 规则改变出口
+cn.bing.com,Microsoft.list,Microsoft,保留专属或现有策略优先级，避免宽泛 China 规则改变出口
+dl.google.com,Google.list,Google,保留专属或现有策略优先级，避免宽泛 China 规则改变出口
+fonts.gstatic.com,Google.list,Google,保留专属或现有策略优先级，避免宽泛 China 规则改变出口
+safebrowsing.googleapis.com,Google.list,Google,保留专属或现有策略优先级，避免宽泛 China 规则改变出口
