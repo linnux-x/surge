@@ -83,6 +83,8 @@ def violates_routing_boundary(target: str, rule: str) -> bool:
         return kind != "DOMAIN-KEYWORD" or value != REVIEWED_HOST_KEYWORDS.get(target)
     if target == "Netflix.list" and kind in {"IP-CIDR", "IP-CIDR6", "IP-ASN", "GEOIP"}:
         return kind != "IP-ASN" or value not in NETFLIX_OPEN_CONNECT_ASNS
+    if target == "GlobalMedia.list" and kind == "IP-ASN":
+        return value in NETFLIX_OPEN_CONNECT_ASNS
     if target == "GlobalMedia.list" and kind in {"DOMAIN", "DOMAIN-SUFFIX"}:
         return (value in MULTISERVICE_MEDIA_PARENTS or value in SHARED_THIRD_PARTY_SUFFIXES
                 or value in SHARED_THIRD_PARTY_DOMAINS)

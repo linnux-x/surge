@@ -192,3 +192,7 @@ ERROR 阻断流程，WARN 不直接改变脚本退出码但需要审阅，INFO �
 本仓库代码许可证见 [LICENSE](LICENSE)；引用的上游内容仍应遵守各来源声明。
 
 架构、数据流、重构优先级和行为保持测试见 [架构说明](ARCHITECTURE.md)。
+
+### 独立推送分流
+
+如需独立控制 APNs，请在 AppleMedia 之后、Apple_CN 和 Apple 之前引用 [Apple_Push.list](Rule/Custom/Apple_Push.list)，指向自己的推送策略组。该表包含初始化主机、调度别名和 Apple 地址范围内的 TCP 5223。仅订阅 GlobalMedia 的用户如需 Netflix 专用 ASN，请同时引用 Netflix.list。

@@ -260,7 +260,8 @@ class SourceTransformTests(unittest.TestCase):
             'firebasevertexai', 'labstailwind', 'ai.google.dev', 'businessaicode',
             'discoveryengine', 'cloudaicompanion', 'robinfrontend-pa',
         )
-        google_ai_exact_or_suffix = ('g.ai', 'ai.studio', 'aida.googleapis.com', 'aicode.googleapis.com')
+        google_ai_exact_or_suffix = ('g.ai', 'ai.studio', 'aida.googleapis.com', 'aicode.googleapis.com',
+                                     'aicode.clients.google.com', 'aicode.clients6.google.com')
         for rule in sorted(load_ruleset(directory / 'AI.list')):
             parts = rule.split(',')
             if len(parts) < 2:
@@ -282,6 +283,7 @@ class SourceTransformTests(unittest.TestCase):
         verified = ['IP-ASN,2906,no-resolve', 'IP-ASN,40027,no-resolve']
         self.assertEqual(apply_project_guardrails('Netflix.list', unverified + verified), verified)
         self.assertEqual(validate_rule_file(verified, 'Netflix.list'), [])
+        self.assertEqual(apply_project_guardrails('GlobalMedia.list', verified), [])
         self.assertEqual(len(validate_rule_file(unverified, 'Netflix.list')), len(unverified))
 
     def test_china_guardrail_filters_known_overseas_media_and_shared_cdn(self):

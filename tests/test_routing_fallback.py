@@ -87,8 +87,26 @@ class FallbackOrderTests(unittest.TestCase):
         self.assertEqual(("Speedtest_China.list", "DIRECT"), parsed[2])
         self.assertEqual(("Apple_AI.list", "Apple_AI"), parsed[4])
         self.assertEqual(("AppleMedia.list", "GlobalMedia"), parsed[5])
-        self.assertEqual(("Claude.list", "Claude"), parsed[10])
-        self.assertEqual(("AI.list", "AI"), parsed[11])
+        self.assertEqual(("Claude.list", "Claude"), parsed[12])
+        self.assertEqual(("AI.list", "AI"), parsed[13])
+
+    def test_apns_aliases_and_device_ports(self):
+        module = load_routing_module()
+        path = module.RULE_DIR / "Custom" / "Apple_Push.list"
+        push = module.load_ruleset(path)
+        for host in ("api.push.apple.com", "init-p01st.push.apple.com", "init-s01st.push.apple.com",
+                     "courier-push-apple.com.akadns.net", "push-apple.com.akadns.net",
+                     "init-p01md-lb.push-apple.com.akadns.net", "init-p01st-lb.push-apple.com.akadns.net",
+                     "init-s01st-lb.push-apple.com.akadns.net"):
+            self.assertTrue(module.match_domain(host, push), host)
+        for host in ("apple.com", "icloud.com", "other.akadns.net"):
+            self.assertFalse(module.match_domain(host, push), host)
+        networks = ("17.0.0.0/8", "2620:149:a44::/48", "2403:300:a42::/48",
+                    "2403:300:a51::/48", "2a01:b740:a42::/48")
+        expected = {"AND,((PROTOCOL,TCP),(DEST-PORT,5223),(IP-CIDR" +
+                    ("6" if ":" in net else "") + "," + net + ",no-resolve))" for net in networks}
+        self.assertEqual(expected, {line for line in path.read_text().splitlines()
+                                    if line and not line.startswith(("#", "DOMAIN"))})
 
     def test_apple_rules_do_not_route_by_unscoped_request_metadata(self):
         module = load_routing_module()

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T16:42:14.187540",
-  "total_added": 4,
-  "total_removed": 0,
+  "generated_at": "2026-12-16T20:17:11.135044",
+  "total_added": 1,
+  "total_removed": 9,
   "total_source_changed": 0,
   "diffs": [
     {
@@ -40,12 +40,23 @@
     {
       "file": "Apple.list",
       "prev_total": 38,
-      "curr_total": 38,
+      "curr_total": 36,
       "added_count": 0,
-      "removed_count": 0,
+      "removed_count": 2,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [],
+      "removed_sample": [
+        {
+          "id": "0d5c27e6148e",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,push-apple.com.akadns.net"
+        },
+        {
+          "id": "a54c02c2df09",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,courier-push-apple.com.akadns.net"
+        }
+      ],
       "source_changed_sample": []
     },
     {
@@ -73,12 +84,38 @@
     {
       "file": "Apple_CN.list",
       "prev_total": 245,
-      "curr_total": 245,
+      "curr_total": 240,
       "added_count": 0,
-      "removed_count": 0,
+      "removed_count": 5,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [],
+      "removed_sample": [
+        {
+          "id": "62111e9a69e2",
+          "source": "SukkaW Apple CDN",
+          "rule": "DOMAIN-SUFFIX,init-p01md-lb.push-apple.com.akadns.net"
+        },
+        {
+          "id": "921f0bdafbc8",
+          "source": "SukkaW Apple CDN",
+          "rule": "DOMAIN-SUFFIX,init-p01st-lb.push-apple.com.akadns.net"
+        },
+        {
+          "id": "9801be7ecc23",
+          "source": "SukkaW Apple CDN",
+          "rule": "DOMAIN-SUFFIX,init-s01st-lb.push-apple.com.akadns.net"
+        },
+        {
+          "id": "a03115c97e62",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,init-p01st.push.apple.com"
+        },
+        {
+          "id": "ceab03dfbe39",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,init-s01st.push.apple.com"
+        }
+      ],
       "source_changed_sample": []
     },
     {
@@ -161,11 +198,17 @@
     {
       "file": "Download.list",
       "prev_total": 79,
-      "curr_total": 79,
-      "added_count": 0,
+      "curr_total": 80,
+      "added_count": 1,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [],
+      "added_sample": [
+        {
+          "id": "d95486b2a808",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,edgedl.me.gvt1.com"
+        }
+      ],
       "removed_sample": [],
       "source_changed_sample": []
     },
@@ -182,45 +225,35 @@
     },
     {
       "file": "Global.list",
-      "prev_total": 26532,
+      "prev_total": 26536,
       "curr_total": 26536,
-      "added_count": 4,
+      "added_count": 0,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [
-        {
-          "id": "764842f9f6e4",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,oics.net"
-        },
-        {
-          "id": "789a384d6947",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,xiaov.uno"
-        },
-        {
-          "id": "a04247c1e36a",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,tql.li"
-        },
-        {
-          "id": "dc2801725e08",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,linnux.cc"
-        }
-      ],
+      "added_sample": [],
       "removed_sample": [],
       "source_changed_sample": []
     },
     {
       "file": "GlobalMedia.list",
       "prev_total": 594,
-      "curr_total": 594,
+      "curr_total": 592,
       "added_count": 0,
-      "removed_count": 0,
+      "removed_count": 2,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [],
+      "removed_sample": [
+        {
+          "id": "77627133e378",
+          "source": "Manual Rules",
+          "rule": "IP-ASN,40027,no-resolve"
+        },
+        {
+          "id": "928097bfb6c2",
+          "source": "Manual Rules",
+          "rule": "IP-ASN,2906,no-resolve"
+        }
+      ],
       "source_changed_sample": []
     },
     {
