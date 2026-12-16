@@ -32856,6 +32856,69 @@
       "route_tests": [
         "push-apple.com.akadns.net"
       ]
+    },
+    {
+      "source_file": "Global.txt",
+      "rule": "DOMAIN,oixcloud.com",
+      "reason": "oixCloud 网站 已观测到 FINAL，仅收录完整主机名",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "oixcloud.com"
+      ]
+    },
+    {
+      "source_file": "Global.txt",
+      "rule": "DOMAIN,yux.co",
+      "reason": "Pipe 发布方 YUX 已观测到 FINAL，仅收录完整主机名",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "yux.co"
+      ]
+    },
+    {
+      "source_file": "Global.txt",
+      "rule": "DOMAIN,getpipe.today",
+      "reason": "Pipe 官网 已观测到 FINAL，仅收录完整主机名",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "getpipe.today"
+      ]
+    },
+    {
+      "source_file": "Global.txt",
+      "rule": "DOMAIN,vps.sharoncloud.com",
+      "reason": "SharonCloud 站点 已观测到 FINAL，仅收录完整主机名",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "vps.sharoncloud.com"
+      ]
+    },
+    {
+      "source_file": "Global.txt",
+      "rule": "DOMAIN,www.gravatar.com",
+      "reason": "Gravatar 主站 已观测到 FINAL，仅收录完整主机名",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "www.gravatar.com"
+      ]
+    },
+    {
+      "source_file": "Global.txt",
+      "rule": "DOMAIN,sgupd.com",
+      "reason": "Surge 正式与测试更新源 已观测到 FINAL，仅收录完整主机名",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "sgupd.com"
+      ]
+    },
+    {
+      "source_file": "Global.txt",
+      "rule": "DOMAIN,stat.ripe.net",
+      "reason": "RIPEstat 查询服务 已观测到 FINAL，仅收录完整主机名",
+      "destination": "Global.list → Global",
+      "route_tests": [
+        "stat.ripe.net"
+      ]
     }
   ]
 }
