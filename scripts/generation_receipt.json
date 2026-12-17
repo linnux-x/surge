@@ -3,14 +3,14 @@
   "rule_files": [
     {
       "file": "AI.list",
-      "rules": 425,
+      "rules": 426,
       "types": {
-        "DOMAIN": 93,
+        "DOMAIN": 94,
         "DOMAIN-SUFFIX": 323,
         "DOMAIN-WILDCARD": 8,
         "IP-ASN": 1
       },
-      "sha256": "6708265819ad918189077d2827147c6992e5d6e9ce9b28e5e1a1f5cc120d101b"
+      "sha256": "f1078581ac6943e47013baf9640db27002064bdaa3fd8d8fc9b67e8f7220a09b"
     },
     {
       "file": "AI_Voice_IP.list",
@@ -356,10 +356,10 @@
       "sha256": "52f4ef6d5f028aedd73f9ea72b651344e00fcef9a2708c61c0ecad3df9a1ca6b"
     }
   ],
-  "total_rules": 149911,
+  "total_rules": 149912,
   "rule_types": {
     "AND": 10,
-    "DOMAIN": 977,
+    "DOMAIN": 978,
     "DOMAIN-KEYWORD": 1,
     "DOMAIN-SUFFIX": 142368,
     "DOMAIN-WILDCARD": 20,
@@ -370,7 +370,7 @@
   },
   "source_attribution": {
     "Loyalsoldier China CIDR": 5431,
-    "Manual Rules": 1007,
+    "Manual Rules": 1008,
     "OpenAI ChatGPT Voice": 853,
     "Rabbit-Spec AIGC": 227,
     "Rabbit-Spec China": 2698,
@@ -412,7 +412,7 @@
   },
   "manifest_files": 36,
   "manifests_sha256": {
-    "AI.manifest": "6e9b21007572fbf57dbbd4d14211664398208ae03a64587320daf797e29d97a1",
+    "AI.manifest": "fc8283c41958fb59e82f41a59b1b650030cd6a3ee6642c21910618473fefc415",
     "AI_Voice_IP.manifest": "9d1bfe041c8940b21f645ee27c2108e0625dad9265fb455ed71b4fa153e9c30f",
     "AdBlock.manifest": "c7bedbd5e84159b346bc079d882aec3b25d0c9f9d4fd5923a4046d6e47ab065d",
     "Apple.manifest": "b1c855005a119bc6a7756017f3939cd00e81da3ddc159c105052bf6797de44c7",
@@ -450,10 +450,10 @@
     "YouTube.manifest": "92bda9e688d5080c5975276dcdf8576e828ce4cdf9bca08eeac9b279fd4fb720"
   },
   "sources_sha256": "668ef7f0c5d80df566496349c8dd3d930c4506260658f471e9f421bced823b41",
-  "override_manifest_sha256": "cc761a34a1968c95c5abedc64dde16d20d5300b743668edac60f57a461bb3805",
+  "override_manifest_sha256": "9ca1c4ebd3299920294b0d1250577b2edec1990b1656083d03b7c9c0c2124c71",
   "diff_summary": {
-    "total_added": 8,
-    "total_removed": 2,
+    "total_added": 1,
+    "total_removed": 0,
     "total_source_changed": 0
   }
 }

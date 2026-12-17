@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-17T05:00:53.000431",
-  "total_added": 8,
-  "total_removed": 2,
+  "generated_at": "2026-12-17T09:09:09.856852",
+  "total_added": 1,
+  "total_removed": 0,
   "total_source_changed": 0,
   "diffs": [
     {
       "file": "AI.list",
-      "prev_total": 424,
-      "curr_total": 425,
+      "prev_total": 425,
+      "curr_total": 426,
       "added_count": 1,
       "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [
         {
-          "id": "e199828be488",
-          "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN-SUFFIX,undetectable.ai"
+          "id": "e4fcf9a82ea0",
+          "source": "Manual Rules",
+          "rule": "DOMAIN,jetski-webchannel.googleapis.com"
         }
       ],
       "removed_sample": [],
@@ -111,60 +111,13 @@
     },
     {
       "file": "China.list",
-      "prev_total": 112725,
+      "prev_total": 112730,
       "curr_total": 112730,
-      "added_count": 7,
-      "removed_count": 2,
+      "added_count": 0,
+      "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [
-        {
-          "id": "22c12b790c63",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,csgo2.wiki"
-        },
-        {
-          "id": "23467585749f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,xn--q2yz96cd1c.com"
-        },
-        {
-          "id": "5d95de0a5d00",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,xn--sss604efuw.cc"
-        },
-        {
-          "id": "6dd5ec5df9c1",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,adzhp.xyz"
-        },
-        {
-          "id": "a39d3715172d",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,prelookvision.com"
-        },
-        {
-          "id": "de61feb43823",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,hopegoo.com"
-        },
-        {
-          "id": "fdad5a27b5b0",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,krene.com"
-        }
-      ],
-      "removed_sample": [
-        {
-          "id": "486821fb8bdf",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,hubiazhi.com"
-        },
-        {
-          "id": "d51796fca12f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,dnscourse.xyz"
-        }
-      ],
+      "added_sample": [],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {

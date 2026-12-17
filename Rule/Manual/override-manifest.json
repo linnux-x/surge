@@ -32919,6 +32919,16 @@
       "route_tests": [
         "stat.ripe.net"
       ]
+    },
+    {
+      "source_file": "AI.txt",
+      "rule": "DOMAIN,jetski-webchannel.googleapis.com",
+      "reason": "Antigravity 实时通道 已观测落入 Google 港区出口，归入 AI 保持同会话出口一致",
+      "destination": "AI.list → AI",
+      "evidence": "https://github.com/linnux-x/surge/blob/main/Rule/Custom/Gemini.list",
+      "route_tests": [
+        "jetski-webchannel.googleapis.com"
+      ]
     }
   ]
 }
