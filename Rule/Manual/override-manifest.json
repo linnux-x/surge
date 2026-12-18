@@ -32929,6 +32929,42 @@
       "route_tests": [
         "jetski-webchannel.googleapis.com"
       ]
+    },
+    {
+      "source_file": "China.txt",
+      "rule": "DOMAIN-SUFFIX,gvt1-cn.com",
+      "reason": "非 GFW 谷歌中国 CDN 域名显式由 China 直连保底，避免上游删减后落入 FINAL",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "gvt1-cn.com"
+      ]
+    },
+    {
+      "source_file": "Apple.txt",
+      "rule": "DOMAIN-SUFFIX,init-p01md-lb.push-apple.com.akadns.net",
+      "reason": "公开模板未启用独立 Apple Push 时统一将 APNs 初始化 Akamai 别名回退至 Apple",
+      "destination": "Apple.list → Apple",
+      "route_tests": [
+        "init-p01md-lb.push-apple.com.akadns.net"
+      ]
+    },
+    {
+      "source_file": "Apple.txt",
+      "rule": "DOMAIN-SUFFIX,init-p01st-lb.push-apple.com.akadns.net",
+      "reason": "公开模板未启用独立 Apple Push 时统一将 APNs 初始化 Akamai 别名回退至 Apple",
+      "destination": "Apple.list → Apple",
+      "route_tests": [
+        "init-p01st-lb.push-apple.com.akadns.net"
+      ]
+    },
+    {
+      "source_file": "Apple.txt",
+      "rule": "DOMAIN-SUFFIX,init-s01st-lb.push-apple.com.akadns.net",
+      "reason": "公开模板未启用独立 Apple Push 时统一将 APNs 初始化 Akamai 别名回退至 Apple",
+      "destination": "Apple.list → Apple",
+      "route_tests": [
+        "init-s01st-lb.push-apple.com.akadns.net"
+      ]
     }
   ]
 }

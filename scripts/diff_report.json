@@ -1,23 +1,17 @@
 {
-  "generated_at": "2026-12-17T09:09:09.856852",
-  "total_added": 1,
+  "generated_at": "2026-12-18T23:26:04.236443",
+  "total_added": 3,
   "total_removed": 0,
-  "total_source_changed": 0,
+  "total_source_changed": 1,
   "diffs": [
     {
       "file": "AI.list",
-      "prev_total": 425,
+      "prev_total": 426,
       "curr_total": 426,
-      "added_count": 1,
+      "added_count": 0,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [
-        {
-          "id": "e4fcf9a82ea0",
-          "source": "Manual Rules",
-          "rule": "DOMAIN,jetski-webchannel.googleapis.com"
-        }
-      ],
+      "added_sample": [],
       "removed_sample": [],
       "source_changed_sample": []
     },
@@ -46,11 +40,27 @@
     {
       "file": "Apple.list",
       "prev_total": 36,
-      "curr_total": 36,
-      "added_count": 0,
+      "curr_total": 39,
+      "added_count": 3,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [],
+      "added_sample": [
+        {
+          "id": "62111e9a69e2",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,init-p01md-lb.push-apple.com.akadns.net"
+        },
+        {
+          "id": "921f0bdafbc8",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,init-p01st-lb.push-apple.com.akadns.net"
+        },
+        {
+          "id": "9801be7ecc23",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,init-s01st-lb.push-apple.com.akadns.net"
+        }
+      ],
       "removed_sample": [],
       "source_changed_sample": []
     },
@@ -115,10 +125,16 @@
       "curr_total": 112730,
       "added_count": 0,
       "removed_count": 0,
-      "source_changed_count": 0,
+      "source_changed_count": 1,
       "added_sample": [],
       "removed_sample": [],
-      "source_changed_sample": []
+      "source_changed_sample": [
+        {
+          "id": "18c9c82d778a",
+          "old_source": "Rabbit-Spec China",
+          "new_source": "Manual Rules"
+        }
+      ]
     },
     {
       "file": "ChinaMedia.list",

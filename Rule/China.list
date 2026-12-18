@@ -1,7 +1,7 @@
 # NAME: China
 # AUTHOR: linnux-x
 # REPO: https://github.com/linnux-x/surge
-# UPDATED: 2026-12-17 05:00:51 +0800
+# UPDATED: 2026-12-18 23:26:03 +0800
 # FORMAT: Surge Ruleset
 # TOTAL: 112730
 
@@ -44,6 +44,9 @@ DOMAIN-SUFFIX,support-cn.samsung.com
 DOMAIN-SUFFIX,biying.com
 DOMAIN-SUFFIX,renlifang.com
 DOMAIN-SUFFIX,playfabcn.com
+
+# Preserve non-GFW Google China CDN routing when upstream China drops it.
+DOMAIN-SUFFIX,gvt1-cn.com
 
 # ======= SukkaW Domestic ========
 DOMAIN-SUFFIX,jd.hk
@@ -111401,7 +111404,6 @@ DOMAIN-SUFFIX,guoyu.link
 DOMAIN-SUFFIX,gurun.cc
 DOMAIN-SUFFIX,guyuns.asia
 DOMAIN-SUFFIX,guzaza.com
-DOMAIN-SUFFIX,gvt1-cn.com
 DOMAIN-SUFFIX,gw-dv.vip
 DOMAIN-SUFFIX,gw7jpuouik.com
 DOMAIN-SUFFIX,gxbaidu.net

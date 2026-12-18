@@ -107,3 +107,6 @@ DOMAIN-SUFFIX,cegid-cloud.cn
 DOMAIN-SUFFIX,playfabcn.com
 DOMAIN,xz.pphimalayanrt.com
 DOMAIN-SUFFIX,longbridge.cn
+
+# Preserve non-GFW Google China CDN routing when upstream China drops it.
+DOMAIN-SUFFIX,gvt1-cn.com

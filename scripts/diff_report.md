@@ -1,24 +1,34 @@
 # Surge Rule Diff Report
-Generated: 2026-12-17T09:09:09.856852
+Generated: 2026-12-18T23:26:04.236443
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
-| Files changed | 1 |
-| Rules added | 1 |
+| Files changed | 2 |
+| Rules added | 3 |
 | Rules removed | 0 |
-| Source attribution changed | 0 |
+| Source attribution changed | 1 |
 
 ## Per-File Changes
 
 | File | Prev | Curr | Added | Removed | Source Δ |
 |------|------|------|-------|---------|----------|
-| AI.list | 425 | 426 | +1 | -0 | ~0 |
+| Apple.list | 36 | 39 | +3 | -0 | ~0 |
+| China.list | 112730 | 112730 | +0 | -0 | ~1 |
 
-## AI.list
+## Apple.list
 
-**Added: 1** (showing first 1)
+**Added: 3** (showing first 3)
 ```
-  + [Manual Rules] e4fcf9a82ea0  DOMAIN,jetski-webchannel.googleapis.com
+  + [Manual Rules] 62111e9a69e2  DOMAIN-SUFFIX,init-p01md-lb.push-apple.com.akadns.net
+  + [Manual Rules] 921f0bdafbc8  DOMAIN-SUFFIX,init-p01st-lb.push-apple.com.akadns.net
+  + [Manual Rules] 9801be7ecc23  DOMAIN-SUFFIX,init-s01st-lb.push-apple.com.akadns.net
+```
+
+## China.list
+
+**Source changed: 1**
+```
+  ~ 18c9c82d778a: [Rabbit-Spec China → Manual Rules]
 ```
