@@ -1086,3 +1086,23 @@ DOMAIN-SUFFIX,tiktok-row.net
 # APNs routing aliases belong to Apple Push.
 DOMAIN,courier-push-apple.com.akadns.net
 DOMAIN,push-apple.com.akadns.net
+
+# 纯国内直连业务、本地回环死域与国内 CDN 托管的 GlobalSign OCSP/CRL 校验域（释放回 China.list 直连）。
+DOMAIN-SUFFIX,bianlei.com
+DOMAIN-SUFFIX,cnabc.com
+DOMAIN-SUFFIX,eprintsw.com
+DOMAIN-SUFFIX,galaxyappstore.com
+DOMAIN-SUFFIX,globalsign.com
+DOMAIN-SUFFIX,globalsign.net
+DOMAIN-SUFFIX,hiwifi.com
+DOMAIN-SUFFIX,iddddg.com
+DOMAIN-SUFFIX,istarshine.com
+DOMAIN-SUFFIX,manhuaren.com
+
+# 移除上游宽泛四字符关键字与未登记的通用 AWS EC2 超大网段。
+DOMAIN-KEYWORD,porn
+IP-CIDR,18.208.0.0/13,no-resolve
+IP-CIDR,18.232.0.0/14,no-resolve
+IP-CIDR,34.224.0.0/12,no-resolve
+IP-CIDR,52.200.0.0/13,no-resolve
+IP-CIDR,54.156.0.0/14,no-resolve

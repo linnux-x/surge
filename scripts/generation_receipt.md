@@ -1,31 +1,30 @@
 # Surge 规则生成收据
 
 - 规则文件：36
-- 规则总数：149930
+- 规则总数：149883
 - manifest 文件：36
 
 ## 差异摘要
 
-- 新增：338
-- 删除：323
+- 新增：1
+- 删除：48
 - 来源迁移：0
 
 ## 规则类型
 
 - AND: 10
 - DOMAIN: 703
-- DOMAIN-KEYWORD: 1
-- DOMAIN-SUFFIX: 142665
+- DOMAIN-SUFFIX: 142624
 - DOMAIN-WILDCARD: 20
 - IP-ASN: 5
-- IP-CIDR: 5205
+- IP-CIDR: 5200
 - IP-CIDR6: 1319
 - URL-REGEX: 2
 
 ## 来源归属
 
 - Loyalsoldier China CIDR: 5427
-- Manual Rules: 1012
+- Manual Rules: 1013
 - OpenAI ChatGPT Voice: 853
 - Rabbit-Spec AIGC: 229
 - Rabbit-Spec China: 2713
@@ -36,7 +35,7 @@
 - SukkaW CDN: 5
 - SukkaW Domestic: 694
 - SukkaW Game Download: 46
-- SukkaW Microsoft CDN: 48
+- SukkaW Microsoft CDN: 16
 - SukkaW Speedtest: 105
 - SukkaW Speedtest Servers China: 1
 - SukkaW Stream: 32
@@ -51,7 +50,7 @@
 - blackmatrix7 Disney: 30
 - blackmatrix7 Facebook: 100
 - blackmatrix7 Game: 457
-- blackmatrix7 Global: 26243
+- blackmatrix7 Global: 26227
 - blackmatrix7 GlobalMedia: 535
 - blackmatrix7 Google: 639
 - blackmatrix7 Microsoft: 428

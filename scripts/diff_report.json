@@ -1,28 +1,17 @@
 {
-  "generated_at": "2026-12-18T23:30:12.871892",
-  "total_added": 338,
-  "total_removed": 323,
+  "generated_at": "2026-12-19T21:14:40.388785",
+  "total_added": 1,
+  "total_removed": 48,
   "total_source_changed": 0,
   "diffs": [
     {
       "file": "AI.list",
-      "prev_total": 426,
+      "prev_total": 428,
       "curr_total": 428,
-      "added_count": 2,
+      "added_count": 0,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [
-        {
-          "id": "96b4f53d96c8",
-          "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN-SUFFIX,openaifoundation.org"
-        },
-        {
-          "id": "ec5f701e6f90",
-          "source": "Rabbit-Spec AIGC",
-          "rule": "DOMAIN-SUFFIX,tabbit.ai"
-        }
-      ],
+      "added_sample": [],
       "removed_sample": [],
       "source_changed_sample": []
     },
@@ -116,1015 +105,13 @@
     },
     {
       "file": "China.list",
-      "prev_total": 112730,
+      "prev_total": 112747,
       "curr_total": 112747,
-      "added_count": 307,
-      "removed_count": 290,
+      "added_count": 0,
+      "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [
-        {
-          "id": "0001d6f42de1",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,secure.staging.globalsign.com"
-        },
-        {
-          "id": "02f50c5d879e",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,gou.fan"
-        },
-        {
-          "id": "0319e4062265",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,hapipixia.com"
-        },
-        {
-          "id": "03cbe5d77ba1",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,pipixiaha.com"
-        },
-        {
-          "id": "055bf5276a96",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,dewu.co"
-        },
-        {
-          "id": "056e69733945",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,1254225.com"
-        },
-        {
-          "id": "06fc8188e916",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,clawhubmirror.com"
-        },
-        {
-          "id": "07a72859ecbf",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,03917003.com"
-        },
-        {
-          "id": "08431bd7a9f4",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,jinbizhihui.com"
-        },
-        {
-          "id": "084a5fe43af9",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,xuanhuange.info"
-        },
-        {
-          "id": "084e66a59657",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,iluckysf.net"
-        },
-        {
-          "id": "09ac6ca6bfbc",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,dewu-inner.com"
-        },
-        {
-          "id": "09ae59f17cd9",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,tenpayglobal.com"
-        },
-        {
-          "id": "0a3a473f5bc9",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,bytegqpo.net"
-        },
-        {
-          "id": "0b1cecc49578",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,jmlldsc.com"
-        },
-        {
-          "id": "0c7597a98fab",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,sealsuite.net"
-        },
-        {
-          "id": "0db96f8be587",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,xddxs.info"
-        },
-        {
-          "id": "0dfb22ed7332",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,aliziku.com"
-        },
-        {
-          "id": "0e293d82fb4c",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,gulufenfa.com"
-        },
-        {
-          "id": "0f3a17d19dd2",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,tvustream.com"
-        },
-        {
-          "id": "0f71cf059056",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,sczhgx.com"
-        },
-        {
-          "id": "127851abf679",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,ro.com"
-        },
-        {
-          "id": "129f12f01ab4",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,4xvr.net"
-        },
-        {
-          "id": "13c2a298840a",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,airchinalimited.com"
-        },
-        {
-          "id": "1418da707bca",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,regist.globalsign.com"
-        },
-        {
-          "id": "15350efa33d5",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,azpromotion.com"
-        },
-        {
-          "id": "1547cfc91101",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,pglstatp-snssdk-toutiao.com"
-        },
-        {
-          "id": "16b940685284",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,noth.me"
-        },
-        {
-          "id": "16c33a4e4c9b",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,imhu.ink"
-        },
-        {
-          "id": "17647a71b779",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,bplslb.com"
-        },
-        {
-          "id": "19cb566a8291",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,kingfeer.com"
-        },
-        {
-          "id": "1a82be751832",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,17227877.com"
-        },
-        {
-          "id": "1b6f0392e62d",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,abctimecdn.com"
-        },
-        {
-          "id": "1cc4ad39b15d",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,mzyyzl.com"
-        },
-        {
-          "id": "1d536be33b06",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,tiapi.net"
-        },
-        {
-          "id": "1e93e812602d",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,allawnofs.com"
-        },
-        {
-          "id": "1f9679189d0f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,skland.net"
-        },
-        {
-          "id": "1fe256b72e60",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,chuangke.tv"
-        },
-        {
-          "id": "202459d85e8f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,limaogushi.com"
-        },
-        {
-          "id": "219db4895555",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,477zw3.com"
-        },
-        {
-          "id": "23827b771aa8",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,ycpw1chbvb.com"
-        },
-        {
-          "id": "23afadf895d0",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,huajian.ink"
-        },
-        {
-          "id": "24b4c2c388f6",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,arknights.com"
-        },
-        {
-          "id": "258e3f67a82c",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,shumengsomate.com"
-        },
-        {
-          "id": "26ecf11e25f6",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,getsays.com"
-        },
-        {
-          "id": "272079d3b639",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,oppocolor.com"
-        },
-        {
-          "id": "2778804a69d5",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,szyfyy.com"
-        },
-        {
-          "id": "27ee4253e1f9",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,bpigagtm.com"
-        },
-        {
-          "id": "2886082e5db9",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,jzywy.com"
-        },
-        {
-          "id": "288cef8f4843",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,pengyoudewu.com"
-        },
-        {
-          "id": "29fd73240c41",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,gtl-test.com"
-        },
-        {
-          "id": "2a3e4422138d",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,51yipei.com"
-        },
-        {
-          "id": "2d6d3ccf9d72",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,crl.globalsign.com"
-        },
-        {
-          "id": "2de2483e6f2d",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,shu009.com"
-        },
-        {
-          "id": "2ec8e42d05c4",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,apicx.asia"
-        },
-        {
-          "id": "2f3c811bfa7b",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,youdaoads.com"
-        },
-        {
-          "id": "327254d44353",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,ztna-dingtalk.com"
-        },
-        {
-          "id": "332007c30903",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,nmjsjs.com"
-        },
-        {
-          "id": "345ae2e890a5",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,byteactivity13.com"
-        },
-        {
-          "id": "36957cd199ae",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,ocsp2.globalsign.com"
-        },
-        {
-          "id": "3724c82c64ce",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,poizon-inner.com"
-        },
-        {
-          "id": "380a8c8bb6fc",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,bytexopen.com"
-        },
-        {
-          "id": "3831dd35f427",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,svenson.vip"
-        },
-        {
-          "id": "39497ced3310",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,giftattoday.com"
-        },
-        {
-          "id": "399094a19e83",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,mimipow.com"
-        },
-        {
-          "id": "3a74ae5643ac",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,nbyzfeyy.com"
-        },
-        {
-          "id": "3a84ec679ac1",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,ocsp.globalsign.com"
-        },
-        {
-          "id": "3ad9f264f759",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,lujincaifu.com"
-        },
-        {
-          "id": "3c372b8a6d43",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,functiongraph.run"
-        },
-        {
-          "id": "3cb7984a41d2",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,www.globalsign.com"
-        },
-        {
-          "id": "3cbfab623160",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,teoyouth.com"
-        },
-        {
-          "id": "3ccd4b891c4f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,stg-certified-timestamp.globalsign.com"
-        },
-        {
-          "id": "3f65fe0e772e",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,soofun.online"
-        },
-        {
-          "id": "404f1a8b5769",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,hx0.store"
-        },
-        {
-          "id": "4077202cf2e6",
-          "source": "SukkaW Domestic",
-          "rule": "DOMAIN,config.ubnt.com"
-        },
-        {
-          "id": "41fca2816f32",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,chaodingroi.com"
-        },
-        {
-          "id": "4255e9bed75f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,thw8p8.com"
-        },
-        {
-          "id": "43db87ca0136",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,mappcloud.com"
-        },
-        {
-          "id": "4472ba27096d",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,ltxs.la"
-        },
-        {
-          "id": "45ea365bdd78",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,cfc108.com"
-        },
-        {
-          "id": "47b577d042ee",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,cilikongjian.com"
-        },
-        {
-          "id": "494fdf46cfaa",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,tvlumi.com"
-        },
-        {
-          "id": "49f4b6c965e5",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,byteactivity14.com"
-        },
-        {
-          "id": "4a4564a78120",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,ixiguapi.com"
-        },
-        {
-          "id": "4b79eecdca52",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,ahao.sale"
-        },
-        {
-          "id": "4bab2f58499c",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,testjp.globalsign.com"
-        },
-        {
-          "id": "4c164adc966c",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,dewu-inc.com"
-        },
-        {
-          "id": "4c263508d9c4",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,eufycn.com"
-        },
-        {
-          "id": "4c2cde7f8ff1",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,jianqingtech.com"
-        },
-        {
-          "id": "4dab931cbf10",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,smartbed.ink"
-        },
-        {
-          "id": "4de6b7ea7d83",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,maoer.com"
-        },
-        {
-          "id": "4e74f179eaad",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,gslock.com"
-        },
-        {
-          "id": "4f0136b51310",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,chatwrite.net"
-        },
-        {
-          "id": "4f1e36ec1b77",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,fzhygame.com"
-        },
-        {
-          "id": "4fe84a954aa9",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,yilihui.com"
-        },
-        {
-          "id": "51779248c13d",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,hotjk007.asia"
-        },
-        {
-          "id": "52e6e4dd9d92",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,zonlihome.com"
-        },
-        {
-          "id": "530f5e2ec966",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,xinjngtech.com"
-        },
-        {
-          "id": "542a808e5b3f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,byteplusapi-test.com"
-        },
-        {
-          "id": "54969cb00234",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,tabbit.com"
-        }
-      ],
-      "removed_sample": [
-        {
-          "id": "02416c5c7348",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,streamingaudio.itunes.apple.com"
-        },
-        {
-          "id": "051bc4a97247",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,dd-cdn.origin-apple.com.akadns.net"
-        },
-        {
-          "id": "0525f8ec5884",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,cl4-cdn.origin-apple.com.akadns.net"
-        },
-        {
-          "id": "079c44e805a8",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,csi.gstatic.com"
-        },
-        {
-          "id": "0833735ffb6d",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,download.mlcc.google.com"
-        },
-        {
-          "id": "085686898283",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,sp.itunes.apple.com"
-        },
-        {
-          "id": "0882443e586f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,mvod.itunes.apple.com"
-        },
-        {
-          "id": "096686073b7f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,misc-assets.itunes.apple.com"
-        },
-        {
-          "id": "096ee8f0a9e8",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,mesu.apple.com"
-        },
-        {
-          "id": "09e94282a056",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,gspe19-cn.ls.apple.com"
-        },
-        {
-          "id": "0a038ba9085a",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,se-edge.itunes.apple.com"
-        },
-        {
-          "id": "0a6c8e9a3fe9",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,googleadservices.com"
-        },
-        {
-          "id": "0ad8bd01c177",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,g3.gstatic.com"
-        },
-        {
-          "id": "0dd500c40fa1",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,mzstorekit.itunes.apple.com"
-        },
-        {
-          "id": "100f72da5a55",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,musicstatus.music.apple.com"
-        },
-        {
-          "id": "10e57f9e5b6a",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net"
-        },
-        {
-          "id": "11110e6b571b",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,redirector.c.chat.google.com"
-        },
-        {
-          "id": "11ab9da884e4",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,osxapps.itunes.apple.com"
-        },
-        {
-          "id": "16151476914f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,fides-pol.apple.com"
-        },
-        {
-          "id": "166f559da3b6",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,guzzoni.apple.com"
-        },
-        {
-          "id": "1770f2574183",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,store.apple.com.edgekey.net.globalredir.akadns.net"
-        },
-        {
-          "id": "1789db8fd665",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,cl4.apple.com"
-        },
-        {
-          "id": "1a01644c2696",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,cl4-cn.apple.com"
-        },
-        {
-          "id": "1ad2e825b1af",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,amp-api.music.apple.com"
-        },
-        {
-          "id": "1b0cfa712544",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,store.storeimages.cdn-apple.com"
-        },
-        {
-          "id": "1b60455a3c3d",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,stocks-sparkline-lb.apple.com.akadns.net"
-        },
-        {
-          "id": "1c06af10c8da",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,eyiyoxz.xyz"
-        },
-        {
-          "id": "1d069c9c1fbb",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net"
-        },
-        {
-          "id": "1df98c31de2f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,redirector.c.pack.google.com"
-        },
-        {
-          "id": "20e2030ce8cd",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,devstreaming-cdn.apple.com"
-        },
-        {
-          "id": "20e3112fdc66",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,gs-loc.apple.com"
-        },
-        {
-          "id": "215ca6f62698",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,qpx.googleflights.net"
-        },
-        {
-          "id": "21ccec442a07",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,cdn-cn2.apple-mapkit.com"
-        },
-        {
-          "id": "21d7b2654438",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,cl5.apple.com"
-        },
-        {
-          "id": "220bf90ccb1e",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,cdn-cn1.apple-mapkit.com"
-        },
-        {
-          "id": "223e4455a1fa",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,swallow.apple.com"
-        },
-        {
-          "id": "23c0138154f8",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,redirector.c.mail.google.com"
-        },
-        {
-          "id": "250f1487830a",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,gspe19-2-cn-ssl.ls-apple.com.akadns.net"
-        },
-        {
-          "id": "276a5a81abe3",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,imasdk.googleapis.com"
-        },
-        {
-          "id": "2a5c27591c69",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,tf-feedback.itunes.apple.com"
-        },
-        {
-          "id": "2bdbebef9e7c",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,google-analytics.com"
-        },
-        {
-          "id": "2c792178e0d9",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,oscdn.origin-apple.com.akadns.net"
-        },
-        {
-          "id": "2d103e4421e5",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,bag-cdn.itunes-apple.com.akadns.net"
-        },
-        {
-          "id": "2db0043814ab",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net"
-        },
-        {
-          "id": "2ddeb4ab7a42",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,connectivitycheck.gstatic.com"
-        },
-        {
-          "id": "2e1efc220961",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,cdn-cn3.apple-mapkit.com"
-        },
-        {
-          "id": "2f3ad1b4fa02",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,static.gc.apple.com"
-        },
-        {
-          "id": "2f3bb07918df",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,init-s01st-lb.push-apple.com.akadns.net"
-        },
-        {
-          "id": "302eca26335c",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,inappcheck.itunes.apple.com"
-        },
-        {
-          "id": "3202fedda305",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,appleid.cdn-apple.com"
-        },
-        {
-          "id": "32e7deb7ab98",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,oscdn.apple.com"
-        },
-        {
-          "id": "335d90bbfb11",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,cdn3.apple-mapkit.com"
-        },
-        {
-          "id": "3468c62a507e",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,redirector.c.play.google.com"
-        },
-        {
-          "id": "36d186efa322",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,pba0.apple.com"
-        },
-        {
-          "id": "39297eb5085b",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,googletagmanager.com"
-        },
-        {
-          "id": "3b1b37cdd3da",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,music.apple.com"
-        },
-        {
-          "id": "3d4a967534aa",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,www.gstatic.com"
-        },
-        {
-          "id": "3d4c4e418dbb",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,maps.apple.com"
-        },
-        {
-          "id": "3d8224cc3480",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,izatcloud.net"
-        },
-        {
-          "id": "3ead9d66583f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,update.googleapis.com"
-        },
-        {
-          "id": "3eb8c5a3e6e6",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,cdn2.apple-mapkit.com"
-        },
-        {
-          "id": "3f52890481b2",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,gsp13-cn.ls.apple.com"
-        },
-        {
-          "id": "3f7358846493",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,wftihvn.xyz"
-        },
-        {
-          "id": "40b45a7a0b62",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,gspe85-cn-ssl.ls.apple.com"
-        },
-        {
-          "id": "4197f1db9a75",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,shell.cdn.office.net"
-        },
-        {
-          "id": "41991cff422c",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,2mdn.net"
-        },
-        {
-          "id": "41a7f11ed40f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,aod.itunes.apple.com"
-        },
-        {
-          "id": "41f2b95ef305",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,amp-api.media.apple.com"
-        },
-        {
-          "id": "42a3d5093309",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,api-edge.apps.apple.com"
-        },
-        {
-          "id": "4456aeadc1e6",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,adcdownload.apple.com"
-        },
-        {
-          "id": "4552dc013786",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,g0.gstatic.com"
-        },
-        {
-          "id": "4646969e1d3f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,weatherkit.apple.com"
-        },
-        {
-          "id": "47a872a8c859",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,inappcheck-lb.itunes-apple.com.akadns.net"
-        },
-        {
-          "id": "47bd5d29481f",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,googleflights-cn.net"
-        },
-        {
-          "id": "47ddd69d7845",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN-SUFFIX,o365cn.com"
-        },
-        {
-          "id": "4983468a5f7b",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,tools.google.com"
-        },
-        {
-          "id": "4a66c2a7833d",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,smp-device-content.apple.com"
-        },
-        {
-          "id": "4a9d8d0759f9",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,weather-data.apple.com"
-        },
-        {
-          "id": "4b0b95e17dac",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,play.music.apple.com"
-        },
-        {
-          "id": "4cac5043d2e3",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,universal-activity-service.itunes.apple.com"
-        },
-        {
-          "id": "4cef235a8892",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,crl.apple.com"
-        },
-        {
-          "id": "4d5d5ce540cf",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,store.apple.com"
-        },
-        {
-          "id": "4e609544e8f2",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,weather-map2.apple.com"
-        },
-        {
-          "id": "4e9a25303ce8",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,wear.googleapis.com"
-        },
-        {
-          "id": "4ebf13c0e4b2",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,googleapps-cn.com"
-        },
-        {
-          "id": "500bf07c7014",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,entitlements-edge.itunes.apple.com"
-        },
-        {
-          "id": "535515a4956b",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,cl2.apple.com"
-        },
-        {
-          "id": "54a44f0bdc75",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,updates.cdn-apple.com"
-        },
-        {
-          "id": "54fec6c9fefc",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,store.storeimages.apple.com.akadns.net"
-        },
-        {
-          "id": "55b8a1b0504e",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,cma.itunes.apple.com"
-        },
-        {
-          "id": "573f7fb1139e",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,xp.apple.com"
-        },
-        {
-          "id": "57f1ace121cb",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,safebrowsing-cache.google.com"
-        },
-        {
-          "id": "58788f349543",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,aod-ssl.itunes.apple.com"
-        },
-        {
-          "id": "5a7f98a811e9",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,init.gc.apple.com"
-        },
-        {
-          "id": "5b6492027b17",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,podcasts.apple.com"
-        },
-        {
-          "id": "5b6c68199754",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,cl2-cdn.origin-apple.com.akadns.net"
-        },
-        {
-          "id": "5ba4083e4af5",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,itunes-apple.com.akadns.net"
-        },
-        {
-          "id": "5cb32d9822a2",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,gstaticadssl.l.google.com"
-        },
-        {
-          "id": "60556e171673",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,inappcheck-cn.itunes-apple.com.akadns.net"
-        },
-        {
-          "id": "617df7e877cb",
-          "source": "Rabbit-Spec China",
-          "rule": "DOMAIN,cds.apple.com.akadns.net"
-        }
-      ],
+      "added_sample": [],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
@@ -1140,325 +127,13 @@
     },
     {
       "file": "China_IP.list",
-      "prev_total": 5431,
+      "prev_total": 5427,
       "curr_total": 5427,
-      "added_count": 29,
-      "removed_count": 33,
+      "added_count": 0,
+      "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [
-        {
-          "id": "028c35aba71d",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,123.49.196.0/24"
-        },
-        {
-          "id": "143ff36dbd57",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.97.112.0/22"
-        },
-        {
-          "id": "2245f6658c2b",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.200.224.0/23"
-        },
-        {
-          "id": "22b15f51a416",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,113.45.96.0/20"
-        },
-        {
-          "id": "31e73c5b7c36",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,112.73.116.0/24"
-        },
-        {
-          "id": "422f6ad702a6",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.200.234.0/24"
-        },
-        {
-          "id": "4a5a80c51030",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,202.57.200.0/22"
-        },
-        {
-          "id": "4cb0b352a8e7",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,211.144.0.0/18"
-        },
-        {
-          "id": "534b931c4b89",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,112.73.120.0/21"
-        },
-        {
-          "id": "5cdd7eaca1d0",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.79.228.0/23"
-        },
-        {
-          "id": "610c339eb935",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,116.218.152.0/22"
-        },
-        {
-          "id": "66f734fbb4a5",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,180.186.38.0/24"
-        },
-        {
-          "id": "7b454d932655",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,114.113.120.0/21"
-        },
-        {
-          "id": "86a737c38c79",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,112.73.104.0/24"
-        },
-        {
-          "id": "8d77ad5f55a0",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,110.42.16.0/24"
-        },
-        {
-          "id": "8fe739b1d408",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,112.73.96.0/21"
-        },
-        {
-          "id": "928b7494ac40",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,113.45.112.0/21"
-        },
-        {
-          "id": "aa334ebd7930",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,43.255.224.0/22"
-        },
-        {
-          "id": "aab6ac99b179",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,112.73.115.0/24"
-        },
-        {
-          "id": "b3b5eaa407b5",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,163.52.246.0/23"
-        },
-        {
-          "id": "b5055176e34d",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2400:a860:a::/48"
-        },
-        {
-          "id": "bde78ad72cc5",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,112.73.106.0/23"
-        },
-        {
-          "id": "c27faa84f9cd",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,112.73.118.0/23"
-        },
-        {
-          "id": "c6634d9f0695",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,112.73.108.0/22"
-        },
-        {
-          "id": "c74cbed4d848",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,2400:89c0:1013::/48"
-        },
-        {
-          "id": "e119076e5292",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,112.73.112.0/23"
-        },
-        {
-          "id": "ea3dca512bc7",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,114.113.66.0/24"
-        },
-        {
-          "id": "ee222462088b",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.200.232.0/23"
-        },
-        {
-          "id": "fb5d2c014fef",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,162.4.168.0/24"
-        }
-      ],
-      "removed_sample": [
-        {
-          "id": "0501e957f7cf",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,202.57.202.0/24"
-        },
-        {
-          "id": "0d861baa6832",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,113.45.112.0/22"
-        },
-        {
-          "id": "0f3e0e3acae0",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,59.111.32.0/24"
-        },
-        {
-          "id": "19a0857b68aa",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,211.144.22.0/24"
-        },
-        {
-          "id": "225beff78945",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.239.204.0/22"
-        },
-        {
-          "id": "328a7613deae",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,117.134.218.0/23"
-        },
-        {
-          "id": "348fc5936585",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,112.73.118.0/24"
-        },
-        {
-          "id": "38b93efe6826",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,43.255.224.0/21"
-        },
-        {
-          "id": "453dd58ad0ca",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,180.186.38.0/23"
-        },
-        {
-          "id": "4752af27b192",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR6,240a:a027:190::/48"
-        },
-        {
-          "id": "4aa86a2a2ead",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,43.248.196.0/22"
-        },
-        {
-          "id": "51447694b851",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,113.45.104.0/21"
-        },
-        {
-          "id": "5701eac971f9",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,113.45.96.0/22"
-        },
-        {
-          "id": "5a930508ca4a",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,113.45.102.0/23"
-        },
-        {
-          "id": "62e9079591de",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,211.144.20.0/24"
-        },
-        {
-          "id": "67f87e1bd508",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,211.144.9.0/24"
-        },
-        {
-          "id": "763ebe13dfe0",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,180.186.40.0/22"
-        },
-        {
-          "id": "7e424c91b394",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.97.112.0/23"
-        },
-        {
-          "id": "89d49460ab4d",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,180.186.44.0/24"
-        },
-        {
-          "id": "a6895fcd409f",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,211.144.16.0/22"
-        },
-        {
-          "id": "ad6f5046a4c8",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,202.57.200.0/23"
-        },
-        {
-          "id": "aefa5e2b13aa",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.79.229.0/24"
-        },
-        {
-          "id": "be2d4c70bd72",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,211.144.32.0/19"
-        },
-        {
-          "id": "bf522ff37b12",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.200.224.0/24"
-        },
-        {
-          "id": "ca909b5f24d4",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,211.144.24.0/24"
-        },
-        {
-          "id": "cc2ed9dc877f",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,211.144.10.0/24"
-        },
-        {
-          "id": "d9defaef7a5a",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,103.200.232.0/24"
-        },
-        {
-          "id": "db35eef835d9",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,211.144.28.0/23"
-        },
-        {
-          "id": "e6b95024a3e7",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,211.144.12.0/22"
-        },
-        {
-          "id": "ed69a9536aa5",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,114.113.64.0/22"
-        },
-        {
-          "id": "f28f3c751cba",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,211.144.27.0/24"
-        },
-        {
-          "id": "f503d8ac9533",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,110.172.200.0/21"
-        },
-        {
-          "id": "f6727e4ce53e",
-          "source": "Loyalsoldier China CIDR",
-          "rule": "IP-CIDR,114.113.112.0/20"
-        }
-      ],
+      "added_sample": [],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
@@ -1508,12 +183,93 @@
     {
       "file": "Global.list",
       "prev_total": 26543,
-      "curr_total": 26543,
+      "curr_total": 26527,
       "added_count": 0,
-      "removed_count": 0,
+      "removed_count": 16,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [],
+      "removed_sample": [
+        {
+          "id": "156c4ff8ea9f",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,manhuaren.com"
+        },
+        {
+          "id": "196cd306d9e1",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,galaxyappstore.com"
+        },
+        {
+          "id": "2298354ee2b9",
+          "source": "blackmatrix7 Global",
+          "rule": "IP-CIDR,34.224.0.0/12,no-resolve"
+        },
+        {
+          "id": "31f39a6ab580",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,cnabc.com"
+        },
+        {
+          "id": "49035db2b813",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,eprintsw.com"
+        },
+        {
+          "id": "61b52941e2a9",
+          "source": "blackmatrix7 Global",
+          "rule": "IP-CIDR,54.156.0.0/14,no-resolve"
+        },
+        {
+          "id": "9e487e67e145",
+          "source": "blackmatrix7 Global",
+          "rule": "IP-CIDR,18.232.0.0/14,no-resolve"
+        },
+        {
+          "id": "9f8569c7fe6c",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-KEYWORD,porn"
+        },
+        {
+          "id": "a17ad2e2b995",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,iddddg.com"
+        },
+        {
+          "id": "a8fb24171136",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,globalsign.com"
+        },
+        {
+          "id": "c167d4572ab4",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,istarshine.com"
+        },
+        {
+          "id": "d645ef099257",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,globalsign.net"
+        },
+        {
+          "id": "d8c189437634",
+          "source": "blackmatrix7 Global",
+          "rule": "IP-CIDR,52.200.0.0/13,no-resolve"
+        },
+        {
+          "id": "e69be1647a67",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,hiwifi.com"
+        },
+        {
+          "id": "e74465348121",
+          "source": "blackmatrix7 Global",
+          "rule": "IP-CIDR,18.208.0.0/13,no-resolve"
+        },
+        {
+          "id": "fc26bb9d6b32",
+          "source": "blackmatrix7 Global",
+          "rule": "DOMAIN-SUFFIX,bianlei.com"
+        }
+      ],
       "source_changed_sample": []
     },
     {
@@ -1585,12 +341,179 @@
     {
       "file": "Microsoft_CDN.list",
       "prev_total": 79,
-      "curr_total": 79,
-      "added_count": 0,
-      "removed_count": 0,
+      "curr_total": 48,
+      "added_count": 1,
+      "removed_count": 32,
       "source_changed_count": 0,
-      "added_sample": [],
-      "removed_sample": [],
+      "added_sample": [
+        {
+          "id": "223ed4b976d8",
+          "source": "Manual Rules",
+          "rule": "DOMAIN-SUFFIX,download.prss.microsoft.com"
+        }
+      ],
+      "removed_sample": [
+        {
+          "id": "00c1ab456af7",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,officemkt.download.prss.microsoft.com"
+        },
+        {
+          "id": "0272597a8f62",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,cbdstest.download.prss.microsoft.com"
+        },
+        {
+          "id": "0551f41851e8",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,storecorefulfillment.download.prss.microsoft.com"
+        },
+        {
+          "id": "0fb1ce450757",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,osrelease.download.prss.microsoft.com"
+        },
+        {
+          "id": "103f132d3694",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,mpnbenefits.download.prss.microsoft.com"
+        },
+        {
+          "id": "14508239ab0e",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,dreamsparkuat.download.prss.microsoft.com"
+        },
+        {
+          "id": "229c1d0bd057",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,mpnbenefitsrtl.download.prss.microsoft.com"
+        },
+        {
+          "id": "2f4dafdde94f",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,azuremigrate.download.prss.microsoft.com"
+        },
+        {
+          "id": "33f8bda833dd",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,oemsoc.download.prss.microsoft.com"
+        },
+        {
+          "id": "34efe806e272",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,azurestackhub.download.prss.microsoft.com"
+        },
+        {
+          "id": "3c113b569bc6",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,mbs.download.prss.microsoft.com"
+        },
+        {
+          "id": "3ccc50754f02",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,rsm.download.prss.microsoft.com"
+        },
+        {
+          "id": "42528b7a1186",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,oemsocuat.download.prss.microsoft.com"
+        },
+        {
+          "id": "5a8ffc222bcf",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,vlportal.download.prss.microsoft.com"
+        },
+        {
+          "id": "61005408742f",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,itacademy.download.prss.microsoft.com"
+        },
+        {
+          "id": "719f2aa38bf8",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,windbg.download.prss.microsoft.com"
+        },
+        {
+          "id": "73d4ec331eb7",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,msproduct.download.prss.microsoft.com"
+        },
+        {
+          "id": "780b4641b338",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,lexuat.download.prss.microsoft.com"
+        },
+        {
+          "id": "7a5e63a7da3e",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,itacademyuat.download.prss.microsoft.com"
+        },
+        {
+          "id": "849cebec3436",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,myvs.download.prss.microsoft.com"
+        },
+        {
+          "id": "9d6fe1b29a99",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,officemktuat.download.prss.microsoft.com"
+        },
+        {
+          "id": "a91d65813a22",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,collaborate.download.prss.microsoft.com"
+        },
+        {
+          "id": "abdcb7054746",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,azuremigratetest.download.prss.microsoft.com"
+        },
+        {
+          "id": "ae731d78ef55",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,volic.download.prss.microsoft.com"
+        },
+        {
+          "id": "b63ed8afa1e7",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,lex.download.prss.microsoft.com"
+        },
+        {
+          "id": "bfcb62641bc4",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,vscode.download.prss.microsoft.com"
+        },
+        {
+          "id": "c08d08ec247e",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,vz.download.prss.microsoft.com"
+        },
+        {
+          "id": "c159db0d6431",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,azurestackhubuat.download.prss.microsoft.com"
+        },
+        {
+          "id": "c85d4d738ee6",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,dreamspark.download.prss.microsoft.com"
+        },
+        {
+          "id": "d3ac67dcbcb6",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,mpnbenefitsrtluat.download.prss.microsoft.com"
+        },
+        {
+          "id": "dfac5e190f84",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,msdprod-ad.download.prss.microsoft.com"
+        },
+        {
+          "id": "e47260ac66d3",
+          "source": "SukkaW Microsoft CDN",
+          "rule": "DOMAIN-SUFFIX,software.download.prss.microsoft.com"
+        }
+      ],
       "source_changed_sample": []
     },
     {

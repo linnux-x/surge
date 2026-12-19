@@ -10420,7 +10420,7 @@
       "source_file": "CDN.exclude.txt",
       "rule": "DOMAIN-KEYWORD,-thumbs.pornhost.com",
       "reason": "移除会匹配无关域名的子串规则",
-      "destination": "Global.list → Global；CDN.list → CDN",
+      "destination": "FINAL → Global；CDN.list → CDN",
       "route_tests": [
         "audit--thumbs.pornhost.com.example",
         "sample-thumbs.pornhost.com"
@@ -10439,7 +10439,7 @@
       "source_file": "CDN.exclude.txt",
       "rule": "DOMAIN-KEYWORD,-cdn.eporner.com",
       "reason": "移除会匹配无关域名的子串规则",
-      "destination": "Global.list → Global；CDN.list → CDN",
+      "destination": "FINAL → Global；CDN.list → CDN",
       "route_tests": [
         "audit--cdn.eporner.com.example",
         "sample-cdn.eporner.com"
@@ -32964,6 +32964,164 @@
       "destination": "Apple.list → Apple",
       "route_tests": [
         "init-s01st-lb.push-apple.com.akadns.net"
+      ]
+    },
+    {
+      "source_file": "Microsoft_CDN.txt",
+      "rule": "DOMAIN-SUFFIX,download.prss.microsoft.com",
+      "reason": "微软官方镜像、Surface 固件与 MSDN 大文件分发域由 Microsoft_CDN 先行直连，保留更新检查服务在 Microsoft",
+      "destination": "Microsoft_CDN.list → DIRECT",
+      "route_tests": [
+        "software.download.prss.microsoft.com",
+        "surface.download.prss.microsoft.com",
+        "msdn.download.prss.microsoft.com"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,bianlei.com",
+      "reason": "解析至 127.0.0.1 的回环死域排除出 Global，回落 China 直连避免向远端代理转发本地回环",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "bianlei.com"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,cnabc.com",
+      "reason": "国内阿里云托管站点排除出 Global，释放回 China.list 直连",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "cnabc.com"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,eprintsw.com",
+      "reason": "映美云打印国内服务排除出 Global，静态资源回落 China.list 直连",
+      "destination": "China.list → DIRECT；FINAL → Global",
+      "route_tests": [
+        "static.eprintsw.com"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,galaxyappstore.com",
+      "reason": "三星应用商店国内分发域排除出 Global，释放回 China.list 直连",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "galaxyappstore.com"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,globalsign.com",
+      "reason": "排除宽泛父后缀，使国内 CDN 托管的 GlobalSign OCSP/CRL 与时间戳子域释放回 China.list 直连",
+      "destination": "China.list → DIRECT；FINAL → Global",
+      "route_tests": [
+        "ocsp.globalsign.com",
+        "ocsp2.globalsign.com",
+        "crl.globalsign.com"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,globalsign.net",
+      "reason": "排除宽泛父后缀，使国内 CDN 托管的 crl.globalsign.net 释放回 China.list 直连",
+      "destination": "China.list → DIRECT；FINAL → Global",
+      "route_tests": [
+        "crl.globalsign.net"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,hiwifi.com",
+      "reason": "极路由国内站点排除出 Global，释放回 China.list 直连",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "hiwifi.com"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,iddddg.com",
+      "reason": "国内腾讯云托管站点排除出 Global，释放回 China.list 直连",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "iddddg.com"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,istarshine.com",
+      "reason": "智慧星光国内 SaaS 服务排除出 Global，释放回 China.list 直连",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "istarshine.com"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN-SUFFIX,manhuaren.com",
+      "reason": "国内 CDN 托管服务排除出 Global，释放回 China.list 直连",
+      "destination": "China.list → DIRECT",
+      "route_tests": [
+        "manhuaren.com"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "DOMAIN-KEYWORD,porn",
+      "reason": "移除全仓唯一的公共四字符宽泛子串关键字，具体站点由精确 DOMAIN-SUFFIX 承接",
+      "destination": "Global.list → Global；FINAL → Global",
+      "route_tests": [
+        "pornhub.com",
+        "audit--thumbs.pornhost.com.example"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "IP-CIDR,18.208.0.0/13,no-resolve",
+      "reason": "排除上游未审阅登记的通用 AWS us-east-1 超大 EC2 网段，避免纯 IP 业务被宽泛劫持",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "18.208.0.1"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "IP-CIDR,18.232.0.0/14,no-resolve",
+      "reason": "排除上游未审阅登记的通用 AWS us-east-1 超大 EC2 网段，避免纯 IP 业务被宽泛劫持",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "18.232.0.1"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "IP-CIDR,34.224.0.0/12,no-resolve",
+      "reason": "排除上游未审阅登记的通用 AWS us-east-1 超大 EC2 网段，避免纯 IP 业务被宽泛劫持",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "34.224.0.1"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "IP-CIDR,52.200.0.0/13,no-resolve",
+      "reason": "排除上游未审阅登记的通用 AWS us-east-1 超大 EC2 网段，避免纯 IP 业务被宽泛劫持",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "52.200.0.1"
+      ]
+    },
+    {
+      "source_file": "Global.exclude.txt",
+      "rule": "IP-CIDR,54.156.0.0/14,no-resolve",
+      "reason": "排除上游未审阅登记的通用 AWS us-east-1 超大 EC2 网段，避免纯 IP 业务被宽泛劫持",
+      "destination": "FINAL → Global",
+      "route_tests": [
+        "54.156.0.1"
       ]
     }
   ]

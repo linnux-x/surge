@@ -155,15 +155,14 @@
     },
     {
       "file": "Global.list",
-      "rules": 26543,
+      "rules": 26527,
       "types": {
         "AND": 1,
         "DOMAIN": 124,
-        "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 26296,
-        "IP-CIDR": 121
+        "DOMAIN-SUFFIX": 26286,
+        "IP-CIDR": 116
       },
-      "sha256": "778a039e26709873db4f7068db24424b2a9a5f32c18e3d50cc56b8fea6cc6e08"
+      "sha256": "9d054d0b97346b4690c5afe2b2fbebe8d7bcff711d7f0c76dbadbb4c2e715092"
     },
     {
       "file": "GlobalMedia.list",
@@ -226,13 +225,13 @@
     },
     {
       "file": "Microsoft_CDN.list",
-      "rules": 79,
+      "rules": 48,
       "types": {
         "DOMAIN": 9,
-        "DOMAIN-SUFFIX": 69,
+        "DOMAIN-SUFFIX": 38,
         "URL-REGEX": 1
       },
-      "sha256": "2e1b4707fc9864e3415e0aaf5650fef836ac769ced7ad75df41d381bab40695d"
+      "sha256": "e7f00f3fb57ebc53db26b310ffee0513567c01cc4b633375b103ffac2793d510"
     },
     {
       "file": "Netflix.list",
@@ -356,21 +355,20 @@
       "sha256": "52f4ef6d5f028aedd73f9ea72b651344e00fcef9a2708c61c0ecad3df9a1ca6b"
     }
   ],
-  "total_rules": 149930,
+  "total_rules": 149883,
   "rule_types": {
     "AND": 10,
     "DOMAIN": 703,
-    "DOMAIN-KEYWORD": 1,
-    "DOMAIN-SUFFIX": 142665,
+    "DOMAIN-SUFFIX": 142624,
     "DOMAIN-WILDCARD": 20,
     "IP-ASN": 5,
-    "IP-CIDR": 5205,
+    "IP-CIDR": 5200,
     "IP-CIDR6": 1319,
     "URL-REGEX": 2
   },
   "source_attribution": {
     "Loyalsoldier China CIDR": 5427,
-    "Manual Rules": 1012,
+    "Manual Rules": 1013,
     "OpenAI ChatGPT Voice": 853,
     "Rabbit-Spec AIGC": 229,
     "Rabbit-Spec China": 2713,
@@ -381,7 +379,7 @@
     "SukkaW CDN": 5,
     "SukkaW Domestic": 694,
     "SukkaW Game Download": 46,
-    "SukkaW Microsoft CDN": 48,
+    "SukkaW Microsoft CDN": 16,
     "SukkaW Speedtest": 105,
     "SukkaW Speedtest Servers China": 1,
     "SukkaW Stream": 32,
@@ -396,7 +394,7 @@
     "blackmatrix7 Disney": 30,
     "blackmatrix7 Facebook": 100,
     "blackmatrix7 Game": 457,
-    "blackmatrix7 Global": 26243,
+    "blackmatrix7 Global": 26227,
     "blackmatrix7 GlobalMedia": 535,
     "blackmatrix7 Google": 639,
     "blackmatrix7 Microsoft": 428,
@@ -428,14 +426,14 @@
     "Disney.manifest": "a3ddb13097634ad0f41fa5cc06092117e7783e7c3f109afbd10cf7e1d73b7482",
     "Download.manifest": "ae8e814fee7d86e75483d9d0c1e242454ca4515d31924bf53a7cbef5e285c2ca",
     "Game.manifest": "9392cda4dc42065013fbd9cf14ecc42d8940c8457a887bc6ac320bffd7dc6d60",
-    "Global.manifest": "eecccd57f3397471f0d809f4ccda0f23615b035b6aa233072db5725d8d9afc6c",
+    "Global.manifest": "1009595be1e7616e4363eddb7a1a94729ffacd24dbe0c61a6f42ef3172837fc7",
     "GlobalMedia.manifest": "e9026cddbc87b7aee72d95e9a0c959135652c93a6dab7012062e3a7ef5cdb1dc",
     "Google.manifest": "f82068c36c7e778c1f059a6fa4919e0be8e2110cd06fbae47d8bb278d1cfeaae",
     "HKMedia.manifest": "6359a77db8600a181ad3c0c330082338955df2db58ba0bbd10b33c3bcd7f32b7",
     "InternationalMedia.manifest": "85f3c872e9962017809fa16b44fb9ccb4a524e6adc2fc0fd0acbe584370defe9",
     "JPMedia.manifest": "b34bb88f93ccf2f49de773a99035ec617f036006b3fd1d4b7c4d793d7c425530",
     "Microsoft.manifest": "859eed89af18d552548f70cc84a7f38099a9febea8bfbe2abc5343ee59136060",
-    "Microsoft_CDN.manifest": "e502af2f73d55bcde2aa2978f5c6eb5936cfec6a9b47115971daebc926fa28c3",
+    "Microsoft_CDN.manifest": "45a793e2d74770c5b75adc0c9503fafc32f3c845277898ecba2cd705d9c51a3a",
     "Netflix.manifest": "c47d93aab2fb4df08ce067e45e50418fcf4e49dee040b8820504716f01629440",
     "PayPal.manifest": "95f1f07b215811a3f5591caf6eade7864a70f4b0ba5dbd5c0df21c6280084fa5",
     "SocialMedia.manifest": "00443f68d67b859289f70a50924f594551885dcba9f47c0ca6a6580bcd40e2f3",
@@ -450,10 +448,10 @@
     "YouTube.manifest": "92bda9e688d5080c5975276dcdf8576e828ce4cdf9bca08eeac9b279fd4fb720"
   },
   "sources_sha256": "668ef7f0c5d80df566496349c8dd3d930c4506260658f471e9f421bced823b41",
-  "override_manifest_sha256": "d11c20eef069797eb74806f92a6d0bb39a474012abd66424549464978bc81117",
+  "override_manifest_sha256": "ff405b5f5035088ced9a006ce99c3fc67c474876fa2958d82fa68d44197cb155",
   "diff_summary": {
-    "total_added": 338,
-    "total_removed": 323,
+    "total_added": 1,
+    "total_removed": 48,
     "total_source_changed": 0
   }
 }
