@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T21:14:40.388785",
-  "total_added": 1,
-  "total_removed": 48,
+  "generated_at": "2026-12-20T05:00:24.136901",
+  "total_added": 4,
+  "total_removed": 0,
   "total_source_changed": 0,
   "diffs": [
     {
@@ -106,11 +106,32 @@
     {
       "file": "China.list",
       "prev_total": 112747,
-      "curr_total": 112747,
-      "added_count": 0,
+      "curr_total": 112751,
+      "added_count": 4,
       "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [],
+      "added_sample": [
+        {
+          "id": "22559c85429a",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,whmzwltech.com"
+        },
+        {
+          "id": "41a3906c6f32",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,geometryworkshopgames.com"
+        },
+        {
+          "id": "e4c4b1f2b85a",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,zpath.vip"
+        },
+        {
+          "id": "fada417bf96e",
+          "source": "Rabbit-Spec China",
+          "rule": "DOMAIN-SUFFIX,ragbear.com"
+        }
+      ],
       "removed_sample": [],
       "source_changed_sample": []
     },
@@ -182,94 +203,13 @@
     },
     {
       "file": "Global.list",
-      "prev_total": 26543,
+      "prev_total": 26527,
       "curr_total": 26527,
       "added_count": 0,
-      "removed_count": 16,
+      "removed_count": 0,
       "source_changed_count": 0,
       "added_sample": [],
-      "removed_sample": [
-        {
-          "id": "156c4ff8ea9f",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,manhuaren.com"
-        },
-        {
-          "id": "196cd306d9e1",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,galaxyappstore.com"
-        },
-        {
-          "id": "2298354ee2b9",
-          "source": "blackmatrix7 Global",
-          "rule": "IP-CIDR,34.224.0.0/12,no-resolve"
-        },
-        {
-          "id": "31f39a6ab580",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,cnabc.com"
-        },
-        {
-          "id": "49035db2b813",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,eprintsw.com"
-        },
-        {
-          "id": "61b52941e2a9",
-          "source": "blackmatrix7 Global",
-          "rule": "IP-CIDR,54.156.0.0/14,no-resolve"
-        },
-        {
-          "id": "9e487e67e145",
-          "source": "blackmatrix7 Global",
-          "rule": "IP-CIDR,18.232.0.0/14,no-resolve"
-        },
-        {
-          "id": "9f8569c7fe6c",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-KEYWORD,porn"
-        },
-        {
-          "id": "a17ad2e2b995",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,iddddg.com"
-        },
-        {
-          "id": "a8fb24171136",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,globalsign.com"
-        },
-        {
-          "id": "c167d4572ab4",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,istarshine.com"
-        },
-        {
-          "id": "d645ef099257",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,globalsign.net"
-        },
-        {
-          "id": "d8c189437634",
-          "source": "blackmatrix7 Global",
-          "rule": "IP-CIDR,52.200.0.0/13,no-resolve"
-        },
-        {
-          "id": "e69be1647a67",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,hiwifi.com"
-        },
-        {
-          "id": "e74465348121",
-          "source": "blackmatrix7 Global",
-          "rule": "IP-CIDR,18.208.0.0/13,no-resolve"
-        },
-        {
-          "id": "fc26bb9d6b32",
-          "source": "blackmatrix7 Global",
-          "rule": "DOMAIN-SUFFIX,bianlei.com"
-        }
-      ],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
@@ -340,180 +280,13 @@
     },
     {
       "file": "Microsoft_CDN.list",
-      "prev_total": 79,
+      "prev_total": 48,
       "curr_total": 48,
-      "added_count": 1,
-      "removed_count": 32,
+      "added_count": 0,
+      "removed_count": 0,
       "source_changed_count": 0,
-      "added_sample": [
-        {
-          "id": "223ed4b976d8",
-          "source": "Manual Rules",
-          "rule": "DOMAIN-SUFFIX,download.prss.microsoft.com"
-        }
-      ],
-      "removed_sample": [
-        {
-          "id": "00c1ab456af7",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,officemkt.download.prss.microsoft.com"
-        },
-        {
-          "id": "0272597a8f62",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,cbdstest.download.prss.microsoft.com"
-        },
-        {
-          "id": "0551f41851e8",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,storecorefulfillment.download.prss.microsoft.com"
-        },
-        {
-          "id": "0fb1ce450757",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,osrelease.download.prss.microsoft.com"
-        },
-        {
-          "id": "103f132d3694",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,mpnbenefits.download.prss.microsoft.com"
-        },
-        {
-          "id": "14508239ab0e",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,dreamsparkuat.download.prss.microsoft.com"
-        },
-        {
-          "id": "229c1d0bd057",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,mpnbenefitsrtl.download.prss.microsoft.com"
-        },
-        {
-          "id": "2f4dafdde94f",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,azuremigrate.download.prss.microsoft.com"
-        },
-        {
-          "id": "33f8bda833dd",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,oemsoc.download.prss.microsoft.com"
-        },
-        {
-          "id": "34efe806e272",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,azurestackhub.download.prss.microsoft.com"
-        },
-        {
-          "id": "3c113b569bc6",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,mbs.download.prss.microsoft.com"
-        },
-        {
-          "id": "3ccc50754f02",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,rsm.download.prss.microsoft.com"
-        },
-        {
-          "id": "42528b7a1186",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,oemsocuat.download.prss.microsoft.com"
-        },
-        {
-          "id": "5a8ffc222bcf",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,vlportal.download.prss.microsoft.com"
-        },
-        {
-          "id": "61005408742f",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,itacademy.download.prss.microsoft.com"
-        },
-        {
-          "id": "719f2aa38bf8",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,windbg.download.prss.microsoft.com"
-        },
-        {
-          "id": "73d4ec331eb7",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,msproduct.download.prss.microsoft.com"
-        },
-        {
-          "id": "780b4641b338",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,lexuat.download.prss.microsoft.com"
-        },
-        {
-          "id": "7a5e63a7da3e",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,itacademyuat.download.prss.microsoft.com"
-        },
-        {
-          "id": "849cebec3436",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,myvs.download.prss.microsoft.com"
-        },
-        {
-          "id": "9d6fe1b29a99",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,officemktuat.download.prss.microsoft.com"
-        },
-        {
-          "id": "a91d65813a22",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,collaborate.download.prss.microsoft.com"
-        },
-        {
-          "id": "abdcb7054746",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,azuremigratetest.download.prss.microsoft.com"
-        },
-        {
-          "id": "ae731d78ef55",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,volic.download.prss.microsoft.com"
-        },
-        {
-          "id": "b63ed8afa1e7",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,lex.download.prss.microsoft.com"
-        },
-        {
-          "id": "bfcb62641bc4",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,vscode.download.prss.microsoft.com"
-        },
-        {
-          "id": "c08d08ec247e",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,vz.download.prss.microsoft.com"
-        },
-        {
-          "id": "c159db0d6431",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,azurestackhubuat.download.prss.microsoft.com"
-        },
-        {
-          "id": "c85d4d738ee6",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,dreamspark.download.prss.microsoft.com"
-        },
-        {
-          "id": "d3ac67dcbcb6",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,mpnbenefitsrtluat.download.prss.microsoft.com"
-        },
-        {
-          "id": "dfac5e190f84",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,msdprod-ad.download.prss.microsoft.com"
-        },
-        {
-          "id": "e47260ac66d3",
-          "source": "SukkaW Microsoft CDN",
-          "rule": "DOMAIN-SUFFIX,software.download.prss.microsoft.com"
-        }
-      ],
+      "added_sample": [],
+      "removed_sample": [],
       "source_changed_sample": []
     },
     {
