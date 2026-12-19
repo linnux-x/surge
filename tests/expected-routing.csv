@@ -1127,9 +1127,9 @@ demo-res.cloudinary.com,CDN.list,CDN,完整的分发主机边界
 audit--res.cloudinary.com.example,FINAL,Global,移除会匹配无关域名的子串规则
 audit-dsn.algolia.net.example,FINAL,Global,移除会匹配无关域名的子串规则
 sample-thumbs.pornhost.com,CDN.list,CDN,完整的分发主机边界
-audit--thumbs.pornhost.com.example,Global.list,Global,移除会匹配无关域名的子串规则
+audit--thumbs.pornhost.com.example,FINAL,Global,移除会匹配无关域名的子串规则
 sample-cdn.eporner.com,CDN.list,CDN,完整的分发主机边界
-audit--cdn.eporner.com.example,Global.list,Global,移除会匹配无关域名的子串规则
+audit--cdn.eporner.com.example,FINAL,Global,移除会匹配无关域名的子串规则
 cdn.adultempire.com,CDN.list,CDN,使用已列明的完整静态主机
 audit-cdn.adultempire.com.example,FINAL,Global,移除会匹配无关域名的子串规则
 audit--assets.dmm.co.jp.example,FINAL,Global,移除会匹配无关域名的子串规则
@@ -2510,3 +2510,24 @@ dl.google.com,Google.list,Google,保留专属或现有策略优先级，避免�
 fonts.gstatic.com,Google.list,Google,保留专属或现有策略优先级，避免宽泛 China 规则改变出口
 safebrowsing.googleapis.com,Google.list,Google,保留专属或现有策略优先级，避免宽泛 China 规则改变出口
 jetski-webchannel.googleapis.com,AI.list,AI,Antigravity 实时通道（归入 AI 避免落入 Google 跨区出口）
+software.download.prss.microsoft.com,Microsoft_CDN.list,DIRECT,微软官方镜像与安装包分发由 Microsoft_CDN 先行直连
+surface.download.prss.microsoft.com,Microsoft_CDN.list,DIRECT,Surface 固件分发由 Microsoft_CDN 先行直连
+msdn.download.prss.microsoft.com,Microsoft_CDN.list,DIRECT,MSDN 镜像分发由 Microsoft_CDN 先行直连
+bianlei.com,China.list,DIRECT,回环死域排除出 Global 回落 China 直连
+cnabc.com,China.list,DIRECT,国内站点排除出 Global 回落 China 直连
+static.eprintsw.com,China.list,DIRECT,映美云打印静态资源排除出 Global 回落 China 直连
+galaxyappstore.com,China.list,DIRECT,三星应用商店国内分发排除出 Global 回落 China 直连
+ocsp.globalsign.com,China.list,DIRECT,国内 CDN 托管的 GlobalSign OCSP 排除出 Global 回落 China 直连
+ocsp2.globalsign.com,China.list,DIRECT,国内 CDN 托管的 GlobalSign OCSP 排除出 Global 回落 China 直连
+crl.globalsign.com,China.list,DIRECT,国内 CDN 托管的 GlobalSign CRL 排除出 Global 回落 China 直连
+crl.globalsign.net,China.list,DIRECT,国内 CDN 托管的 GlobalSign CRL 排除出 Global 回落 China 直连
+hiwifi.com,China.list,DIRECT,极路由国内站点排除出 Global 回落 China 直连
+iddddg.com,China.list,DIRECT,国内站点排除出 Global 回落 China 直连
+istarshine.com,China.list,DIRECT,智慧星光国内服务排除出 Global 回落 China 直连
+manhuaren.com,China.list,DIRECT,国内 CDN 服务排除出 Global 回落 China 直连
+pornhub.com,Global.list,Global,移除宽泛 porn 关键字后由精确后缀承接
+18.208.0.1,FINAL,Global,排除上游未审阅通用 AWS EC2 大网段后走 FINAL
+18.232.0.1,FINAL,Global,排除上游未审阅通用 AWS EC2 大网段后走 FINAL
+34.224.0.1,FINAL,Global,排除上游未审阅通用 AWS EC2 大网段后走 FINAL
+52.200.0.1,FINAL,Global,排除上游未审阅通用 AWS EC2 大网段后走 FINAL
+54.156.0.1,FINAL,Global,排除上游未审阅通用 AWS EC2 大网段后走 FINAL
