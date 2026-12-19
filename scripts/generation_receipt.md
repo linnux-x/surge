@@ -1,20 +1,20 @@
 # Surge 规则生成收据
 
 - 规则文件：36
-- 规则总数：149883
+- 规则总数：149887
 - manifest 文件：36
 
 ## 差异摘要
 
-- 新增：1
-- 删除：48
+- 新增：4
+- 删除：0
 - 来源迁移：0
 
 ## 规则类型
 
 - AND: 10
 - DOMAIN: 703
-- DOMAIN-SUFFIX: 142624
+- DOMAIN-SUFFIX: 142628
 - DOMAIN-WILDCARD: 20
 - IP-ASN: 5
 - IP-CIDR: 5200
@@ -27,7 +27,7 @@
 - Manual Rules: 1013
 - OpenAI ChatGPT Voice: 853
 - Rabbit-Spec AIGC: 229
-- Rabbit-Spec China: 2713
+- Rabbit-Spec China: 2717
 - RocM301 Apple-AI: 4
 - SukkaW AI: 19
 - SukkaW Apple CDN: 149
