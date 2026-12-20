@@ -88,12 +88,12 @@
     },
     {
       "file": "China.list",
-      "rules": 112751,
+      "rules": 112752,
       "types": {
         "DOMAIN": 176,
-        "DOMAIN-SUFFIX": 112575
+        "DOMAIN-SUFFIX": 112576
       },
-      "sha256": "28e8d3f0bdc658c48a6620b81cf886e31a976ae3bfe5df02c6bbbe01a19e2174"
+      "sha256": "8970344bfbb6b54f1000d4b51ee56556ca9cf6422aaf52c2b6893b8ef7f3a782"
     },
     {
       "file": "ChinaMedia.list",
@@ -355,11 +355,11 @@
       "sha256": "52f4ef6d5f028aedd73f9ea72b651344e00fcef9a2708c61c0ecad3df9a1ca6b"
     }
   ],
-  "total_rules": 149887,
+  "total_rules": 149888,
   "rule_types": {
     "AND": 10,
     "DOMAIN": 703,
-    "DOMAIN-SUFFIX": 142628,
+    "DOMAIN-SUFFIX": 142629,
     "DOMAIN-WILDCARD": 20,
     "IP-ASN": 5,
     "IP-CIDR": 5200,
@@ -371,7 +371,7 @@
     "Manual Rules": 1013,
     "OpenAI ChatGPT Voice": 853,
     "Rabbit-Spec AIGC": 229,
-    "Rabbit-Spec China": 2717,
+    "Rabbit-Spec China": 2718,
     "RocM301 Apple-AI": 4,
     "SukkaW AI": 19,
     "SukkaW Apple CDN": 149,
@@ -419,7 +419,7 @@
     "Apple_CN.manifest": "c58285b70b7f19ac587de2b14ddf7e100fa0093021bf24c812c928400308d3dd",
     "Binance.manifest": "caf43bcaf01a19cd38f9dcdb6c612cbd3534338ce22470e8a84fe1ed7c01791d",
     "CDN.manifest": "9ee67fb06a3f28115a431b81ccd77110a662a27378513768b05985f3038bb21f",
-    "China.manifest": "4f9828a72c5fd27b1caf64d6db0a70ac24e97c04d62ad3f07a3a798b59c7d6b5",
+    "China.manifest": "9d75fac2d1cc62328e23e336930d4100b0b317dbc413bbde93ec3ed77fb29f34",
     "ChinaMedia.manifest": "5bd9cd29ed60041ae6153ef64fc4509f6d18c0395978f8174d89a911a5d1eaec",
     "China_IP.manifest": "39538812573bb11851e095c15b9f3d33fd8cfa86c0fbc4e65d3b40d0c0b72256",
     "Claude.manifest": "24b3cf49f9dcdb4a364c9cd55cc1290221e6eb3df7e1ab1d4e8ffdaeacc8288c",
@@ -450,7 +450,7 @@
   "sources_sha256": "668ef7f0c5d80df566496349c8dd3d930c4506260658f471e9f421bced823b41",
   "override_manifest_sha256": "ff405b5f5035088ced9a006ce99c3fc67c474876fa2958d82fa68d44197cb155",
   "diff_summary": {
-    "total_added": 4,
+    "total_added": 1,
     "total_removed": 0,
     "total_source_changed": 0
   }
